@@ -83,7 +83,7 @@
           "close": 7344.72998046875
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "^IXIC": {
       "rows": [
@@ -168,7 +168,7 @@
           "close": 24479.2109375
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "^DJI": {
       "rows": [
@@ -253,7 +253,7 @@
           "close": 50823.73046875
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLK": {
       "rows": [
@@ -338,7 +338,7 @@
           "close": 161.85000610351562
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLC": {
       "rows": [
@@ -423,7 +423,7 @@
           "close": 109.26000213623047
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLY": {
       "rows": [
@@ -508,7 +508,7 @@
           "close": 120.29000091552734
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLF": {
       "rows": [
@@ -593,7 +593,7 @@
           "close": 56.869998931884766
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLI": {
       "rows": [
@@ -678,7 +678,7 @@
           "close": 166.9499969482422
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLV": {
       "rows": [
@@ -763,7 +763,7 @@
           "close": 183.3000030517578
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLP": {
       "rows": [
@@ -848,7 +848,7 @@
           "close": 91.20999908447266
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLRE": {
       "rows": [
@@ -933,7 +933,7 @@
           "close": 43.689998626708984
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLU": {
       "rows": [
@@ -1018,7 +1018,7 @@
           "close": 43.560001373291016
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLB": {
       "rows": [
@@ -1103,7 +1103,7 @@
           "close": 51.84000015258789
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     },
     "XLE": {
       "rows": [
@@ -1188,10 +1188,25 @@
           "close": 62.220001220703125
         }
       ],
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00"
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00"
     }
   },
   "news": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "publishedAt": "2026-12-01T21:00:00+00:00",
+      "firstPublishedAt": "2026-12-01T21:00:00+00:00",
+      "source": "Fed 발표",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "translationStatus": "unavailable",
+      "summaryError": "ValueError"
+    },
     {
       "url": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
       "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -1199,16 +1214,36 @@
       "firstPublishedAt": "2026-12-01T19:57:38+00:00",
       "source": "CNBC 주요",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "3d8536b05d9c855e9031f3214d310968f1e68ed2cd0add1465cf2000b5c73aae",
       "sourceExcerpt": "GDP growth will be reduced by about 0.2 percentage points this year as fewer immigrants come to the country and more people leave, according to the team.",
-      "translationMethod": "machine-translation",
       "headlineKo": "트럼프의 이민 탄압은 경제를 늦추고 인구를 줄이고 있다고 보고서는 말합니다",
       "summaryKo": "연구팀에 따르면 올해 국내총생산 성장률은 약 0.2퍼센트 지점으로 감소할 예정이며, 이민자들이 이 나라에 들어오면서 더 많은 사람들이 떠나게 될 것입니다.",
+      "translationStatus": "ready",
+      "translationMethod": "machine-translation",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "title": "Salesforce options are doing something unusual ahead of earnings",
+      "publishedAt": "2026-12-01T19:15:14+00:00",
+      "firstPublishedAt": "2026-12-01T19:15:14+00:00",
+      "source": "CNBC 주요",
+      "category": "주식시장",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "15294b8fbfc0c81a0a15936064397ffc2ed5ed316044033f349b29540f5a4980",
+      "sourceExcerpt": "Options prices are implying an unusually large move on Wednesday's earnings",
+      "translationMethod": "machine-translation",
+      "headlineKo": "세일즈포스 옵션은 수익을 앞두고 특이한 일을 하고 있습니다.",
+      "summaryKo": "옵션 가격은 수요일의 수익에 비정상적으로 큰 움직임을 암시합니다",
       "translationStatus": "ready",
       "translationVersion": "home-news-ko-v2"
     },
@@ -1219,17 +1254,17 @@
       "firstPublishedAt": "2026-12-01T18:37:32+00:00",
       "source": "CNBC 주요",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "8d716e41574d51791367c42e0769fc32278b6f90fdc62eea5113f9c4094ac573",
       "sourceExcerpt": "SpaceX and CoreWeave are turning to special purpose vehicles and chip-backed loans as AI financing expands beyond corporate bonds.",
-      "translationMethod": "machine-translation",
       "headlineKo": "스페이스 엑스, 코어웨이브는 인공지능 자금 지원이 채권을 넘어서면서 구조화된 거래를 이용하고 있습니다.",
       "summaryKo": "스페이스X와 코어웨이브는 인공지능 자금 지원이 기업 채권을 넘어서기 때문에 특수용 차량과 칩 뒷받침 대출에 돌입하고 있습니다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -1239,17 +1274,17 @@
       "firstPublishedAt": "2026-12-01T18:16:10+00:00",
       "source": "CNBC 주요",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
       "importanceReason": "주요 경제지표·정책 또는 국제 사건 보도",
       "sourceHash": "ea90266a67d2ea29d349607953fd2a6d9dc593042d6a572d14d7b9cf0a51e2f2",
       "sourceExcerpt": "Even with concerns about the economy, consumers continued to spend at high levels during the promotional period of Black Friday through Cyber Monday this year.",
-      "translationMethod": "machine-translation",
       "headlineKo": "블랙 프라이데이 및 사이버 월요일 지출은 인플레이션에도 불구하고 강하다",
       "summaryKo": "경제에 대한 우려에도 불구하고 소비자들은 올해 블랙 프라이데이부터 사이버 월요일까지의 홍보 기간 동안 높은 수준의 지출을 계속했습니다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -1259,7 +1294,7 @@
       "firstPublishedAt": "2026-12-01T04:33:47+00:00",
       "source": "BBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1279,7 +1314,7 @@
       "firstPublishedAt": "2026-12-01T02:56:04+00:00",
       "source": "CNBC 주요",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1299,17 +1334,17 @@
       "firstPublishedAt": "2026-12-01T13:32:24+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "54c109a27ffdc1614e4feecd2d4086d88698e50b4cc5c37d96ea70c27b57b6fe",
       "sourceExcerpt": "Two indices from JLL measuring bid intensity and credit intensity tell the inside story of how investors are thinking about future deals.",
-      "translationMethod": "machine-translation",
       "headlineKo": "상업적 부동산에 대한 입찰은 충분한 신용에도 불구하고 약화되고 있습니다.",
       "summaryKo": "JLL의 입찰 강도와 신용 강도를 측정하는 두 가지 지수는 투자자들이 미래의 거래에 대해 어떻게 생각하는지에 대한 내부 이야기를 보여줍니다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -1319,17 +1354,17 @@
       "firstPublishedAt": "2026-12-01T13:19:09+00:00",
       "source": "CNBC 주요",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "325a368f666cedc9d552ba52fa2c61c1e13c3ad525f17e5208bcc87aa6752799",
       "sourceExcerpt": "A bigger Nasdaq comeback from here would likely lift Treasury yields and force the Fed to act more aggressively.",
-      "translationMethod": "machine-translation",
       "headlineKo": "컴백 딜레마: 왜 이 시장의 반발이 추진력을 유지하는 데 어려움을 겪을 수 있는지",
       "summaryKo": "여기서 더 큰 나스닥 복귀는 아마 미국 정부 채권 금리를 올릴 것이고 연방준비은행이 더 공격적으로 행동하도록 강요할 것입니다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -1339,17 +1374,17 @@
       "firstPublishedAt": "2026-12-01T12:45:01+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "831d429073fb9d4cfa61fe85bc379f8381d4213d87dd8158587fbce2f7161535",
       "sourceExcerpt": "Anthropic shares rebounded from a post-IPO low as heavy options trading included several large call purchases tied to further upside.",
-      "translationMethod": "machine-translation",
       "headlineKo": "인트로피 주식들은 IPO의 최고치를 되찾고 있습니다. 거래자들은 더 큰 수익을 내리고 있습니다.",
       "summaryKo": "인트로피 주식은 IPO 이후의 최저 수준에서 회복되었으며, 무거운 옵션 거래는 추가 상승으로 연결된 여러 대규모 콜 구매를 포함했습니다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -1359,7 +1394,7 @@
       "firstPublishedAt": "2026-12-01T11:53:11+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1379,7 +1414,7 @@
       "firstPublishedAt": "2026-12-01T11:23:18+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1399,18 +1434,11 @@
       "firstPublishedAt": "2026-12-01T08:33:20+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "f1c3bd13d0c42914cf274c91f72dfa7fe18e35081e57948400a767f33b03051e",
-      "sourceExcerpt": "Tata Sons is the holding company of the Indian multinational conglomerate Tata Group, which owns Jaguar Land Rover, Air India and Apple's key supplier Tata Electronics.",
-      "headlineKo": "재규어 소유자 타타 Sons의 이사회는 IPO 계획을 지지하고, 대다수 주주와 충돌을 일으켰습니다.",
-      "summaryKo": "타타 소스는 인도의 다국적 컨글로메이트 타타 그룹의 지주회사이며, 이는 재규어 랜드 로버, 에어 인디아 및 애플의 주요 공급업체인 타타 전자에 대한 소유물이다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
+      "importanceReason": ""
     },
     {
       "url": "https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html",
@@ -1419,18 +1447,11 @@
       "firstPublishedAt": "2026-12-01T08:27:32+00:00",
       "source": "CNBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "7187d2650e16dc91d690d7cb0135ec3755eaab5f12650d0fa84c70235941280d",
-      "sourceExcerpt": "South Korea’s exports more than doubled year on year in November, driven by a 265% surge in semiconductor shipments.",
-      "headlineKo": "한국은 11월에 칩 수출이 265% 증가하면서 2배 이상 수출했습니다.",
-      "summaryKo": "한국의 수출은 11월에 매년 2배 이상 증가했고 반도체 운송량은 265% 증가했습니다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
+      "importanceReason": ""
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c6d014yp5mjko?at_medium=RSS&at_campaign=rss",
@@ -1439,7 +1460,7 @@
       "firstPublishedAt": "2026-12-01T06:05:40+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1452,7 +1473,7 @@
       "firstPublishedAt": "2026-12-01T01:12:25+00:00",
       "source": "CNBC 경제",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1465,7 +1486,7 @@
       "firstPublishedAt": "2026-11-30T10:10:09+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1478,7 +1499,7 @@
       "firstPublishedAt": "2026-11-30T11:18:12+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1491,7 +1512,7 @@
       "firstPublishedAt": "2026-11-30T11:06:32+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1504,7 +1525,7 @@
       "firstPublishedAt": "2026-11-30T10:13:20+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1517,7 +1538,7 @@
       "firstPublishedAt": "2026-11-30T01:56:07+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1530,7 +1551,7 @@
       "firstPublishedAt": "2026-11-29T08:54:20+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1543,7 +1564,7 @@
       "firstPublishedAt": "2026-11-28T06:00:01+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1556,7 +1577,7 @@
       "firstPublishedAt": "2026-11-25T14:01:07+00:00",
       "source": "CNBC 경제",
       "category": "전쟁·국제",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1569,7 +1590,7 @@
       "firstPublishedAt": "2026-11-27T16:05:32+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1582,7 +1603,7 @@
       "firstPublishedAt": "2026-11-25T12:26:41+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1595,7 +1616,7 @@
       "firstPublishedAt": "2026-11-27T12:47:08+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1608,7 +1629,7 @@
       "firstPublishedAt": "2026-11-25T04:06:01+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1621,7 +1642,7 @@
       "firstPublishedAt": "2026-11-26T15:28:26+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1634,7 +1655,7 @@
       "firstPublishedAt": "2026-11-27T01:38:00+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1647,7 +1668,7 @@
       "firstPublishedAt": "2026-11-26T23:08:12+00:00",
       "source": "BBC 경제",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1660,7 +1681,7 @@
       "firstPublishedAt": "2026-11-26T19:55:58+00:00",
       "source": "BBC 경제",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1673,7 +1694,7 @@
       "firstPublishedAt": "2026-11-26T13:19:25+00:00",
       "source": "CNBC 금융",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1686,7 +1707,7 @@
       "firstPublishedAt": "2026-11-26T16:00:01+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1699,7 +1720,7 @@
       "firstPublishedAt": "2026-11-26T08:09:39+00:00",
       "source": "CNBC 경제",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1712,7 +1733,7 @@
       "firstPublishedAt": "2026-11-26T01:34:58+00:00",
       "source": "CNBC 금융",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1725,7 +1746,7 @@
       "firstPublishedAt": "2026-11-25T21:56:43+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1738,7 +1759,7 @@
       "firstPublishedAt": "2026-11-25T17:08:03+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1751,7 +1772,7 @@
       "firstPublishedAt": "2026-11-25T14:18:45+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1764,7 +1785,7 @@
       "firstPublishedAt": "2026-11-25T12:25:00+00:00",
       "source": "Fed 연설",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1777,7 +1798,7 @@
       "firstPublishedAt": "2026-11-24T18:34:55+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1790,7 +1811,7 @@
       "firstPublishedAt": "2026-11-24T20:45:57+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1803,7 +1824,7 @@
       "firstPublishedAt": "2026-11-24T18:34:43+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1816,7 +1837,7 @@
       "firstPublishedAt": "2026-11-23T21:02:17+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1829,7 +1850,7 @@
       "firstPublishedAt": "2026-11-24T06:55:36+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1842,7 +1863,7 @@
       "firstPublishedAt": "2026-11-22T18:55:05+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1855,7 +1876,7 @@
       "firstPublishedAt": "2026-11-23T21:00:59+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1868,7 +1889,7 @@
       "firstPublishedAt": "2026-11-23T18:00:47+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1881,7 +1902,7 @@
       "firstPublishedAt": "2026-11-21T15:04:56+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1894,7 +1915,7 @@
       "firstPublishedAt": "2026-11-20T21:15:00+00:00",
       "source": "Fed 발표",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1907,7 +1928,7 @@
       "firstPublishedAt": "2026-11-20T21:10:48+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1920,7 +1941,7 @@
       "firstPublishedAt": "2026-11-17T00:42:33+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1933,7 +1954,7 @@
       "firstPublishedAt": "2026-11-20T19:59:03+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1946,7 +1967,7 @@
       "firstPublishedAt": "2026-11-20T17:15:00+00:00",
       "source": "Fed 연설",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1959,7 +1980,7 @@
       "firstPublishedAt": "2026-11-20T15:00:00+00:00",
       "source": "Fed 발표",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1972,7 +1993,7 @@
       "firstPublishedAt": "2026-11-20T14:15:29+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1985,7 +2006,7 @@
       "firstPublishedAt": "2026-11-20T13:25:00+00:00",
       "source": "Fed 연설",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1998,7 +2019,7 @@
       "firstPublishedAt": "2026-11-19T23:59:29+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2011,7 +2032,7 @@
       "firstPublishedAt": "2026-11-19T16:00:00+00:00",
       "source": "Fed 발표",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2024,7 +2045,7 @@
       "firstPublishedAt": "2026-11-19T14:25:00+00:00",
       "source": "Fed 연설",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2037,7 +2058,7 @@
       "firstPublishedAt": "2026-11-18T19:41:59+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2050,7 +2071,7 @@
       "firstPublishedAt": "2026-11-18T19:00:00+00:00",
       "source": "Fed 발표",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2063,7 +2084,7 @@
       "firstPublishedAt": "2026-11-18T18:35:00+00:00",
       "source": "Fed 연설",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2076,7 +2097,7 @@
       "firstPublishedAt": "2026-11-18T12:37:32+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2089,7 +2110,7 @@
       "firstPublishedAt": "2026-11-18T04:27:45+00:00",
       "source": "CNBC 금융",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2102,7 +2123,7 @@
       "firstPublishedAt": "2026-11-18T07:57:37+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2115,7 +2136,7 @@
       "firstPublishedAt": "2026-11-18T00:06:25+00:00",
       "source": "CNBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2127,56 +2148,56 @@
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-01T20:16:01.713439+00:00",
-      "lastSuccessAt": "2026-12-01T20:16:01.713439+00:00",
+      "lastAttemptAt": "2026-12-01T21:03:12.798689+00:00",
+      "lastSuccessAt": "2026-12-01T21:03:12.798689+00:00",
       "fromCache": false
     }
   ]
