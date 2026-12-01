@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "public-early-warning-v1",
-  "generatedAt": "2026-12-01T08:45:07.785602+00:00",
+  "generatedAt": "2026-12-01T12:18:11.214085+00:00",
   "observations": {
     "DGS10": [
       [
@@ -9782,7 +9782,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "daily"
     },
     {
@@ -9804,7 +9804,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "daily"
     },
     {
@@ -9830,7 +9830,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "weekly"
     },
     {
@@ -9856,7 +9856,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "weekly"
     },
     {
@@ -9882,7 +9882,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "quarterly"
     },
     {
@@ -9904,7 +9904,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "daily"
     },
     {
@@ -9926,7 +9926,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "frequency": "daily"
     },
     {
@@ -9954,7 +9954,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "동일 날짜 SOFR·IORB 자료 갱신 확인 필요",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "id": "GZ_SPREAD",
@@ -9972,8 +9972,8 @@
       "change": 0.07767714768522072,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "id": "EBP",
@@ -9991,8 +9991,8 @@
       "change": 0.11802557281568216,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00"
     }
   ],
   "credit": {
@@ -10014,8 +10014,8 @@
       "topic": "은행·대출",
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
@@ -10025,8 +10025,8 @@
       "topic": "은행·대출",
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Bowman, Modernizing Banking Supervision: A Shared Agenda for the Americas",
@@ -10037,7 +10037,7 @@
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
@@ -10047,8 +10047,8 @@
       "topic": "기타 발표",
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Federal Reserve announces College Fed Challenge winners",
@@ -10058,8 +10058,8 @@
       "topic": "기타 발표",
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Cook, The U.S. Economy in Global Context",
@@ -10070,7 +10070,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve balances",
@@ -10080,8 +10080,8 @@
       "topic": "기타 발표",
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Waller, Opening Remarks",
@@ -10092,7 +10092,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of First Security Bancorp",
@@ -10102,8 +10102,8 @@
       "topic": "기타 발표",
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Jefferson, Monetary Policy amid Frequent and Complex Shocks",
@@ -10114,7 +10114,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
@@ -10124,8 +10124,8 @@
       "topic": "기타 발표",
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00"
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Barr, Investing in America’s Underserved Communities",
@@ -10136,7 +10136,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "title": "Waller, Considerations at the Intersection of Payments and Tokenized Markets",
@@ -10147,26 +10147,25 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
-      "status": "unavailable",
-      "fromCache": true,
-      "lastSuccessAt": "2026-12-01T08:15:43.824772+00:00",
-      "fetchError": "HTTPError"
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
+      "status": "ready",
+      "fromCache": false,
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "lastAttemptAt": "2026-12-01T08:45:07.785602+00:00",
+      "lastAttemptAt": "2026-12-01T12:18:11.214085+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-01T08:45:07.785602+00:00"
+      "lastSuccessAt": "2026-12-01T12:18:11.214085+00:00"
     }
   ],
   "errors": [
@@ -10176,8 +10175,7 @@
     "STLFSI4: csv: TimeoutError; table: TimeoutError",
     "DRTSCILM: csv: TimeoutError; table: TimeoutError",
     "SOFR: csv: TimeoutError; table: TimeoutError",
-    "IORB: csv: TimeoutError; table: TimeoutError",
-    "Fed 발표: HTTPError"
+    "IORB: csv: TimeoutError; table: TimeoutError"
   ],
   "newsScope": "Fed 공식 발표·연설, 최근 14일. 키워드 주제 분류이며 기사 본문 분석이나 악재 확정이 아님. 기업뉴스·실적·사모신용 환매 전체를 감시하지 않음.",
   "exclusions": [
