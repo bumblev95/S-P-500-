@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "display-only",
   "mode": "shadow-only",
-  "generatedAt": 1796126074115,
+  "generatedAt": 1796206798531,
   "staleAfterMs": 1800000,
   "automaticPromotion": false,
   "defaultStrategyChanged": false,
@@ -19,7 +19,7 @@
     "thresholdR": 0.1
   },
   "sources": {
-    "decisionRecords": 353,
+    "decisionRecords": 354,
     "closedTrades": {
       "control-three": 20,
       "control-one": 9,
@@ -28,7 +28,7 @@
   },
   "forecastResearch": {
     "model": "completed-error-adapter-v1:pooled-hgb-pattern-v3-medium-long",
-    "generatedAt": "2026-12-01T08:45:06+00:00",
+    "generatedAt": "2026-12-01T21:59:44+00:00",
     "horizons": {
       "126": {
         "status": "research",
@@ -73,8 +73,8 @@
       "incumbentThresholdR": 0.1,
       "baseModelId": "momentum14-breakout3-boost-2026-frozen-v1",
       "activity": "collecting",
-      "observations": 263,
-      "latestObservationAt": 1796126073429,
+      "observations": 264,
+      "latestObservationAt": 1796206797912,
       "initialTrainingTrades": 3,
       "assessment": {
         "schemaVersion": 1,
@@ -95,7 +95,7 @@
           "stressCostMultiplier": 2,
           "maxDrawdown": 0.1
         },
-        "asOf": 1796126073429,
+        "asOf": 1796206797912,
         "status": "insufficient",
         "promotionCandidate": false,
         "automaticPromotion": false,
@@ -123,10 +123,10 @@
           "identicalCurveTimes": true,
           "chronology": true,
           "noBackfill": true,
-          "observations": 263,
+          "observations": 264,
           "firstAt": 1790996520188,
-          "lastAt": 1796126073429,
-          "forwardDays": 59.13985450231481,
+          "lastAt": 1796206797912,
+          "forwardDays": 60.074165648148146,
           "comparison": "Whole paired accounts, including rejected signals, unfilled orders, cash and all losses; no matched-winner trade intersection."
         },
         "purgedWalkForward": {
@@ -151,9 +151,9 @@
           "maxEntryExposure": 0.4525119136246215,
           "maxConcurrentPositions": 1,
           "maxLeverage": 5,
-          "dailyVolatility": 0.005359342017177569,
+          "dailyVolatility": 0.005316507469695839,
           "worstDailyLoss": 0.009731881977371959,
-          "tailDailyLoss": 0.007529590098653838,
+          "tailDailyLoss": 0.007167140508693021,
           "funding": -14.283518531075991,
           "estimatedFundingHours": 0,
           "fees": 11.993215100467452,
@@ -177,9 +177,9 @@
           "maxEntryExposure": 0.4525119136246215,
           "maxConcurrentPositions": 1,
           "maxLeverage": 5,
-          "dailyVolatility": 0.005359342017177569,
+          "dailyVolatility": 0.005316507469695839,
           "worstDailyLoss": 0.009731881977371959,
-          "tailDailyLoss": 0.007529590098653838,
+          "tailDailyLoss": 0.007167140508693021,
           "funding": -14.283518531075991,
           "estimatedFundingHours": 0,
           "fees": 11.993215100467452,
@@ -188,10 +188,10 @@
           "pendingOrders": 0
         }
       },
-      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1796126073429-f39889af8bf3.json",
-      "assessmentHash": "f39889af8bf382807e547f8894df37b63fe672fc0e79aa996fb541a5d2f5ac34",
+      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1796206797912-ada4f7e9c08b.json",
+      "assessmentHash": "ada4f7e9c08b7458d6785b14b4a3d42d747208f34f9b594a8893432e3a0775f2",
       "candidatePath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/candidate.json",
-      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1796126073429-db43d0a8e62d.json"
+      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1796206797912-74485541d78b.json"
     },
     {
       "version": "shadow-threshold-v1-1790847209063-32d1b0a79b74",
