@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T19:38:29.174616+00:00",
+  "generatedAt": "2026-12-05T01:53:36.102477+00:00",
   "rankings": {
     "buy": [],
     "sell": [],
     "asOf": null,
     "eligibleCount": 0,
-    "evaluatedAt": "2026-12-04T19:38:29.174Z",
+    "evaluatedAt": "2026-12-05T01:53:36.102Z",
     "priceAsOf": "2026-11-27",
     "priceGeneratedAt": "2026-11-28T00:56:08+00:00",
     "marketGeneratedAt": "2026-12-04T19:08:29.751112+00:00",
@@ -15,12 +15,12 @@
     "priceMaxAgeDays": 5,
     "marketMaxAgeDays": 3
   },
-  "brief": "기술 강세 · 커뮤니케이션 약세",
+  "brief": "시장 마감 자료 확인 중",
   "recap": {
-    "asOf": "2026-12-03",
+    "asOf": "2026-12-04",
     "weekStart": "2026-11-30",
     "weekEnd": "2026-12-04",
-    "weekComplete": false,
+    "weekComplete": true,
     "timezone": "America/New_York",
     "method": "sector-etf-unadjusted-close-price-return",
     "indices": [
@@ -28,46 +28,46 @@
         "symbol": "^GSPC",
         "name": "S&P 500",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-03",
-        "close": 7405.97998046875,
-        "day": 0.06377582996981435,
-        "dayBaseDate": "2026-12-02",
-        "week": 1.4866720284558488,
+        "asOf": "2026-12-04",
+        "close": 7297.06982421875,
+        "day": -1.4705704921863294,
+        "dayBaseDate": "2026-12-03",
+        "week": -0.005761023896544426,
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "^IXIC",
         "name": "나스닥 종합",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-03",
-        "close": 24773.01953125,
-        "day": 0.3402719121686548,
-        "dayBaseDate": "2026-12-02",
-        "week": 2.666941011003132,
+        "asOf": "2026-12-04",
+        "close": 24186.779296875,
+        "day": -2.366446422227564,
+        "dayBaseDate": "2026-12-03",
+        "week": 0.2373828586377691,
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "^DJI",
         "name": "다우",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-03",
-        "close": 51156.87109375,
-        "day": -0.19597048409396578,
-        "dayBaseDate": "2026-12-02",
-        "week": 0.7522011388337857,
+        "asOf": "2026-12-04",
+        "close": 50760.7890625,
+        "day": -0.7742499155668492,
+        "dayBaseDate": "2026-12-03",
+        "week": -0.027872693415376126,
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       }
     ],
     "sectors": [
@@ -83,8 +83,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLC",
@@ -98,8 +98,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLY",
@@ -113,8 +113,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLF",
@@ -128,8 +128,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLI",
@@ -143,8 +143,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLV",
@@ -158,8 +158,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLP",
@@ -173,8 +173,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLRE",
@@ -188,8 +188,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLU",
@@ -203,8 +203,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLB",
@@ -218,8 +218,8 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       },
       {
         "symbol": "XLE",
@@ -233,59 +233,39 @@
         "weekBaseDate": "2026-11-27",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-        "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00"
+        "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+        "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00"
       }
     ]
   },
   "news": [
     {
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "publishedAt": "2026-12-04T19:36:23+00:00",
-      "firstPublishedAt": "2026-12-04T17:33:51+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "publishedAt": "2026-12-05T01:32:28+00:00",
+      "firstPublishedAt": "2026-12-05T01:32:28+00:00",
+      "source": "BBC 경제",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "8821d07af8feb6b767d112ce372d031067d17dcc411ffbad1cde701f14371749",
-      "headlineKo": "네오 클라우드, 칩 주식은 WSJ에 따르면 OPENAI 4분기 매출 약점",
-      "summaryKo": "ChatGPT 제조업체 OpenAI는 WSJ에 따르면 4분기 내적 수익 목표보다 뒤떨어지고 있으며, 이는 2027년 잠재적인 IPO에 영향을 미칠 수 있습니다.",
+      "sourceHash": "43c5952c8e10b43489fad2bb864f751ce741e7e028b786bbeff7982d5ee78229",
+      "translationMethod": "machine-translation",
+      "headlineKo": "워런 버핏은 수십억 달러를 벌어들였습니다. 돈에 대한 그의 접근법에서 배울 수 있는 것은 다음과 같습니다.",
+      "summaryKo": "전문가들은 평범한 사람들이 버핏의 돈에 대한 접근법에서 배울 수 있는 많은 것들을 가지고 있다고 말합니다. 당신이 전문적인 투자자가 아니더라도 말이죠.",
       "translationStatus": "ready",
-      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "publishedAt": "2026-12-04T19:28:52+00:00",
-      "firstPublishedAt": "2026-12-04T19:28:52+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "f97d98d06d94ac98bd1cf70f2bf7205140ebb6fa946f80a0bdf932714c4971d7",
-      "translationMethod": "machine-translation",
-      "headlineKo": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "summaryKo": "이카언 엔터프라이즈의 채권 수익률은 불안한 수준에 도달했습니다.",
-      "translationStatus": "headline-fallback",
-      "translationVersion": "home-news-ko-v2",
-      "headlineFallbackVersion": "home-headline-quality-v3"
     },
     {
       "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
       "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-      "publishedAt": "2026-12-04T19:19:38+00:00",
+      "publishedAt": "2026-12-04T23:34:48+00:00",
       "firstPublishedAt": "2026-12-04T19:12:04+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -298,32 +278,32 @@
       "translationVersion": "home-news-ko-v2"
     },
     {
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "publishedAt": "2026-12-04T19:08:18+00:00",
-      "firstPublishedAt": "2026-12-04T19:08:18+00:00",
+      "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+      "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+      "publishedAt": "2026-12-04T21:42:58+00:00",
+      "firstPublishedAt": "2026-12-04T18:25:37+00:00",
       "source": "CNBC 주요",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "9af91d702fab930ce12636026bab7faaa7b0b1a92d4648e9460978605fe84945",
-      "translationMethod": "machine-translation",
-      "headlineKo": "젠센 후앙은 11월까지 고위 수준의 보안 허가를 받았습니다.",
-      "summaryKo": "허영은 상원의 은행위원회 앞에서 증언하는 동안 보안 허가에 대해 반복적으로 질문을 받았고 그의 답변은 더 많은 의문을 제기했습니다.",
+      "sourceHash": "9bc708ce0993bf842cb869eb290d2735f4926a2584ef460c2450a8746e1e1405",
+      "headlineKo": "크 채권 수익률은 CCC의 스트레스가 증가함에 따라 18%에 달한다.",
+      "summaryKo": "CCC 및 아래의 쓰레기 채권은 스프레드가 확대됨에 따라 18% 이상 수익률을 내고 있으며, 더 높은 품질의 BB채는 여전히 회복탄력하다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "publishedAt": "2026-12-04T18:33:59+00:00",
+      "publishedAt": "2026-12-04T21:14:42+00:00",
       "firstPublishedAt": "2026-12-04T18:33:59+00:00",
       "source": "BBC 경제",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -334,64 +314,82 @@
       "translationStatus": "ready",
       "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAt": "2026-12-04T21:11:46+00:00",
+      "firstPublishedAt": "2026-12-04T21:11:46+00:00",
+      "source": "CNBC 주요",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "fab8910d381be1f7243cfbe135bded32069217f1b3d44718adb322b7923aa3b7",
+      "translationMethod": "machine-translation",
+      "headlineKo": "11월 예상치 못한 일자리 감소 이후 10년 기획재정 수익률 하락",
+      "summaryKo": "지난 11월 경제는 예기치 않게 6,000개의 일자리를 잃었기 때문에 미국 정부 채권 금리가 금요일 낮았다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "status": "unavailable",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:12:27.851587+00:00",
-      "fromCache": true,
-      "error": "HTTPError"
+      "status": "ready",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     }
   ],

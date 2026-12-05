@@ -3,10 +3,6 @@
     "^GSPC": {
       "rows": [
         {
-          "date": "2026-11-04",
-          "close": 7688.6201171875
-        },
-        {
           "date": "2026-11-05",
           "close": 7353.72998046875
         },
@@ -85,16 +81,16 @@
         {
           "date": "2026-12-03",
           "close": 7405.97998046875
+        },
+        {
+          "date": "2026-12-04",
+          "close": 7297.06982421875
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "^IXIC": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 25736.509765625
-        },
         {
           "date": "2026-11-05",
           "close": 24315.0
@@ -174,16 +170,16 @@
         {
           "date": "2026-12-03",
           "close": 24773.01953125
+        },
+        {
+          "date": "2026-12-04",
+          "close": 24186.779296875
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "^DJI": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 53356.12109375
-        },
         {
           "date": "2026-11-05",
           "close": 51523.05859375
@@ -263,16 +259,16 @@
         {
           "date": "2026-12-03",
           "close": 51156.87109375
+        },
+        {
+          "date": "2026-12-04",
+          "close": 50760.7890625
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLK": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 176.5
-        },
         {
           "date": "2026-11-05",
           "close": 162.3800048828125
@@ -354,14 +350,10 @@
           "close": 167.08999633789062
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLC": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 104.95999908447266
-        },
         {
           "date": "2026-11-05",
           "close": 104.33999633789062
@@ -443,14 +435,10 @@
           "close": 108.62999725341797
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLY": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 122.33000183105469
-        },
         {
           "date": "2026-11-05",
           "close": 117.63999938964844
@@ -532,14 +520,10 @@
           "close": 120.7699966430664
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLF": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 59.20000076293945
-        },
         {
           "date": "2026-11-05",
           "close": 57.5
@@ -621,14 +605,10 @@
           "close": 56.599998474121094
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLI": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 169.4600067138672
-        },
         {
           "date": "2026-11-05",
           "close": 162.47000122070312
@@ -710,14 +690,10 @@
           "close": 172.3000030517578
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLV": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 189.66000366210938
-        },
         {
           "date": "2026-11-05",
           "close": 184.91000366210938
@@ -799,14 +775,10 @@
           "close": 182.52000427246094
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLP": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 91.94000244140625
-        },
         {
           "date": "2026-11-05",
           "close": 91.25
@@ -888,14 +860,10 @@
           "close": 91.69999694824219
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLRE": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 45.119998931884766
-        },
         {
           "date": "2026-11-05",
           "close": 44.29999923706055
@@ -977,14 +945,10 @@
           "close": 43.88999938964844
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLU": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 43.61000061035156
-        },
         {
           "date": "2026-11-05",
           "close": 43.29999923706055
@@ -1066,14 +1030,10 @@
           "close": 44.650001525878906
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLB": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 53.900001525878906
-        },
         {
           "date": "2026-11-05",
           "close": 52.33000183105469
@@ -1155,14 +1115,10 @@
           "close": 52.20000076293945
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     },
     "XLE": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "close": 63.52000045776367
-        },
         {
           "date": "2026-11-05",
           "close": 61.630001068115234
@@ -1244,59 +1200,38 @@
           "close": 62.83000183105469
         }
       ],
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00"
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00"
     }
   },
   "news": [
     {
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "publishedAt": "2026-12-04T19:36:23+00:00",
-      "firstPublishedAt": "2026-12-04T17:33:51+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "publishedAt": "2026-12-05T01:32:28+00:00",
+      "firstPublishedAt": "2026-12-05T01:32:28+00:00",
+      "source": "BBC 경제",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "8821d07af8feb6b767d112ce372d031067d17dcc411ffbad1cde701f14371749",
-      "sourceExcerpt": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
-      "headlineKo": "네오 클라우드, 칩 주식은 WSJ에 따르면 OPENAI 4분기 매출 약점",
-      "summaryKo": "ChatGPT 제조업체 OpenAI는 WSJ에 따르면 4분기 내적 수익 목표보다 뒤떨어지고 있으며, 이는 2027년 잠재적인 IPO에 영향을 미칠 수 있습니다.",
+      "sourceHash": "43c5952c8e10b43489fad2bb864f751ce741e7e028b786bbeff7982d5ee78229",
+      "sourceExcerpt": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "translationMethod": "machine-translation",
+      "headlineKo": "워런 버핏은 수십억 달러를 벌어들였습니다. 돈에 대한 그의 접근법에서 배울 수 있는 것은 다음과 같습니다.",
+      "summaryKo": "전문가들은 평범한 사람들이 버핏의 돈에 대한 접근법에서 배울 수 있는 많은 것들을 가지고 있다고 말합니다. 당신이 전문적인 투자자가 아니더라도 말이죠.",
       "translationStatus": "ready",
-      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "publishedAt": "2026-12-04T19:28:52+00:00",
-      "firstPublishedAt": "2026-12-04T19:28:52+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "f97d98d06d94ac98bd1cf70f2bf7205140ebb6fa946f80a0bdf932714c4971d7",
-      "sourceExcerpt": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
-      "translationMethod": "machine-translation",
-      "headlineKo": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "summaryKo": "이카언 엔터프라이즈의 채권 수익률은 불안한 수준에 도달했습니다.",
-      "translationStatus": "headline-fallback",
-      "translationVersion": "home-news-ko-v2",
-      "headlineFallbackVersion": "home-headline-quality-v3"
     },
     {
       "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
       "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-      "publishedAt": "2026-12-04T19:19:38+00:00",
+      "publishedAt": "2026-12-04T23:34:48+00:00",
       "firstPublishedAt": "2026-12-04T19:12:04+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1310,53 +1245,33 @@
       "translationVersion": "home-news-ko-v2"
     },
     {
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "publishedAt": "2026-12-04T19:08:18+00:00",
-      "firstPublishedAt": "2026-12-04T19:08:18+00:00",
+      "url": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "publishedAt": "2026-12-04T22:03:36+00:00",
+      "firstPublishedAt": "2026-12-04T22:03:36+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "9af91d702fab930ce12636026bab7faaa7b0b1a92d4648e9460978605fe84945",
-      "sourceExcerpt": "Huang was repeatedly asked about his security clearance during his testimony before the Senate banking committee — and his answers only raised more questions.",
+      "sourceHash": "1cbcfbec91f11df9889dafc42acc69c896c95da6769a2341c47aa8c110906138",
+      "sourceExcerpt": "Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
       "translationMethod": "machine-translation",
-      "headlineKo": "젠센 후앙은 11월까지 고위 수준의 보안 허가를 받았습니다.",
-      "summaryKo": "허영은 상원의 은행위원회 앞에서 증언하는 동안 보안 허가에 대해 반복적으로 질문을 받았고 그의 답변은 더 많은 의문을 제기했습니다.",
-      "translationStatus": "ready",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "publishedAt": "2026-12-04T18:33:59+00:00",
-      "firstPublishedAt": "2026-12-04T18:33:59+00:00",
-      "source": "BBC 경제",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "c8a3a9bfc380aa74d44042362083116963819ab8e9036477f78b71b586c4f096",
-      "sourceExcerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "headlineKo": "Nvidia 주가가 하락하고 미국 시장은 지속적인 인공지능 우려로 슬라이드",
-      "summaryKo": "기술과 인공지능의 몇 가지 핵심 문제는 투자자들에게 영향을 미쳤고, 주요 인공지능 주식 및 더 넓은 미국 시장이 감소했습니다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
+      "headlineKo": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "summaryKo": "하워드 루트닉 상무부 장관은 투자가 265억 달러로 증가한 후 TSMC의 획기적인 연설에서",
+      "translationStatus": "unavailable",
       "translationVersion": "home-news-ko-v2"
     },
     {
       "url": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
       "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "publishedAt": "2026-12-04T18:25:37+00:00",
+      "publishedAt": "2026-12-04T21:42:58+00:00",
       "firstPublishedAt": "2026-12-04T18:25:37+00:00",
       "source": "CNBC 주요",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1370,53 +1285,108 @@
       "translationVersion": "home-news-ko-v2"
     },
     {
-      "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
-      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
-      "publishedAt": "2026-12-04T18:21:51+00:00",
-      "firstPublishedAt": "2026-12-04T18:21:51+00:00",
-      "source": "CNBC 주요",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm",
+      "title": "Federal Reserve Board announces approval of application by First Bancorp",
+      "publishedAt": "2026-12-04T21:30:00+00:00",
+      "firstPublishedAt": "2026-12-04T21:30:00+00:00",
+      "source": "Fed 발표",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "5e4d55d0a57be9c2dd58b86b00a20e8c3b77e4f7af9f62d34532d538b83cf56b",
-      "sourceExcerpt": "Connecticut Attorney General William Tong urged Yale to disclose prediction market holdings and avoid investments in companies he said violate state law.",
-      "headlineKo": "코네티컷 법무장관은 예일에서 예측 시장의 관계를 공개하도록 요청했습니다",
-      "summaryKo": "코네티컷 주 검찰총장 윌리엄 톤은 예일을 예측 시장 점유율을 공개하고",
+      "translationStatus": "unavailable",
+      "summaryError": "ValueError"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "publishedAt": "2026-12-04T21:14:42+00:00",
+      "firstPublishedAt": "2026-12-04T18:33:59+00:00",
+      "source": "BBC 경제",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "c8a3a9bfc380aa74d44042362083116963819ab8e9036477f78b71b586c4f096",
+      "sourceExcerpt": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "headlineKo": "Nvidia 주가가 하락하고 미국 시장은 지속적인 인공지능 우려로 슬라이드",
+      "summaryKo": "기술과 인공지능의 몇 가지 핵심 문제는 투자자들에게 영향을 미쳤고, 주요 인공지능 주식 및 더 넓은 미국 시장이 감소했습니다.",
       "translationStatus": "ready",
       "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
-      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-      "publishedAt": "2026-12-04T17:53:54+00:00",
-      "firstPublishedAt": "2026-12-04T17:53:54+00:00",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "publishedAt": "2026-12-04T21:11:46+00:00",
+      "firstPublishedAt": "2026-12-04T21:11:46+00:00",
       "source": "CNBC 주요",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
-      "sourceHash": "0d23a0a6cf1774c9f80bb89c1fee2e5b7006aa87f7767f1cbd012aac759be049",
-      "sourceExcerpt": "Wealthy investors have rushed into tax-aware long short portfolios.",
-      "headlineKo": "슈바브, 피델리티 세금에 대해 잘 알고 있는 긴 단기 계좌 변경은 일부 부유한 고객들을 경쟁자 쪽으로 밀어넣습니다",
-      "summaryKo": "부유한 투자자들은 세금을 잘 알고 있는 긴 단기 포트폴리오에 급격히 뛰어들었습니다.",
-      "translationStatus": "ready",
+      "sourceHash": "fab8910d381be1f7243cfbe135bded32069217f1b3d44718adb322b7923aa3b7",
+      "sourceExcerpt": "Treasury yields were lower on Friday as the economy unexpectedly lost 6,000 jobs in November.",
       "translationMethod": "machine-translation",
+      "headlineKo": "11월 예상치 못한 일자리 감소 이후 10년 기획재정 수익률 하락",
+      "summaryKo": "지난 11월 경제는 예기치 않게 6,000개의 일자리를 잃었기 때문에 미국 정부 채권 금리가 금요일 낮았다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+      "publishedAt": "2026-12-04T20:51:32+00:00",
+      "firstPublishedAt": "2026-12-04T20:51:32+00:00",
+      "source": "CNBC 주요",
+      "category": "주식시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "f0230babde8c45733e4673a49db15b9edec8af4d76943386a0a7b1ce76355d33",
+      "sourceExcerpt": "Brockman's memo comes as OpenAI is gearing up for a potentially massive IPO that is expected to take place next year.",
+      "translationMethod": "machine-translation",
+      "headlineKo": "오픈AI는 직원들에게 공기업으로서의 압박에 '입을 기울여야' 한다고 말합니다.",
+      "summaryKo": "브록먼의 메모는 OpenAI가 내년에 열릴 가능성이 큰 IPO를 준비하고 있는 상황에서 나온다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
+      "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
+      "publishedAt": "2026-12-04T20:25:04+00:00",
+      "firstPublishedAt": "2026-12-04T20:25:04+00:00",
+      "source": "CNBC 주요",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "93b027c9241fb06ea79ff792dfdc9e242ccc273cfa758e68a98417260252f215",
+      "sourceExcerpt": "As the price of bitcoin falls, investors may weigh tax-loss harvesting before year-end.",
+      "translationMethod": "machine-translation",
+      "headlineKo": "비트코인 가격이 하락함에 따라 투자자들은 세금 면제를 받을 수 있습니다.",
+      "summaryKo": "비트코인의 가격이 하락함에 따라 투자자들은 연말 전에 세금 손실을 회수하는 것을 고려할 수 있습니다.",
+      "translationStatus": "ready",
       "translationVersion": "home-news-ko-v2"
     },
     {
       "url": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
       "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-      "publishedAt": "2026-12-04T17:00:01+00:00",
+      "publishedAt": "2026-12-04T20:11:40+00:00",
       "firstPublishedAt": "2026-12-04T17:00:01+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1430,44 +1400,97 @@
       "translationVersion": "home-news-ko-v2"
     },
     {
+      "url": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "publishedAt": "2026-12-04T19:49:21+00:00",
+      "firstPublishedAt": "2026-12-04T19:49:21+00:00",
+      "source": "CNBC 주요",
+      "category": "주식시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "28f50f1822e4f9d19fef257c1e7acba14296e56b6d0afdfb97c46ae3c8bbb193",
+      "sourceExcerpt": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "translationMethod": "machine-translation",
+      "headlineKo": "인공지능 주식은 오픈아이스 성장에 대한 불안감으로 슬라이드",
+      "summaryKo": "매주 평일, 투자 클럽은 Homestretch를 발매합니다. 마지막 거래시간에 맞춰 실행 가능한 오후 업데이트입니다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "publishedAt": "2026-12-04T19:28:52+00:00",
+      "firstPublishedAt": "2026-12-04T19:28:52+00:00",
+      "source": "CNBC 주요",
+      "category": "주식시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "f97d98d06d94ac98bd1cf70f2bf7205140ebb6fa946f80a0bdf932714c4971d7",
+      "sourceExcerpt": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
+      "headlineKo": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "summaryKo": "이카언 엔터프라이즈의 채권 수익률은 불안한 수준에 도달했습니다.",
+      "translationStatus": "headline-fallback",
+      "translationMethod": "machine-translation",
+      "translationVersion": "home-news-ko-v2",
+      "headlineFallbackVersion": "home-headline-quality-v3"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "publishedAt": "2026-12-04T19:08:18+00:00",
+      "firstPublishedAt": "2026-12-04T19:08:18+00:00",
+      "source": "CNBC 주요",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": ""
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+      "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "publishedAt": "2026-12-04T18:21:51+00:00",
+      "firstPublishedAt": "2026-12-04T18:21:51+00:00",
+      "source": "CNBC 주요",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": ""
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "publishedAt": "2026-12-04T17:53:54+00:00",
+      "firstPublishedAt": "2026-12-04T17:53:54+00:00",
+      "source": "CNBC 주요",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": ""
+    },
+    {
       "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
       "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
       "publishedAt": "2026-12-04T15:52:20+00:00",
       "firstPublishedAt": "2026-12-04T15:52:20+00:00",
-      "source": "CNBC 경제",
-      "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "d704ad6686b396628bbf1f508dbfbcc4e499810989c0a0772febc796c51c60dc",
-      "sourceExcerpt": "The new payroll numbers counter earlier signs of labor market stability, though the unemployment rate edged lower.",
-      "headlineKo": "일자리 시장은 11월에 '충격적인' 6,000의 하락으로 브레이크를 부딪히고, 연방준비제도에 대한 그림을 흐리게 했습니다.",
-      "summaryKo": "새로운 임금 번호는 노동 시장의 안정성의 이전 징후에 대항하지만 실업률은 낮아졌다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
-      "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-      "publishedAt": "2026-12-04T15:15:11+00:00",
-      "firstPublishedAt": "2026-12-04T15:15:11+00:00",
       "source": "CNBC 주요",
-      "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "category": "Fed·금리",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "f5c9249fa3af4687c60f14036b13b90be6c5be860989d73520b75a649e43da60",
-      "sourceExcerpt": "production, a South American energy renewal, OPEC boosting output, and now non-OPEC member UAE raising volumes, 2027 is a year that could bring a lot of oil to market.",
-      "headlineKo": "브라이언 솔리반: 왜 석유가 내년에 배럴당 60달러로 떨어질 수 있을까요?",
-      "summaryKo": "생산, 남미 에너지 재생, OPEC의 생산 증가, 그리고 현재 OPEC 회원국인 UAE가 생산량을 늘리는 2027년은 많은 석유를 시장에 내놓을 수 있는 해입니다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
+      "importanceReason": ""
     },
     {
       "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
@@ -1476,18 +1499,11 @@
       "firstPublishedAt": "2026-12-04T14:59:42+00:00",
       "source": "BBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
-      "importanceReason": "주요 경제지표·정책 또는 국제 사건 보도",
-      "sourceHash": "db7a96f5918af8f8bba5bb1f0042b7cbed67114c14b87f29320ef93abaedbb45",
-      "sourceExcerpt": "Economists had expected the economy to add 90,000 in the month.",
-      "headlineKo": "연방준비제도의 결정에 앞서 11월에 미국의 일자리 수가 6천 명 감소했습니다.",
-      "summaryKo": "경제학자들은 경제가 한 달에 9만 명이 늘어날 것으로 예상했다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
+      "importanceReason": "주요 경제지표·정책 또는 국제 사건 보도"
     },
     {
       "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
@@ -1496,7 +1512,7 @@
       "firstPublishedAt": "2026-12-04T14:00:32+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1507,9 +1523,9 @@
       "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
       "publishedAt": "2026-12-04T13:57:27+00:00",
       "firstPublishedAt": "2026-12-04T13:57:27+00:00",
-      "source": "CNBC 주요",
+      "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1522,7 +1538,7 @@
       "firstPublishedAt": "2026-12-04T13:39:52+00:00",
       "source": "CNBC 주요",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1535,7 +1551,7 @@
       "firstPublishedAt": "2026-12-04T13:26:00+00:00",
       "source": "BBC 경제",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1548,20 +1564,7 @@
       "firstPublishedAt": "2026-12-03T21:13:49+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
-      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
-      "publishedAt": "2026-12-04T12:26:31+00:00",
-      "firstPublishedAt": "2026-12-04T12:26:31+00:00",
-      "source": "CNBC 주요",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1574,7 +1577,7 @@
       "firstPublishedAt": "2026-12-04T10:18:39+00:00",
       "source": "BBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1587,7 +1590,7 @@
       "firstPublishedAt": "2026-12-04T09:59:28+00:00",
       "source": "BBC 국제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1600,7 +1603,7 @@
       "firstPublishedAt": "2026-12-03T02:44:30+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1613,7 +1616,7 @@
       "firstPublishedAt": "2026-12-04T06:26:00+00:00",
       "source": "BBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1626,7 +1629,7 @@
       "firstPublishedAt": "2026-12-04T04:46:16+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1639,7 +1642,7 @@
       "firstPublishedAt": "2026-12-04T01:51:56+00:00",
       "source": "BBC 경제",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1652,7 +1655,7 @@
       "firstPublishedAt": "2026-12-03T17:51:43+00:00",
       "source": "BBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1665,7 +1668,7 @@
       "firstPublishedAt": "2026-12-03T21:28:10+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1678,7 +1681,7 @@
       "firstPublishedAt": "2026-12-03T18:15:25+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1691,20 +1694,7 @@
       "firstPublishedAt": "2026-12-03T19:08:31+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cw9876neegg6o?at_medium=RSS&at_campaign=rss",
-      "title": "Scottish Budget 2027-28: What could you be paying in tax?",
-      "publishedAt": "2026-12-03T19:07:34+00:00",
-      "firstPublishedAt": "2026-12-03T19:07:34+00:00",
-      "source": "BBC 경제",
-      "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1717,7 +1707,7 @@
       "firstPublishedAt": "2026-12-03T12:00:01+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1730,7 +1720,7 @@
       "firstPublishedAt": "2026-12-03T00:01:15+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1743,7 +1733,7 @@
       "firstPublishedAt": "2026-12-03T00:31:39+00:00",
       "source": "BBC 국제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1756,7 +1746,7 @@
       "firstPublishedAt": "2026-12-03T00:08:05+00:00",
       "source": "BBC 경제",
       "category": "전쟁·국제",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1769,7 +1759,7 @@
       "firstPublishedAt": "2026-12-02T14:50:22+00:00",
       "source": "BBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1782,7 +1772,7 @@
       "firstPublishedAt": "2026-12-02T13:53:43+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1795,33 +1785,7 @@
       "firstPublishedAt": "2026-12-01T02:56:04+00:00",
       "source": "CNBC 금융",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
-      "title": "Where will Warren Buffett's billions go?",
-      "publishedAt": "2026-12-02T13:11:25+00:00",
-      "firstPublishedAt": "2026-12-02T13:11:25+00:00",
-      "source": "BBC 경제",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
-      "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
-      "publishedAt": "2026-12-02T09:37:40+00:00",
-      "firstPublishedAt": "2026-12-02T09:37:40+00:00",
-      "source": "BBC 경제",
-      "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1834,7 +1798,7 @@
       "firstPublishedAt": "2026-12-02T08:28:24+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1847,7 +1811,7 @@
       "firstPublishedAt": "2026-12-02T01:10:27+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1860,9 +1824,9 @@
       "firstPublishedAt": "2026-12-01T21:00:00+00:00",
       "source": "Fed 발표",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:12:27.851587+00:00",
-      "fromCache": true,
-      "sourceStatus": "unavailable",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": ""
     },
@@ -1873,7 +1837,7 @@
       "firstPublishedAt": "2026-12-01T19:57:38+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1886,7 +1850,7 @@
       "firstPublishedAt": "2026-12-01T11:23:18+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1899,7 +1863,7 @@
       "firstPublishedAt": "2026-12-01T08:27:32+00:00",
       "source": "CNBC 경제",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1912,7 +1876,7 @@
       "firstPublishedAt": "2026-12-01T01:12:25+00:00",
       "source": "CNBC 경제",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1925,7 +1889,7 @@
       "firstPublishedAt": "2026-11-30T11:06:32+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -1938,7 +1902,7 @@
       "firstPublishedAt": "2026-11-30T01:56:07+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1951,7 +1915,7 @@
       "firstPublishedAt": "2026-11-28T06:00:01+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1964,7 +1928,7 @@
       "firstPublishedAt": "2026-11-25T14:01:07+00:00",
       "source": "CNBC 경제",
       "category": "전쟁·국제",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1977,7 +1941,7 @@
       "firstPublishedAt": "2026-11-25T12:26:41+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -1990,7 +1954,7 @@
       "firstPublishedAt": "2026-11-27T12:47:08+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2003,7 +1967,7 @@
       "firstPublishedAt": "2026-11-25T04:06:01+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2016,7 +1980,7 @@
       "firstPublishedAt": "2026-11-26T15:28:26+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2029,7 +1993,7 @@
       "firstPublishedAt": "2026-11-27T01:38:00+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2042,7 +2006,7 @@
       "firstPublishedAt": "2026-11-26T13:19:25+00:00",
       "source": "CNBC 금융",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2055,7 +2019,7 @@
       "firstPublishedAt": "2026-11-26T16:00:01+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2068,7 +2032,7 @@
       "firstPublishedAt": "2026-11-26T08:09:39+00:00",
       "source": "CNBC 경제",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2081,7 +2045,7 @@
       "firstPublishedAt": "2026-11-26T01:34:58+00:00",
       "source": "CNBC 금융",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2094,7 +2058,7 @@
       "firstPublishedAt": "2026-11-25T21:56:43+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2107,7 +2071,7 @@
       "firstPublishedAt": "2026-11-25T17:08:03+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2120,7 +2084,7 @@
       "firstPublishedAt": "2026-11-25T14:18:45+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2133,7 +2097,7 @@
       "firstPublishedAt": "2026-11-25T12:25:00+00:00",
       "source": "Fed 연설",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2146,7 +2110,7 @@
       "firstPublishedAt": "2026-11-24T18:34:55+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2159,7 +2123,7 @@
       "firstPublishedAt": "2026-11-24T20:45:57+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2172,7 +2136,7 @@
       "firstPublishedAt": "2026-11-24T18:34:43+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2185,7 +2149,7 @@
       "firstPublishedAt": "2026-11-23T21:02:17+00:00",
       "source": "CNBC 금융",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "important",
@@ -2198,7 +2162,7 @@
       "firstPublishedAt": "2026-11-24T06:55:36+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2211,7 +2175,7 @@
       "firstPublishedAt": "2026-11-22T18:55:05+00:00",
       "source": "CNBC 금융",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2224,7 +2188,7 @@
       "firstPublishedAt": "2026-11-23T21:00:59+00:00",
       "source": "CNBC 경제",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2237,7 +2201,7 @@
       "firstPublishedAt": "2026-11-23T18:00:47+00:00",
       "source": "CNBC 금융",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2250,46 +2214,7 @@
       "firstPublishedAt": "2026-11-21T15:04:56+00:00",
       "source": "CNBC 경제",
       "category": "경제·물가",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261120b.htm",
-      "title": "Federal Reserve announces College Fed Challenge winners",
-      "publishedAt": "2026-11-20T21:15:00+00:00",
-      "firstPublishedAt": "2026-11-20T21:15:00+00:00",
-      "source": "Fed 발표",
-      "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:12:27.851587+00:00",
-      "fromCache": true,
-      "sourceStatus": "unavailable",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.cnbc.com/2026/11/20/warsh-fed-forward-guidance-rate-hikes.html",
-      "title": "Warsh wants Fed officials to talk less. Instead, they’re talking more",
-      "publishedAt": "2026-11-20T21:10:48+00:00",
-      "firstPublishedAt": "2026-11-20T21:10:48+00:00",
-      "source": "CNBC 금융",
-      "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": ""
-    },
-    {
-      "url": "https://www.cnbc.com/2026/11/20/sp-500-8000-kalshi-odds-ai-selloff.html",
-      "title": "Prediction markets outlook for stocks in 2026 dims amid AI sell-off",
-      "publishedAt": "2026-11-20T19:59:03+00:00",
-      "firstPublishedAt": "2026-11-20T19:59:03+00:00",
-      "source": "CNBC 금융",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -2300,58 +2225,57 @@
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "status": "unavailable",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:12:27.851587+00:00",
-      "fromCache": true,
-      "error": "HTTPError"
+      "status": "ready",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
+      "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-04T19:38:29.174616+00:00",
-      "lastSuccessAt": "2026-12-04T19:38:29.174616+00:00",
+      "lastAttemptAt": "2026-12-05T01:53:36.102477+00:00",
+      "lastSuccessAt": "2026-12-05T01:53:36.102477+00:00",
       "fromCache": false
     }
   ]
