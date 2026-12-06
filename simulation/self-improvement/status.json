@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "display-only",
   "mode": "shadow-only",
-  "generatedAt": 1796527926900,
+  "generatedAt": 1796560237809,
   "staleAfterMs": 1800000,
   "automaticPromotion": false,
   "defaultStrategyChanged": false,
@@ -19,7 +19,7 @@
     "thresholdR": 0.1
   },
   "sources": {
-    "decisionRecords": 362,
+    "decisionRecords": 363,
     "closedTrades": {
       "control-three": 22,
       "control-one": 10,
@@ -28,7 +28,7 @@
   },
   "forecastResearch": {
     "model": "completed-error-adapter-v1:pooled-hgb-pattern-v3-medium-long",
-    "generatedAt": "2026-12-06T01:05:45+00:00",
+    "generatedAt": "2026-12-06T11:23:11+00:00",
     "horizons": {
       "126": {
         "status": "research",
@@ -73,8 +73,8 @@
       "incumbentThresholdR": 0.1,
       "baseModelId": "momentum14-breakout3-boost-2026-frozen-v1",
       "activity": "collecting",
-      "observations": 272,
-      "latestObservationAt": 1796527926285,
+      "observations": 273,
+      "latestObservationAt": 1796560236855,
       "initialTrainingTrades": 3,
       "assessment": {
         "schemaVersion": 1,
@@ -95,7 +95,7 @@
           "stressCostMultiplier": 2,
           "maxDrawdown": 0.1
         },
-        "asOf": 1796527926285,
+        "asOf": 1796560236855,
         "status": "insufficient",
         "promotionCandidate": false,
         "automaticPromotion": false,
@@ -123,10 +123,10 @@
           "identicalCurveTimes": true,
           "chronology": true,
           "noBackfill": true,
-          "observations": 272,
+          "observations": 273,
           "firstAt": 1790996520188,
-          "lastAt": 1796527926285,
-          "forwardDays": 63.79092922453704,
+          "lastAt": 1796560236855,
+          "forwardDays": 64.1648941550926,
           "comparison": "Whole paired accounts, including rejected signals, unfilled orders, cash and all losses; no matched-winner trade intersection."
         },
         "purgedWalkForward": {
@@ -188,10 +188,10 @@
           "pendingOrders": 0
         }
       },
-      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1796527926285-fff826cfcb6e.json",
-      "assessmentHash": "fff826cfcb6e7ca76e0ba8999bc948d79a9c006cdc0cf538dd1412edc693343e",
+      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1796560236855-32daced5461d.json",
+      "assessmentHash": "32daced5461d5d2fb62607ce8a3fc8341dbef12a65c3e3f0c6c2d0ac396300a2",
       "candidatePath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/candidate.json",
-      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1796527926285-2ef658607a51.json"
+      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1796560236855-da63ef86f499.json"
     },
     {
       "version": "shadow-threshold-v1-1790847209063-32d1b0a79b74",
