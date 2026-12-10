@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T04:15:45.894987+00:00",
+  "generatedAt": "2026-12-10T07:17:52.929757+00:00",
   "rankings": {
     "buy": [
       {
@@ -68,7 +68,7 @@
     ],
     "asOf": "2026-12-08",
     "eligibleCount": 504,
-    "evaluatedAt": "2026-12-10T04:15:45.894Z",
+    "evaluatedAt": "2026-12-10T07:17:52.929Z",
     "priceAsOf": "2026-12-08",
     "priceGeneratedAt": "2026-12-09T03:08:41+00:00",
     "marketGeneratedAt": "2026-12-09T21:07:36.804014+00:00",
@@ -98,38 +98,38 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "^IXIC",
         "name": "나스닥 종합",
         "icon": "chart-no-axes-combined",
         "asOf": "2026-12-09",
-        "close": 24063.3828125,
-        "day": 0.15513721725908258,
+        "close": 24063.380859375,
+        "day": 0.15512908808190673,
         "dayBaseDate": "2026-12-08",
-        "week": -0.5101815452995928,
+        "week": -0.5101896204756096,
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "^DJI",
         "name": "다우",
         "icon": "chart-no-axes-combined",
         "asOf": "2026-12-09",
-        "close": 50735.19921875,
-        "day": -0.0070982412759934554,
+        "close": 50735.171875,
+        "day": -0.007152132478738249,
         "dayBaseDate": "2026-12-08",
-        "week": -0.05041262010031522,
+        "week": -0.05046648795876685,
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       }
     ],
     "sectors": [
@@ -145,8 +145,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLC",
@@ -160,8 +160,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLY",
@@ -175,8 +175,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLF",
@@ -190,8 +190,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLI",
@@ -205,8 +205,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLV",
@@ -220,8 +220,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLP",
@@ -235,8 +235,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLRE",
@@ -250,8 +250,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLU",
@@ -265,8 +265,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLB",
@@ -280,8 +280,8 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       },
       {
         "symbol": "XLE",
@@ -295,12 +295,88 @@
         "weekBaseDate": "2026-12-04",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-        "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00"
+        "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+        "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00"
       }
     ]
   },
   "news": [
+    {
+      "url": "https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html",
+      "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+      "publishedAt": "2026-12-10T06:46:01+00:00",
+      "firstPublishedAt": "2026-12-10T06:46:01+00:00",
+      "source": "CNBC 주요",
+      "category": "유가·원자재",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "2fd40796d826a4d6dc43b1a579f610b54624138b2bace28709fab517d9dd86ae",
+      "translationMethod": "machine-translation",
+      "headlineKo": "슈퍼마이크로의 전직 영업감독은 Nvidia 칩을 포함한 중국 거래에 대한 지표가 표시된 후 해고되었다고 주장하며 소송을 제기했습니다.",
+      "summaryKo": "전직 영업감독은 슈퍼마이크로와 CEO 찰스 리앙에게 소송을 제기하여 Nvidia 칩 관련 가능한 수출 위반을 지적한 후 해고되었다고 주장했다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html",
+      "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
+      "publishedAt": "2026-12-10T06:34:35+00:00",
+      "firstPublishedAt": "2026-12-10T06:34:35+00:00",
+      "source": "CNBC 주요",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "c9604785736fab3554c422f55fc411c6c6745328f0858de07f48dde0462387a2",
+      "translationMethod": "machine-translation",
+      "headlineKo": "헤지펀드는 인공지능의 변동성 속에서 패배를 당하고 있습니다. 투자자들은 계속해서 그들을 지지할 것인가?",
+      "summaryKo": "헤지펀드는 11월에 3개월 연속으로 기술 변동과 AI 거래의 쇠퇴로 인해 여러 주요 전략 유형에 영향을 미쳤다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/videos/c9j3kp4x214ro?at_medium=RSS&at_campaign=rss",
+      "title": "Can you trim your Christmas food bill?",
+      "publishedAt": "2026-12-10T06:19:52+00:00",
+      "firstPublishedAt": "2026-12-10T06:19:52+00:00",
+      "source": "BBC 경제",
+      "category": "경제·물가",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "fa3a094afc90ca7b04200427d6822e18bc1c41104fd55a40a2ac12f640f55402",
+      "translationMethod": "machine-translation",
+      "headlineKo": "크리스마스 식료품 청구서를 줄일 수 있나요?",
+      "summaryKo": "생활 비용이 계속 가계 예산에 압력을 가하고 있기 때문에 가족들은 돈이 들지 않고 크리스마스를 즐길 수 있는 방법을 찾고 있습니다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
+      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+      "publishedAt": "2026-12-10T05:41:52+00:00",
+      "firstPublishedAt": "2026-12-10T00:25:35+00:00",
+      "source": "CNBC 주요",
+      "category": "국제경제",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "9d1a01d9612b24f4888a8d0ea958145b9757c5e821e7cdc9af259412ddf8e9cb",
+      "headlineKo": "인도 내부 뉴스레터: 모디는 트럼프의 무역 전쟁을 인도에 대한 무역 거래로 바꾸고 있습니다",
+      "summaryKo": "인도는 \"세계 GDP의 4분의 3\" 정도를 인도 기업에 제공할 수 있는 무역 협정을 추진하고 있습니다.",
+      "translationStatus": "ready",
+      "translationMethod": "machine-translation",
+      "translationVersion": "home-news-ko-v2"
+    },
     {
       "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
       "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -308,92 +384,16 @@
       "firstPublishedAt": "2026-12-10T03:13:46+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "e4302af9dcce0c32122c20fb09c7af48130547522520e21f0e80239aaf4febce",
-      "translationMethod": "machine-translation",
       "headlineKo": "Nvidia의 Jensen Huang는 그가 사퇴했을 때 최대 18900만 달러를 잃었고, 1달러의 연봉을 받을 것입니다.",
       "summaryKo": "Nvidia의 CEO인 Jensen Huang는 그가 사임했을 때 투자되지 않은 주식 상금으로 18900만 달러까지 잃었습니다.",
       "translationStatus": "ready",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html",
-      "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-      "publishedAt": "2026-12-10T00:25:35+00:00",
-      "firstPublishedAt": "2026-12-10T00:25:35+00:00",
-      "source": "CNBC 주요",
-      "category": "국제경제",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "9d1a01d9612b24f4888a8d0ea958145b9757c5e821e7cdc9af259412ddf8e9cb",
       "translationMethod": "machine-translation",
-      "headlineKo": "인도 내부 뉴스레터: 모디는 트럼프의 무역 전쟁을 인도에 대한 무역 거래로 바꾸고 있습니다",
-      "summaryKo": "인도는 \"세계 GDP의 4분의 3\" 정도를 인도 기업에 제공할 수 있는 무역 협정을 추진하고 있습니다.",
-      "translationStatus": "ready",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno?at_medium=RSS&at_campaign=rss",
-      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
-      "publishedAt": "2026-12-10T00:00:10+00:00",
-      "firstPublishedAt": "2026-12-10T00:00:10+00:00",
-      "source": "BBC 경제",
-      "category": "국제경제",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "43a9e5a91d5c0423190d9f1e6619b0344e73ff8a1e304c9cc0ef123bc789f8dc",
-      "translationMethod": "machine-translation",
-      "headlineKo": "더 많은 술 을 끊는 사람, 더 많은 무역 전쟁 - 캘리포니아 와인 산업 이 직면 하는 문제",
-      "summaryKo": "국가 와인의 판매량은 감소하고 있지만, 더 작은 생산자들이 여전히 성장하고 있습니다.",
-      "translationStatus": "ready",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-      "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
-      "publishedAt": "2026-12-09T23:44:08+00:00",
-      "firstPublishedAt": "2026-12-09T14:35:51+00:00",
-      "source": "CNBC 주요",
-      "category": "경제·물가",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "64f1ff6f1c8e0512933938d80c58c5a1edcd10e452bf8b556552d07acc801e6a",
-      "translationMethod": "machine-translation",
-      "headlineKo": "베이스볼 슈퍼 에이전트 스콧 보라스: 주요 시장 팀들이 스타 선수들을 인수하는 것은 좋은 사업입니다",
-      "summaryKo": "베이스볼 에이전트 스콧 보라스 (Scott Boras) 는 CNBC 스포츠에 말했다 MLB의 경제적 현실은 최고의 선수들이 큰 시장 팀으로 끌리는 리그로 이어져야 한다.",
-      "translationStatus": "ready",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
-      "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-      "publishedAt": "2026-12-09T23:24:29+00:00",
-      "firstPublishedAt": "2026-12-09T23:24:29+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "03da4d58e0f799470274d381ae9744f2e9a2b0b35dec584fa13164d73278863e",
-      "translationMethod": "machine-translation",
-      "headlineKo": "하우스는 의회 주식 거래를 억제하기 위한 법안을 앞장서고",
-      "summaryKo": "의회 공화당은 주식 시장에서 이익을 얻는 국회의원 및 다른 정부 공무원을 막기 위해 법안을 추진하기 위해 경쟁하고 있습니다.",
-      "translationStatus": "ready",
       "translationVersion": "home-news-ko-v2"
     }
   ],
@@ -402,56 +402,56 @@
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-10T04:15:45.894987+00:00",
-      "lastSuccessAt": "2026-12-10T04:15:45.894987+00:00",
+      "lastAttemptAt": "2026-12-10T07:17:52.929757+00:00",
+      "lastSuccessAt": "2026-12-10T07:17:52.929757+00:00",
       "fromCache": false
     }
   ],
