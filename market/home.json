@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T12:23:50.474851+00:00",
+  "generatedAt": "2026-12-11T20:02:45.902875+00:00",
   "rankings": {
     "buy": [
-      {
-        "symbol": "BIIB",
-        "name": "바이오젠",
-        "asOf": "2026-12-08",
-        "score": 100,
-        "code": "unavailable",
-        "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
-      },
       {
         "symbol": "CBOE",
         "name": "CBOE 글로벌 마켓",
         "asOf": "2026-12-08",
         "score": 100,
-        "code": "unavailable",
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       },
       {
-        "symbol": "DIS",
-        "name": "월트 디즈니",
+        "symbol": "FOX",
+        "name": "폭스 B",
         "asOf": "2026-12-08",
-        "score": 100,
-        "code": "unavailable",
+        "score": 97,
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 동반"
+      },
+      {
+        "symbol": "FOXA",
+        "name": "폭스 A",
+        "asOf": "2026-12-08",
+        "score": 97,
+        "code": "buy",
+        "holdingCode": "hold",
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       }
     ],
     "sell": [
@@ -40,7 +40,7 @@
         "name": "캐피털 원",
         "asOf": "2026-12-08",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -50,7 +50,7 @@
         "name": "헌팅턴 뱅크셰어스",
         "asOf": "2026-12-08",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -60,7 +60,7 @@
         "name": "라이온델바젤",
         "asOf": "2026-12-08",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -68,10 +68,10 @@
     ],
     "asOf": "2026-12-08",
     "eligibleCount": 504,
-    "evaluatedAt": "2026-12-11T12:23:50.474Z",
+    "evaluatedAt": "2026-12-11T20:02:45.902Z",
     "priceAsOf": "2026-12-08",
     "priceGeneratedAt": "2026-12-09T03:08:41+00:00",
-    "marketGeneratedAt": "2026-12-11T12:20:48.253923+00:00",
+    "marketGeneratedAt": "2026-12-11T19:27:10.602791+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
     "priceMaxAgeDays": 5,
