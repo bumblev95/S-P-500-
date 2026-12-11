@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "public-early-warning-v1",
-  "generatedAt": "2026-12-11T03:35:18.334570+00:00",
+  "generatedAt": "2026-12-11T08:49:04.365094+00:00",
   "observations": {
     "DGS10": [
       [
@@ -9782,7 +9782,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "daily"
     },
     {
@@ -9804,7 +9804,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "daily"
     },
     {
@@ -9830,7 +9830,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "weekly"
     },
     {
@@ -9856,7 +9856,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "weekly"
     },
     {
@@ -9882,7 +9882,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "quarterly"
     },
     {
@@ -9904,7 +9904,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "daily"
     },
     {
@@ -9926,7 +9926,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "csv: TimeoutError; table: TimeoutError",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "frequency": "daily"
     },
     {
@@ -9954,7 +9954,7 @@
       "fromCache": true,
       "fetchStatus": "unavailable",
       "fetchError": "동일 날짜 SOFR·IORB 자료 갱신 확인 필요",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "id": "GZ_SPREAD",
@@ -9972,8 +9972,8 @@
       "change": 0.07767714768522072,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "id": "EBP",
@@ -9991,8 +9991,8 @@
       "change": 0.11802557281568216,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00"
     }
   ],
   "credit": {
@@ -10016,7 +10016,7 @@
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -10027,7 +10027,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -10038,7 +10038,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -10049,7 +10049,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -10060,25 +10060,25 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "lastAttemptAt": "2026-12-11T03:35:18.334570+00:00",
+      "lastAttemptAt": "2026-12-11T08:49:04.365094+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-11T03:35:18.334570+00:00"
+      "lastSuccessAt": "2026-12-11T08:49:04.365094+00:00"
     }
   ],
   "errors": [
