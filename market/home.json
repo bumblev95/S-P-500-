@@ -1,77 +1,15 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T19:52:34.150878+00:00",
+  "generatedAt": "2026-12-13T02:49:34.917742+00:00",
   "rankings": {
-    "buy": [
-      {
-        "symbol": "CBOE",
-        "name": "CBOE 글로벌 마켓",
-        "asOf": "2026-12-08",
-        "score": 100,
-        "code": "buy",
-        "holdingCode": "hold",
-        "selection": "signal",
-        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
-      },
-      {
-        "symbol": "FOX",
-        "name": "폭스 B",
-        "asOf": "2026-12-08",
-        "score": 97,
-        "code": "buy",
-        "holdingCode": "hold",
-        "selection": "signal",
-        "reason": "가격 돌파·위험 조건 충족 · 거래량 동반"
-      },
-      {
-        "symbol": "FOXA",
-        "name": "폭스 A",
-        "asOf": "2026-12-08",
-        "score": 97,
-        "code": "buy",
-        "holdingCode": "hold",
-        "selection": "signal",
-        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
-      }
-    ],
-    "sell": [
-      {
-        "symbol": "COF",
-        "name": "캐피털 원",
-        "asOf": "2026-12-08",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
-        "symbol": "HBAN",
-        "name": "헌팅턴 뱅크셰어스",
-        "asOf": "2026-12-08",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
-        "symbol": "LYB",
-        "name": "라이온델바젤",
-        "asOf": "2026-12-08",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      }
-    ],
-    "asOf": "2026-12-08",
-    "eligibleCount": 504,
-    "evaluatedAt": "2026-12-12T19:52:34.150Z",
+    "buy": [],
+    "sell": [],
+    "asOf": null,
+    "eligibleCount": 0,
+    "evaluatedAt": "2026-12-13T02:49:34.917Z",
     "priceAsOf": "2026-12-08",
     "priceGeneratedAt": "2026-12-09T03:08:41+00:00",
-    "marketGeneratedAt": "2026-12-12T18:59:59.323995+00:00",
+    "marketGeneratedAt": "2026-12-13T02:13:59.121079+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
     "priceMaxAgeDays": 5,
