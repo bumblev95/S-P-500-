@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "public-early-warning-v1",
-  "generatedAt": "2026-12-14T20:05:35.964228+00:00",
+  "generatedAt": "2026-12-15T05:17:13.504657+00:00",
   "observations": {
     "DGS10": [
       [
@@ -1987,6 +1987,10 @@
       [
         "2026-12-10",
         4.93
+      ],
+      [
+        "2026-12-11",
+        4.88
       ]
     ],
     "DTWEXBGS": [
@@ -3961,6 +3965,26 @@
       [
         "2026-12-04",
         124.5892
+      ],
+      [
+        "2026-12-07",
+        124.5827
+      ],
+      [
+        "2026-12-08",
+        124.7366
+      ],
+      [
+        "2026-12-09",
+        124.5577
+      ],
+      [
+        "2026-12-10",
+        125.2032
+      ],
+      [
+        "2026-12-11",
+        125.1602
       ]
     ],
     "NFCI": [
@@ -6816,10 +6840,6 @@
       ]
     ],
     "IORB": [
-      [
-        "2024-12-14",
-        4.65
-      ],
       [
         "2024-12-15",
         4.65
@@ -9739,6 +9759,10 @@
       [
         "2026-12-14",
         4.15
+      ],
+      [
+        "2026-12-15",
+        4.15
       ]
     ]
   },
@@ -9752,18 +9776,18 @@
       "url": "https://fred.stlouisfed.org/series/DGS10",
       "thresholds": null,
       "status": "ready",
-      "value": 4.93,
-      "asOf": "2026-12-10",
-      "previous": 5.1,
-      "previousDate": "2026-11-12",
-      "change": -0.16999999999999993,
+      "value": 4.88,
+      "asOf": "2026-12-11",
+      "previous": 5.15,
+      "previousDate": "2026-11-13",
+      "change": -0.27000000000000046,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "daily"
     },
     {
@@ -9774,19 +9798,19 @@
       "source": "Federal Reserve Board",
       "url": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "thresholds": null,
-      "status": "stale",
-      "value": 124.5892,
-      "asOf": "2026-12-04",
-      "previous": 121.8803,
-      "previousDate": "2026-11-06",
-      "change": 2.7089,
+      "status": "ready",
+      "value": 125.1602,
+      "asOf": "2026-12-11",
+      "previous": 122.6503,
+      "previousDate": "2026-11-13",
+      "change": 2.509900000000002,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "daily"
     },
     {
@@ -9809,11 +9833,11 @@
       "change": 0.019000000000000017,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "weekly"
     },
     {
@@ -9836,11 +9860,11 @@
       "change": 0.03789999999999999,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "weekly"
     },
     {
@@ -9863,11 +9887,11 @@
       "change": 1.7,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "quarterly"
     },
     {
@@ -9886,11 +9910,11 @@
       "change": 0.22999999999999998,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "daily"
     },
     {
@@ -9903,17 +9927,17 @@
       "thresholds": null,
       "status": "ready",
       "value": 4.15,
-      "asOf": "2026-12-14",
+      "asOf": "2026-12-15",
       "previous": 3.9,
-      "previousDate": "2026-11-16",
+      "previousDate": "2026-11-17",
       "change": 0.25000000000000044,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-12-14",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-12-15",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "frequency": "daily"
     },
     {
@@ -9939,8 +9963,8 @@
       "frequency": "daily",
       "fromCache": false,
       "fetchStatus": "ready",
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "id": "GZ_SPREAD",
@@ -9958,8 +9982,8 @@
       "change": 0.06690711785965586,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "id": "EBP",
@@ -9977,8 +10001,8 @@
       "change": 0.18596803881095014,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00"
     }
   ],
   "credit": {
@@ -9999,7 +10023,7 @@
       "interpretation": "자금조달·차환 비용에 영향을 줄 수 있어 원문 확인이 필요합니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Federal Reserve Board issues enforcement actions with former employee of BancFirst, former employee of Bank of Hawaii, and former employee of Frost Bank",
@@ -10010,7 +10034,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
@@ -10021,7 +10045,7 @@
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Federal Reserve issues FOMC statement",
@@ -10032,7 +10056,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
@@ -10043,7 +10067,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Federal Reserve Board announces approval of application by First Bancorp",
@@ -10054,7 +10078,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
@@ -10065,25 +10089,25 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "lastAttemptAt": "2026-12-14T20:05:35.964228+00:00",
+      "lastAttemptAt": "2026-12-15T05:17:13.504657+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-14T20:05:35.964228+00:00"
+      "lastSuccessAt": "2026-12-15T05:17:13.504657+00:00"
     }
   ],
   "errors": [],
