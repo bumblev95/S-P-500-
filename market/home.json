@@ -1,14 +1,76 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:42:59.912762+00:00",
+  "generatedAt": "2026-12-16T23:43:41.307982+00:00",
   "rankings": {
-    "buy": [],
-    "sell": [],
-    "asOf": null,
-    "eligibleCount": 0,
-    "evaluatedAt": "2026-12-16T22:42:59.912Z",
-    "priceAsOf": "2026-12-08",
-    "priceGeneratedAt": "2026-12-09T03:08:41+00:00",
+    "buy": [
+      {
+        "symbol": "BIIB",
+        "name": "바이오젠",
+        "asOf": "2026-12-16",
+        "score": 99,
+        "code": "pullback",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "상승 추세지만 눌림목 반등 조건 대기"
+      },
+      {
+        "symbol": "PANW",
+        "name": "팔로알토 네트웍스",
+        "asOf": "2026-12-16",
+        "score": 99,
+        "code": "breakout",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
+      },
+      {
+        "symbol": "IBM",
+        "name": "IBM",
+        "asOf": "2026-12-16",
+        "score": 97,
+        "code": "pullback",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "상승 추세지만 눌림목 반등 조건 대기"
+      }
+    ],
+    "sell": [
+      {
+        "symbol": "ADM",
+        "name": "아처 대니얼스 미들랜드",
+        "asOf": "2026-12-16",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "BAC",
+        "name": "뱅크 오브 아메리카",
+        "asOf": "2026-12-16",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "C",
+        "name": "씨티그룹",
+        "asOf": "2026-12-16",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      }
+    ],
+    "asOf": "2026-12-16",
+    "eligibleCount": 504,
+    "evaluatedAt": "2026-12-16T23:43:41.307Z",
+    "priceAsOf": "2026-12-16",
+    "priceGeneratedAt": "2026-12-16T23:42:08+00:00",
     "marketGeneratedAt": "2026-12-16T21:47:38.761167+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
