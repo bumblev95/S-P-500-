@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T01:54:16.691147+00:00",
+  "generatedAt": "2026-12-16T06:38:37.366828+00:00",
   "rankings": {
     "buy": [],
     "sell": [],
     "asOf": null,
     "eligibleCount": 0,
-    "evaluatedAt": "2026-12-16T01:54:16.691Z",
+    "evaluatedAt": "2026-12-16T06:38:37.366Z",
     "priceAsOf": "2026-12-08",
     "priceGeneratedAt": "2026-12-09T03:08:41+00:00",
     "marketGeneratedAt": "2026-12-16T01:19:27.886613+00:00",
@@ -15,9 +15,9 @@
     "priceMaxAgeDays": 5,
     "marketMaxAgeDays": 3
   },
-  "brief": "시장 마감 자료 확인 중",
+  "brief": "유틸리티 강세 · 커뮤니케이션 약세",
   "recap": {
-    "asOf": "2026-12-15",
+    "asOf": "2026-12-14",
     "weekStart": "2026-12-14",
     "weekEnd": "2026-12-18",
     "weekComplete": false,
@@ -28,46 +28,46 @@
         "symbol": "^GSPC",
         "name": "S&P 500",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-15",
-        "close": 6893.4599609375,
-        "day": -1.3045897701549625,
-        "dayBaseDate": "2026-12-14",
-        "week": -2.4441806926102316,
+        "asOf": "2026-12-14",
+        "close": 6984.580078125,
+        "day": -1.1546544259772085,
+        "dayBaseDate": "2026-12-11",
+        "week": -1.1546544259772085,
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "^IXIC",
         "name": "나스닥 종합",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-15",
-        "close": 23106.427734375,
-        "day": -0.8680099345739212,
-        "dayBaseDate": "2026-12-14",
-        "week": -2.041436325932955,
+        "asOf": "2026-12-14",
+        "close": 23308.75,
+        "day": -1.1837010339291854,
+        "dayBaseDate": "2026-12-11",
+        "week": -1.1837010339291854,
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "^DJI",
         "name": "다우",
         "icon": "chart-no-axes-combined",
-        "asOf": "2026-12-15",
-        "close": 47713.51171875,
-        "day": -1.6207141093848687,
-        "dayBaseDate": "2026-12-14",
-        "week": -2.613320716961376,
+        "asOf": "2026-12-14",
+        "close": 48499.55078125,
+        "day": -1.0089589475981264,
+        "dayBaseDate": "2026-12-11",
+        "week": -1.0089589475981264,
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       }
     ],
     "sectors": [
@@ -83,8 +83,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLC",
@@ -98,8 +98,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLY",
@@ -113,8 +113,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLF",
@@ -128,8 +128,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLI",
@@ -143,8 +143,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLV",
@@ -158,8 +158,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLP",
@@ -173,8 +173,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLRE",
@@ -188,8 +188,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLU",
@@ -203,8 +203,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLB",
@@ -218,8 +218,8 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       },
       {
         "symbol": "XLE",
@@ -233,12 +233,69 @@
         "weekBaseDate": "2026-12-11",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-        "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00"
+        "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+        "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00"
       }
     ]
   },
   "news": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cmjrewnzlnd5o?at_medium=RSS&at_campaign=rss",
+      "title": "'December is our harvest' - the traders gearing up for their busiest time of year",
+      "publishedAt": "2026-12-16T06:20:24+00:00",
+      "firstPublishedAt": "2026-12-16T06:20:24+00:00",
+      "source": "BBC 경제",
+      "category": "경제·물가",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "bd00eb523ebcff72f7e8ae23610749c1cfafe0adb0d3f8ed98cd44d3f8680005",
+      "translationMethod": "machine-translation",
+      "headlineKo": "'12월 은 우리 의 수확' - 사업자 들 이 일 년 중 가장 바쁜 시간 에 대비 하고 있는 시기",
+      "summaryKo": "가구 의 청구서 들 이 증가 하는 것 은 생활 비용 에 더 많은 압력을 가하고 있으므로 북아일랜드 의 구매자 들 은 덜 지출 하고 있습니까?",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+      "title": "The key questions Lutnick could face over Nvidia scandal",
+      "publishedAt": "2026-12-16T05:55:59+00:00",
+      "firstPublishedAt": "2026-12-16T05:55:59+00:00",
+      "source": "BBC 경제",
+      "category": "금융·시장",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "bde7c2df75089ecc2380f7ee7becca5d0a012cefee5663dbf27dd088ec6f99fc",
+      "translationMethod": "machine-translation",
+      "headlineKo": "Nvidia 스캔들 때문에 루트닉이 직면할 수 있는 핵심 질문",
+      "summaryKo": "하워드 루트닉 상무부 장관은 상원의 은행위원회 앞에서 증언을 할 것이며",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
+    {
+      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
+      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+      "publishedAt": "2026-12-16T03:40:23+00:00",
+      "firstPublishedAt": "2026-12-15T22:12:47+00:00",
+      "source": "CNBC 주요",
+      "category": "주식시장",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "a70ed1335f6a61236697c9a5048f74c2ab9fdb72f2bac2dca98f83cc5c2e601c",
+      "headlineKo": "SEC는 미국 주식시장 코스닥 ETF의 토큰화를 위해 WisdomTree에게 '행동하지 않는' 축복을 내렸다",
+      "summaryKo": "증권거래위원회는 WisdomTree에",
+      "translationStatus": "ready",
+      "translationMethod": "machine-translation",
+      "translationVersion": "home-news-ko-v2"
+    },
     {
       "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
       "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -246,7 +303,7 @@
       "firstPublishedAt": "2026-12-16T00:28:45+00:00",
       "source": "CNBC 주요",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -265,7 +322,7 @@
       "firstPublishedAt": "2026-12-15T23:05:19+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -276,63 +333,6 @@
       "translationStatus": "ready",
       "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html",
-      "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-      "publishedAt": "2026-12-15T22:12:47+00:00",
-      "firstPublishedAt": "2026-12-15T22:12:47+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "a70ed1335f6a61236697c9a5048f74c2ab9fdb72f2bac2dca98f83cc5c2e601c",
-      "headlineKo": "SEC는 미국 주식시장 코스닥 ETF의 토큰화를 위해 WisdomTree에게 '행동하지 않는' 축복을 내렸다",
-      "summaryKo": "증권거래위원회는 WisdomTree에",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-      "publishedAt": "2026-12-15T20:34:26+00:00",
-      "firstPublishedAt": "2026-12-15T20:34:26+00:00",
-      "source": "CNBC 주요",
-      "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "090a54cc2ab8b34b2f3377118dd172aa59102bf459f7700f85d3bd483bfae145",
-      "headlineKo": "뉴욕 연방준비제도 회장 윌리엄스는 더 많은 금리 상승을 지적하고 인공지능의 영향력을 인용했습니다",
-      "summaryKo": "윌리엄스는 인플레이션이 계속 낮아질 것이라고 확신했지만 중앙은행은 계속해서 상승해야 한다고 본다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
-      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html",
-      "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-      "publishedAt": "2026-12-15T20:25:57+00:00",
-      "firstPublishedAt": "2026-12-15T20:25:57+00:00",
-      "source": "CNBC 주요",
-      "category": "주식시장",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "2b85e1b6f770f88ca331d59e8ed97c4e52166c701ac44ee3c1862e98a40e876c",
-      "headlineKo": "코인베이스가 미국 고객을 위해 주식 영구 선물을 출시",
-      "summaryKo": "플랫폼은 JPMorgan, McDonald's, Berkshire Hathaway, Nvidia 및 Apple 등 55개 주식에서 영구 선물을 나열했습니다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
     }
   ],
   "feeds": [
@@ -340,56 +340,56 @@
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-16T01:54:16.691147+00:00",
-      "lastSuccessAt": "2026-12-16T01:54:16.691147+00:00",
+      "lastAttemptAt": "2026-12-16T06:38:37.366828+00:00",
+      "lastSuccessAt": "2026-12-16T06:38:37.366828+00:00",
       "fromCache": false
     }
   ],
