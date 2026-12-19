@@ -1,0 +1,69 @@
+{
+  "version": "joint-research-continuation-audit-v1",
+  "checkedLocalDate": "2026-12-15",
+  "mainCommit": "1fcddb35a3ecdb5f9a6c740cd3fdaab1dce76171",
+  "researchCommit": "e00d39eb1c679d9396b41fbdae265818b0e0f2ec",
+  "pr": {
+    "number": 25,
+    "state": "open",
+    "draft": true,
+    "merged": false
+  },
+  "verifiedReadGitBlobShas": {
+    "research/joint-indicator/CONTINUOUS-RESEARCH.md": "9e9b32d0ddda8e1109c084c8862453117a0a3c8a",
+    "research/joint-indicator/PROTOCOL.json": "6ca5a032ad09df569b15ff1dab0e6e613ed6d622",
+    "research/joint-indicator/RESULTS.md": "b98e558f57f48050d81295208e50b07a091e10ef",
+    "research/joint-indicator/results.json": "765871b8072218536a39a36833530fc1e3ac7617",
+    "research/joint-indicator/blends/PROTOCOL.json": "a219ee6620f25a8a02ac96d7717136e5819c0b2f",
+    "research/joint-indicator/blends/RESULTS.md": "dd65036d46abf5942122efea6f15f2e12febe8e0",
+    "research/joint-indicator/blends/results.json": "9fd2f0f2a4a6274a4276e9c46bdb8da15ac196d9",
+    "research/joint-indicator/blends/FINDINGS.md": "1ebee2565535ed9b0a807db3799b9b800cc9bf16",
+    "scripts/research_indicator_blends.py": "3b5f1f7233f5bae6e08397047dc317fc30c66d82",
+    "research/joint-indicator/volatility-scale-v1/results.json": "a71f1fe94da581b225586515ca050633768ddb29",
+    "research/joint-indicator/cashflow-clock-recovery-v1/status.json": "0281e0c6ff16566d842fae23a171d4dea877e027"
+  },
+  "prospective": {
+    "stateCommit": "f3a4f642df2ffa236fad2d435bc3034b8f4f96f8",
+    "unchangedFromPriorRun": true,
+    "cohorts": 2,
+    "required": 5,
+    "nextKnownTarget": "2026-12-28",
+    "firstTargetArchivePresentOnCheckedMain": false,
+    "dispatcherState": "active",
+    "newForecastsIssued": 0,
+    "newScoresComputed": 0,
+    "workflowRunSuccessReverified": false
+  },
+  "cashflowRecovery": {
+    "validLocalContactConfigured": false,
+    "newRequestsMade": 0,
+    "newSources": 0,
+    "priorBlockerUnchanged": "missing_SEC_USER_AGENT_contact"
+  },
+  "transport": {
+    "gitFetchCompleted": false,
+    "error": "SSL certificate problem: self-signed certificate in certificate chain",
+    "certificateVerificationDisabled": false,
+    "fallback": "GitHub connector; pinned files, main tree, PR and branch refs read successfully"
+  },
+  "screening": {
+    "officialReference": "https://scikit-learn.org/stable/modules/calibration.html",
+    "review": "Calibration still requires disjoint fit/calibration evidence; no borrowed classifier probabilities or class-ratio adjustment was made.",
+    "newPaperFullTextRetrieved": false,
+    "paperAttempted": "https://arxiv.org/pdf/2610.10076",
+    "paperAttemptResult": "not accessible through retrieval tool; no unverified paper findings adopted"
+  },
+  "newHypothesesTested": 0,
+  "newModelsFitted": 0,
+  "newPerformanceClaim": false,
+  "selection": null,
+  "promotion": false,
+  "priorResultsRewritten": false,
+  "uiChanged": false,
+  "serviceForecastsChanged": false,
+  "rankingsChanged": false,
+  "tradingPolicyChanged": false,
+  "automaticPromotionChanged": false,
+  "decision": "No new matured or source-certified evidence. Do not re-run unchanged historical candidates or report the Dec 11 failures as new results.",
+  "next": "Keep frozen prospective protocol and wait for its future target; resume bounded SEC recovery only with valid existing contact configuration. Review new primary methods before preregistering another hypothesis."
+}
