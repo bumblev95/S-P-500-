@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T20:45:57.116528+00:00",
+  "generatedAt": "2026-12-22T21:17:32.428507+00:00",
   "rankings": {
     "buy": [
       {
-        "symbol": "DHR",
-        "name": "다나허",
-        "asOf": "2026-12-21",
-        "score": 94,
+        "symbol": "WELL",
+        "name": "웰타워",
+        "asOf": "2026-12-22",
+        "score": 98,
         "code": "buy",
         "holdingCode": "hold",
         "selection": "signal",
@@ -16,7 +16,7 @@
       {
         "symbol": "PANW",
         "name": "팔로알토 네트웍스",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "score": 100,
         "code": "breakout",
         "holdingCode": "hold",
@@ -24,9 +24,9 @@
         "reason": "직전 55거래일 고점 돌파 확인 대기"
       },
       {
-        "symbol": "AMT",
-        "name": "아메리칸 타워",
-        "asOf": "2026-12-21",
+        "symbol": "ANET",
+        "name": "아리스타 네트웍스",
+        "asOf": "2026-12-22",
         "score": 99,
         "code": "breakout",
         "holdingCode": "hold",
@@ -36,29 +36,29 @@
     ],
     "sell": [
       {
-        "symbol": "DHI",
-        "name": "DR 호턴",
-        "asOf": "2026-12-21",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
-        "symbol": "GIS",
-        "name": "제너럴 밀스",
-        "asOf": "2026-12-21",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
         "symbol": "LEN",
         "name": "레나",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "LYB",
+        "name": "라이온델바젤",
+        "asOf": "2026-12-22",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "NVR",
+        "name": "NVR",
+        "asOf": "2026-12-22",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -66,11 +66,11 @@
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
       }
     ],
-    "asOf": "2026-12-21",
+    "asOf": "2026-12-22",
     "eligibleCount": 504,
-    "evaluatedAt": "2026-12-22T20:45:57.116Z",
-    "priceAsOf": "2026-12-21",
-    "priceGeneratedAt": "2026-12-21T23:58:32+00:00",
+    "evaluatedAt": "2026-12-22T21:17:32.428Z",
+    "priceAsOf": "2026-12-22",
+    "priceGeneratedAt": "2026-12-22T21:16:10+00:00",
     "marketGeneratedAt": "2026-12-22T19:47:35.929799+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
