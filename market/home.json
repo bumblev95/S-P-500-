@@ -1,54 +1,44 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T23:24:16.621945+00:00",
+  "generatedAt": "2026-12-22T00:00:01.977755+00:00",
   "rankings": {
     "buy": [
       {
+        "symbol": "DHR",
+        "name": "다나허",
+        "asOf": "2026-12-21",
+        "score": 94,
+        "code": "buy",
+        "holdingCode": "hold",
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
+      },
+      {
+        "symbol": "PANW",
+        "name": "팔로알토 네트웍스",
+        "asOf": "2026-12-21",
+        "score": 100,
+        "code": "breakout",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
+      },
+      {
         "symbol": "AMT",
         "name": "아메리칸 타워",
-        "asOf": "2026-12-18",
-        "score": 98,
-        "code": "pullback",
+        "asOf": "2026-12-21",
+        "score": 99,
+        "code": "breakout",
         "holdingCode": "hold",
         "selection": "relative",
-        "reason": "상승 추세지만 눌림목 반등 조건 대기"
-      },
-      {
-        "symbol": "IBM",
-        "name": "IBM",
-        "asOf": "2026-12-18",
-        "score": 98,
-        "code": "pullback",
-        "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "상승 추세지만 눌림목 반등 조건 대기"
-      },
-      {
-        "symbol": "SNPS",
-        "name": "시놉시스",
-        "asOf": "2026-12-18",
-        "score": 98,
-        "code": "pullback",
-        "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "상승 추세지만 눌림목 반등 조건 대기"
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
       }
     ],
     "sell": [
       {
-        "symbol": "ADM",
-        "name": "아처 대니얼스 미들랜드",
-        "asOf": "2026-12-18",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
-        "symbol": "DOW",
-        "name": "다우",
-        "asOf": "2026-12-18",
+        "symbol": "DHI",
+        "name": "DR 호턴",
+        "asOf": "2026-12-21",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -58,7 +48,17 @@
       {
         "symbol": "GIS",
         "name": "제너럴 밀스",
-        "asOf": "2026-12-18",
+        "asOf": "2026-12-21",
+        "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "LEN",
+        "name": "레나",
+        "asOf": "2026-12-21",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -66,11 +66,11 @@
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
       }
     ],
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-21",
     "eligibleCount": 504,
-    "evaluatedAt": "2026-12-21T23:24:16.621Z",
-    "priceAsOf": "2026-12-18",
-    "priceGeneratedAt": "2026-12-18T21:30:08+00:00",
+    "evaluatedAt": "2026-12-22T00:00:01.977Z",
+    "priceAsOf": "2026-12-21",
+    "priceGeneratedAt": "2026-12-21T23:58:32+00:00",
     "marketGeneratedAt": "2026-12-21T22:23:02.203042+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
