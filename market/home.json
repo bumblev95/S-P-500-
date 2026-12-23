@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-23T16:25:33.041649+00:00",
+  "generatedAt": "2026-12-23T16:30:13.136079+00:00",
   "rankings": {
     "buy": [
       {
-        "symbol": "WELL",
-        "name": "웰타워",
+        "symbol": "FOX",
+        "name": "폭스 B",
         "asOf": "2026-12-22",
-        "score": 98,
+        "score": 99,
         "code": "buy",
         "holdingCode": "hold",
         "selection": "signal",
         "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       },
       {
-        "symbol": "PANW",
-        "name": "팔로알토 네트웍스",
-        "asOf": "2026-12-22",
-        "score": 100,
-        "code": "breakout",
-        "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "직전 55거래일 고점 돌파 확인 대기"
-      },
-      {
-        "symbol": "ANET",
-        "name": "아리스타 네트웍스",
+        "symbol": "FOXA",
+        "name": "폭스 A",
         "asOf": "2026-12-22",
         "score": 99,
-        "code": "breakout",
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "직전 55거래일 고점 돌파 확인 대기"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
+      },
+      {
+        "symbol": "TKO",
+        "name": "TKO 그룹",
+        "asOf": "2026-12-22",
+        "score": 99,
+        "code": "buy",
+        "holdingCode": "hold",
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       }
     ],
     "sell": [
@@ -68,10 +68,10 @@
     ],
     "asOf": "2026-12-22",
     "eligibleCount": 504,
-    "evaluatedAt": "2026-12-23T16:25:33.041Z",
+    "evaluatedAt": "2026-12-23T16:30:13.136Z",
     "priceAsOf": "2026-12-22",
     "priceGeneratedAt": "2026-12-22T21:16:10+00:00",
-    "marketGeneratedAt": "2026-12-23T15:23:21.010081+00:00",
+    "marketGeneratedAt": "2026-12-23T16:23:35.432915+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
     "priceMaxAgeDays": 5,
