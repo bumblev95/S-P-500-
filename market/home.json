@@ -1,23 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T17:23:37.314008+00:00",
+  "generatedAt": "2026-12-24T18:17:20.908438+00:00",
   "rankings": {
     "buy": [
       {
-        "symbol": "WELL",
-        "name": "웰타워",
-        "asOf": "2026-12-23",
-        "score": 100,
-        "code": "buy",
-        "holdingCode": "hold",
-        "selection": "signal",
-        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
-      },
-      {
         "symbol": "FOX",
         "name": "폭스 B",
-        "asOf": "2026-12-23",
-        "score": 99,
+        "asOf": "2026-12-24",
+        "score": 100,
         "code": "buy",
         "holdingCode": "hold",
         "selection": "signal",
@@ -26,8 +16,18 @@
       {
         "symbol": "FOXA",
         "name": "폭스 A",
-        "asOf": "2026-12-23",
-        "score": 99,
+        "asOf": "2026-12-24",
+        "score": 100,
+        "code": "buy",
+        "holdingCode": "hold",
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
+      },
+      {
+        "symbol": "TKO",
+        "name": "TKO 그룹",
+        "asOf": "2026-12-24",
+        "score": 100,
         "code": "buy",
         "holdingCode": "hold",
         "selection": "signal",
@@ -38,17 +38,7 @@
       {
         "symbol": "LEN",
         "name": "레나",
-        "asOf": "2026-12-23",
-        "score": 0,
-        "code": "avoid",
-        "holdingCode": "reduce",
-        "selection": "signal",
-        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
-      },
-      {
-        "symbol": "LYB",
-        "name": "라이온델바젤",
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-24",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -58,19 +48,29 @@
       {
         "symbol": "NVR",
         "name": "NVR",
-        "asOf": "2026-12-23",
+        "asOf": "2026-12-24",
         "score": 0,
+        "code": "avoid",
+        "holdingCode": "reduce",
+        "selection": "signal",
+        "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
+      },
+      {
+        "symbol": "GL",
+        "name": "글로브 라이프",
+        "asOf": "2026-12-24",
+        "score": 2,
         "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
       }
     ],
-    "asOf": "2026-12-23",
-    "eligibleCount": 504,
-    "evaluatedAt": "2026-12-24T17:23:37.314Z",
-    "priceAsOf": "2026-12-23",
-    "priceGeneratedAt": "2026-12-23T21:16:37+00:00",
+    "asOf": "2026-12-24",
+    "eligibleCount": 505,
+    "evaluatedAt": "2026-12-24T18:17:20.908Z",
+    "priceAsOf": "2026-12-24",
+    "priceGeneratedAt": "2026-12-24T18:15:57+00:00",
     "marketGeneratedAt": "2026-12-24T16:23:32.489178+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
