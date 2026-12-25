@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "display-only",
   "mode": "shadow-only",
-  "generatedAt": 1798198687424,
+  "generatedAt": 1798199538970,
   "staleAfterMs": 1800000,
   "automaticPromotion": false,
   "defaultStrategyChanged": false,
@@ -73,8 +73,8 @@
       "incumbentThresholdR": 0.1,
       "baseModelId": "momentum14-breakout3-boost-2026-frozen-v1",
       "activity": "collecting",
-      "observations": 662,
-      "latestObservationAt": 1798198686467,
+      "observations": 663,
+      "latestObservationAt": 1798199537612,
       "initialTrainingTrades": 3,
       "assessment": {
         "schemaVersion": 1,
@@ -95,7 +95,7 @@
           "stressCostMultiplier": 2,
           "maxDrawdown": 0.1
         },
-        "asOf": 1798198686467,
+        "asOf": 1798199537612,
         "status": "insufficient",
         "promotionCandidate": false,
         "automaticPromotion": false,
@@ -123,10 +123,10 @@
           "identicalCurveTimes": true,
           "chronology": true,
           "noBackfill": true,
-          "observations": 662,
+          "observations": 663,
           "firstAt": 1790996520188,
-          "lastAt": 1798198686467,
-          "forwardDays": 83.12843133101852,
+          "lastAt": 1798199537612,
+          "forwardDays": 83.1382825462963,
           "comparison": "Whole paired accounts, including rejected signals, unfilled orders, cash and all losses; no matched-winner trade intersection."
         },
         "purgedWalkForward": {
@@ -188,10 +188,10 @@
           "pendingOrders": 0
         }
       },
-      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1798198686467-ca422a17c1ff.json",
-      "assessmentHash": "ca422a17c1ff2a62c7e2c4115ab094d7280b5f8cf8a343ba8f0f8ca77d63f2f0",
+      "assessmentPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/assessments/1798199537612-8dc7a49e905c.json",
+      "assessmentHash": "8dc7a49e905caee1cf374ea929b74c3a321f98817d7b44ae7dc11db5fcc93de5",
       "candidatePath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/candidate.json",
-      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1798198686467-457440c489c3.json"
+      "observationPath": "simulation/self-improvement/versions/shadow-threshold-v1-1790996520188-ac0b896d93c8/observations/1798199537612-e2f8084528db.json"
     },
     {
       "version": "shadow-threshold-v1-1790847209063-32d1b0a79b74",
