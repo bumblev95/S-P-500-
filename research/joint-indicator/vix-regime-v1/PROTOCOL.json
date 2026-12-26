@@ -1,0 +1,70 @@
+{
+  "version": "vix-regime-v1",
+  "registeredAt": "2026-12-19T01:49:35Z",
+  "latestMainChecked": "5086e1dbd9fd8b0ddc59d2de29a26cdd3cf698ca",
+  "parentResearchCommit": "b60d1d11562596340f8455acac93c0896d0f6e9a",
+  "horizons": [
+    126,
+    252
+  ],
+  "evaluation": "Fixed last half of the existing relative-v1 origin dates by horizon; all original issuer/date rows, no data-dependent dates. Revisited historical exploration.",
+  "inputs": {
+    "research/joint-indicator/relative-v1/sources/environment.json.gz": "d56579a0668a78248c5291b9eb5c1a9bca5b37ebc111d022e395961aeb428012",
+    "research/joint-indicator/relative-v1/sources/raw-features.json.gz": "b87781b01b847a8e0d0e1a3735bb1718edf8dc6f906ee09d7caedc503a8dc897",
+    "research/joint-indicator/relative-v1/sources/universe.json": "510ca1de004c9fc256a47e7c0e8c39033bf8d323655fa39022ca9e5ab6808eb8",
+    "research/joint-indicator/vix-regime-v1/vix-close.csv": "4ab546b8f6c3765c96dcdb1437bd2d0e19904d3ded07e014598039fd1931af0a"
+  },
+  "vixSource": {
+    "official": "https://www.cboe.com/tradable_products/vix/vix_historical_data",
+    "directCsv": "https://cdn.cboe.com/api/global/us_indices/daily_prices/VIX_History.csv",
+    "repository": "datasets/finance-vix",
+    "commit": "69f2d30f287a71b291b725e48918fc4928e044d4",
+    "gitBlob": "1d7475abc20da042f4bc800b032472c909fa8747",
+    "path": "data/vix-daily.csv",
+    "extract": "Copy DATE and CLOSE verbatim from 2008-01-01 through 2025-10-31 inclusive, renaming header session,close and normalizing to LF. Revised historical mirror, no original-vintage certification."
+  },
+  "papers": [
+    "https://www.sciencedirect.com/science/article/pii/S1544612316300228",
+    "https://www.spglobal.com/spdji/en/documents/research/research-market-timing-with-implied-volatility-indices.pdf"
+  ],
+  "hypotheses": {
+    "A": "Option-implied volatility conditions the future stock return distribution within market-beta groups and contributes information beyond a matched beta-only conditional empirical model.",
+    "B": "The VIX-conditional median could complement the existing price-pattern point estimate through a fixed average, matured OOS stacking or a fixed downside-only switch."
+  },
+  "candidates": [
+    "vixExpert",
+    "fixedHalf",
+    "maturedStack",
+    "riskRoute"
+  ],
+  "controls": [
+    "noChange",
+    "priceOnly",
+    "simpleTrend",
+    "betaOnly",
+    "alwaysUp (direction only)"
+  ],
+  "marketRegime": "High when VIX close on exact prior SPY feature session is strictly above median of 252 VIX closes preceding that session. No forward fill. All VIX observations strictly precede the forecast origin.",
+  "beta": "Market beta from frozen relative-v1 relative[6], trailing 252 sessions ending strictly before origin. High if beta >= 1.0. Missing beta has no group; missing beta or VIX falls back to broader available reference.",
+  "expert": "One empirical simple price-ratio distribution per VIX state and beta group. Require 3 distinct matured origins in each bucket. Fallback bucket order is beta-only, then pooled. For the matched beta-only control use the identical estimator and eligible data without VIX. Use equal total weight per origin within each bucket. Point is left-inverse weighted median. Directional score is three-class empirical mass with fixed 1% uniform smoothing only. Define separate argmax direction; tie preference neutral, then down, then up. Score Brier and log loss date-equally and persist per-origin results. No separate calibration or claims of validated probabilities.",
+  "firstFit": "At least 3 complete matured origins for any empirical distribution. No warm-up forecasts before the minimum; evaluation must have a distribution for every row.",
+  "stack": "Use grid [0,.25,.5,.75,1], minimized sum of date-equal return MAE and price MAPE on all earlier complete matured OOS dates with a VIX-conditioned forecast on at least one row per date; include all rows on each eligible date. Require 3 origins. Strictly earlier complete target dates only. Ties choose smaller expert weight. Fallback is priceOnly.",
+  "fixed": "50% priceOnly and 50% vixExpert median.",
+  "route": "Select vixExpert median only if an exact VIX/beta cell was used, VIX state high and expert score argmax is down; otherwise priceOnly.",
+  "simpleTrend": "Use relative-v1 baseline: exponentiate h/126 times trailing 126-session log return; clip to range of matured ratios; use priceOnly if feature missing.",
+  "timeIsolation": "No overlapping [origin, max target] windows within horizon. Only full origin panels with max target < current origin for empirical fit or stack. Verify base forecasts' causal training and each saved feature clock. Fail on blank CIK or multiple same-origin rows per CIK. Keep date-equal weights. Separate horizons. No synthetic probabilities for numeric blends.",
+  "direction": "Ratios below 0.98 down and above 1.02 up; between inclusive neutral. Report forecast-sign metrics for all numeric forecasts. Empirical distributions also evaluated on argmax separately. Compare both against unchanged, always up and price trend. Zero abstention, include all evaluation forecast rows.",
+  "gate": {
+    "minimumEvaluationDates": 6,
+    "priceErrorImprovement": 0.02,
+    "minimumDateWinRate": 0.6,
+    "minimumUpRecall": 0.3,
+    "minimumDownRecall": 0.3,
+    "minimumDownPrecisionLift": 0.05,
+    "requireDirectionImprovementCI": true,
+    "prospectiveEvidenceRequired": true
+  },
+  "additionalGates": "Keep original joint/relative thresholds through blend_gates. False warning rate no worse than priceOnly; point MAE and MAPE no worse than simpleTrend. VIX expert also needs directional argmax balanced recall improvement and false warning rate no worse than priceOnly. No selection or promotion from revisited history.",
+  "outcomes": "Report date-equal metrics and tails, price MAPE and return MAE, price and VIX regimes, forecast error correlation, probabilities only for empirical distributions, full-population and per-date results, route and fallback counts. Numeric point forecasts and scores remain research only.",
+  "future": "21-session frozen publications remain independent from this experiment. No trading test, production modifications or retrospective issues. Screen point-in-time issuer coverage and true forward outcomes before further claims."
+}

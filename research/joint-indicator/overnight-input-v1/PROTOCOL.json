@@ -1,0 +1,75 @@
+{
+  "version": "overnight-input-v1",
+  "date": "2026-12-22",
+  "researchHead": "ef1cc4edef248d6f1fe369f395aec1309edb196f",
+  "mainChecked": "47187e7f21173174fca4b49f150a495f666cb362",
+  "sourceCommit": "f3a4f642df2ffa236fad2d435bc3034b8f4f96f8",
+  "scope": "Input feasibility audit on two prespecified preserved symbols AAPL and SPY only. Predictive hypotheses fitted or tested: zero.",
+  "symbolOrder": [
+    "AAPL",
+    "SPY"
+  ],
+  "raw": {
+    "AAPL": {
+      "firstDate": "2006-11-27",
+      "lastDate": "2026-11-25",
+      "normalizedSha256": "cb9f47c50f2943a75655a40ce99a77fc8476948aa7b96c22e1bfdf2339a2b9a4",
+      "path": "research/joint-indicator/prospective-publication-v1/inputs/2026-11-25/raw/AAPL.json.gz",
+      "rawSha256": "5ed187071a71274f53f2825168ee91eeab70f018b2b40b663d255a94a739b600",
+      "retrievedAt": "2026-11-27T09:39:45.713561+00:00",
+      "rows": 5031,
+      "storedSha256": "86ec923f8ea8e4a507a1ee028c9a38b0a9c3b84dc5666bece47c0f41d5fb52bb",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/AAPL?range=20y&interval=1d"
+    },
+    "SPY": {
+      "firstDate": "2006-11-27",
+      "lastDate": "2026-11-25",
+      "normalizedSha256": "9b42d418c449795d74180db921d2237bc16162f5094f5e83d5eb19d71eb0ca4c",
+      "path": "research/joint-indicator/prospective-publication-v1/inputs/2026-11-25/raw/SPY.json.gz",
+      "rawSha256": "601ae563f1fd9d11edde49af1ac027cf368633a6dc0bc297dce41219bbe2e447",
+      "retrievedAt": "2026-11-27T09:40:07.855701+00:00",
+      "rows": 5031,
+      "storedSha256": "954c24235c6c880e882331f0cc401f4dc5c6d10361f19fd530f3ec1090265caf",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=20y&interval=1d"
+    }
+  },
+  "origins": {
+    "126": [
+      "2021-09-03",
+      "2022-03-11",
+      "2022-09-16",
+      "2023-03-24",
+      "2023-09-29",
+      "2024-04-05",
+      "2024-10-11",
+      "2025-04-25",
+      "2025-10-31"
+    ],
+    "252": [
+      "2017-12-29",
+      "2019-01-04",
+      "2020-01-10",
+      "2021-01-15",
+      "2022-01-21",
+      "2023-01-27",
+      "2024-02-02",
+      "2025-02-07"
+    ]
+  },
+  "rules": {
+    "timezone": "America/New_York",
+    "fields": "timestamp, quote.open, quote.close, indicators.adjclose.adjclose; no forecast target values",
+    "missing": "No imputation, preserve immediate adjacent source sessions; invalid bars block their pair and the following adjacent pair. Reject duplicate or decreasing session dates.",
+    "cutoff": "Features use only completed source sessions strictly before each fixed origin. Last 21 or 63 valid adjacent pairs require no intervening invalid pair. No filling across missing bars.",
+    "adjustment": "Define f_t=adjclose_t/close_t; normalized open_t=open_t*f_t. Overnight log=log(normalized_open_t/adjclose_previous); intraday log=log(close_t/open_t). Their sum must equal log(adjclose_t/adjclose_previous) within 1e-12. This is an algebraic consistency check conditional on the daily adjustment-factor assumption, not an independent corporate-action validation.",
+    "diagnostics": "Record coverage, sign reversals and material >1bp changes against unadjusted overnight returns, positive-overnight/negative-intraday frequency, and 21/63-session overnight/intraday cumulative log returns. No outcome scoring or inference from two symbols.",
+    "vintage": "Existing raw payloads retrieved 2026-11-27, revised history. Missing source corporate action events do not certify historical opening adjustment or point-in-time availability."
+  },
+  "references": [
+    "https://ink.library.smu.edu.sg/lkcsb_research/7712/",
+    "https://www.fmg.ac.uk/sites/default/files/publications/DP744.pdf"
+  ],
+  "next": "Verify the entire universe's raw OHLC/adjustments and point-in-time identities before separately preregistering an overnight/intraday expert and small blends. Keep 126/252 evaluations separate from the frozen 21-session prospective cohort.",
+  "selection": null,
+  "promotion": false
+}

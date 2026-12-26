@@ -1,0 +1,88 @@
+{
+  "version": "cashflow-input-v1",
+  "registeredAt": "2026-12-05T01:41:18.939980+00:00",
+  "parentResearchCommit": "1642064e7c0a7c1b2355e4ac5fb421e31d069631",
+  "mainCommit": "9aa6dcb57467ad775c1b2bba919133e6c07cee93",
+  "hypotheses": {
+    "A": "Same-accession YTD differencing provides unambiguous operating-cashflow quarters at frozen research origins.",
+    "B": "Latest-known cross-accession YTD differencing expands quarterly inputs without conflicts or missing acceptance-clock evidence."
+  },
+  "sample": "All 13 frozen CompanyFacts issuer payloads plus frozen NVDA control, purpose-selected for earlier SEC coverage audit; not representative of SP500.",
+  "sources": {
+    "research/sec-audit/2026-10-01/sources/CIK0000034088.json.gz": "c8c659965d95dd756456edddd41a43713a4710af9d7bc97d981e95582e8f5fdd",
+    "research/sec-audit/2026-10-01/sources/CIK0000035527.json.gz": "1539eaea3d1a25ad0f24f1549e389ef2b28e29d8d582b95073d79779c91402ed",
+    "research/sec-audit/2026-10-01/sources/CIK0000091419.json.gz": "f922a0bd8200da443864315b8f24605cb422b120464a2015e1156699f50d3052",
+    "research/sec-audit/2026-10-01/sources/CIK0000092230.json.gz": "89ff960e586ab1745aa805cf0afc6b63b7276435901dd8f8f7949bdffaea76b0",
+    "research/sec-audit/2026-10-01/sources/CIK0000878927.json.gz": "d9c893a97e931201642afb0841cceddee0ea49ab4e89cb89b4335dfcbcb0e5a3",
+    "research/sec-audit/2026-10-01/sources/CIK0001035002.json.gz": "fdae5c988c3fff710e0be08963f404454b1007f1fff5eff81f04b5eb6672709d",
+    "research/sec-audit/2026-10-01/sources/CIK0001281761.json.gz": "fe25ce459875b84906f09a10b378b822bebadb36c9315b060eb8f07b88bf502d",
+    "research/sec-audit/2026-10-01/sources/CIK0001535527.json.gz": "b515e7c07bfadf5afa73ee97a77de82f0f9ddd25eca706a8f4f51438e0e087e5",
+    "research/sec-audit/2026-10-01/sources/CIK0001601712.json.gz": "dabee21f1e4e378167b21028e37933725392980b926dd9d631c4401933c0c791",
+    "research/sec-audit/2026-10-01/sources/CIK0001637459.json.gz": "ce5920c31275ea1077ddfd524ad43cc074ff3e38a1a33966ad0123217f4f67f2",
+    "research/sec-audit/2026-10-01/sources/CIK0001841666.json.gz": "2e5c42a1145a93e1b78bcd365fcce8802f4bd41b5e469c9499609d643361e93e",
+    "research/sec-audit/2026-10-01/sources/CIK0002089271.json.gz": "a5876be59d072c546e132f3a72543b52462dec66346e0be011d03beb575c0539",
+    "research/sec-audit/2026-10-01/sources/CIK0002115436.json.gz": "5d4738958352d12e3fca20e328efcbddf077c4e3f74c9e5c5543a7d9ddca9231",
+    "research/sec-audit/2026-10-01/sources/control-NVDA.json.gz": "610949569a9f9301fee04407e267f6e75494070c791992ce5df2f41ac1c7313c",
+    "research/sec-audit/2026-10-01/sources/submissions-CIK0000034088.json.gz": "47910a3b27130746a7d163f00545cc2f7040ba61b79e06b1735d813622ddb73b",
+    "research/sec-audit/2026-10-01/sources/submissions-CIK0001841666.json.gz": "753a533a9dc6ba75abe4ef8d41af23733424f5f28a411dcf70209a5146c9e83f",
+    "research/sec-audit/2026-10-01/sources/submissions-CIK0002089271.json.gz": "7454a036c5d61faa7441f69bd0c3f3122f6ac66892d2a6d24600364124864eb9",
+    "research/sec-audit/2026-10-01/sources/submissions-CIK0002115436.json.gz": "41bf8b358878be1afb4726a83330a56adf0c161d34e4508d347a2a3c0946d642"
+  },
+  "origins": {
+    "126": [
+      "2021-09-03",
+      "2022-03-11",
+      "2022-09-16",
+      "2023-03-24",
+      "2023-09-29",
+      "2024-04-05",
+      "2024-10-11",
+      "2025-04-25",
+      "2025-10-31"
+    ],
+    "252": [
+      "2017-12-29",
+      "2019-01-04",
+      "2020-01-10",
+      "2021-01-15",
+      "2022-01-21",
+      "2023-01-27",
+      "2024-02-02",
+      "2025-02-07"
+    ]
+  },
+  "tag": "NetCashProvidedByUsedInOperatingActivities",
+  "taxonomy": "us-gaap",
+  "unit": "USD",
+  "forms": [
+    "10-K",
+    "10-Q",
+    "10-K/A",
+    "10-Q/A"
+  ],
+  "durationDays": [
+    60,
+    400
+  ],
+  "quarterDays": [
+    60,
+    120
+  ],
+  "freshnessDays": 200,
+  "availability": "Conservative filed date < origin at New York session open. Acceptance timestamps must be joined by exact CIK/accession; missing is unverified, never assumed. Retrieved in October 2026 does not certify vintage at earlier origins.",
+  "policyA": "At each origin choose latest eligible end within 200 days. Standalone 60-120 day fact or difference of YTD facts sharing CIK/tag/unit/start/accession/filed, with endpoint gap 60-120 days. Reject conflicting values at identical fact identity. Preserve all missing origins.",
+  "policyB": "Same, but each period uses latest filing before origin; differencing may cross accessions. Explicitly flag mixed accessions and later-filed prior period relative to current endpoint.",
+  "checks": [
+    "Duplicate CIK not expanded by share classes",
+    "Conflicting fact identity and raw-order invariance",
+    "Exact same end comparison of policy A and B",
+    "Acceptance-clock verification and missingness",
+    "Origin-level full-sample coverage; no survivor-only performance score"
+  ],
+  "trainingAllowed": false,
+  "predictiveHypothesesTested": 0,
+  "selection": null,
+  "promotion": false,
+  "reference": "https://www.sec.gov/search-filings/edgar-application-programming-interfaces",
+  "next": "Collect exact filing/submission evidence for candidate cashflow changes before defining a predictive hypothesis; historical PIT/lifecycle coverage remains required."
+}
