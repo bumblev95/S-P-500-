@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "purpose": "display-only",
   "mode": "shadow-only",
-  "generatedAt": 1798473198192,
+  "generatedAt": 1798474510235,
   "staleAfterMs": 1800000,
   "automaticPromotion": false,
   "defaultStrategyChanged": false,
@@ -19,7 +19,7 @@
     "thresholdR": 0.1
   },
   "sources": {
-    "decisionRecords": 446,
+    "decisionRecords": 447,
     "closedTrades": {
       "control-three": 28,
       "control-one": 13,
@@ -28,7 +28,7 @@
   },
   "forecastResearch": {
     "model": "completed-error-adapter-v1:pooled-hgb-pattern-v3-medium-long",
-    "generatedAt": "2026-12-28T14:25:17+00:00",
+    "generatedAt": "2026-12-28T15:23:11+00:00",
     "horizons": {
       "126": {
         "status": "research",
