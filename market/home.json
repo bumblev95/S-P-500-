@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T13:26:45.322628+00:00",
+  "generatedAt": "2026-12-28T14:25:09.282473+00:00",
   "rankings": {
     "buy": [
       {
-        "symbol": "AMT",
-        "name": "아메리칸 타워",
+        "symbol": "WELL",
+        "name": "웰타워",
         "asOf": "2026-12-24",
-        "score": 100,
-        "code": "unavailable",
+        "score": 99,
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       },
       {
-        "symbol": "ANET",
-        "name": "아리스타 네트웍스",
+        "symbol": "RTX",
+        "name": "RTX",
         "asOf": "2026-12-24",
-        "score": 100,
-        "code": "unavailable",
+        "score": 98,
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       },
       {
-        "symbol": "CCI",
-        "name": "크라운 캐슬",
+        "symbol": "V",
+        "name": "비자",
         "asOf": "2026-12-24",
-        "score": 100,
-        "code": "unavailable",
+        "score": 98,
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       }
     ],
     "sell": [
@@ -40,7 +40,7 @@
         "name": "레나",
         "asOf": "2026-12-24",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -50,7 +50,7 @@
         "name": "NVR",
         "asOf": "2026-12-24",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -60,7 +60,7 @@
         "name": "글로브 라이프",
         "asOf": "2026-12-24",
         "score": 2,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -68,10 +68,10 @@
     ],
     "asOf": "2026-12-24",
     "eligibleCount": 505,
-    "evaluatedAt": "2026-12-28T13:26:45.322Z",
+    "evaluatedAt": "2026-12-28T14:25:09.282Z",
     "priceAsOf": "2026-12-24",
     "priceGeneratedAt": "2026-12-24T18:15:57+00:00",
-    "marketGeneratedAt": "2026-12-28T12:28:53.051581+00:00",
+    "marketGeneratedAt": "2026-12-28T13:24:42.224210+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
     "priceMaxAgeDays": 5,
