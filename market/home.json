@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T05:26:35.131102+00:00",
+  "generatedAt": "2026-12-28T05:27:06.938571+00:00",
   "rankings": {
     "buy": [
       {
@@ -68,7 +68,7 @@
     ],
     "asOf": "2026-12-24",
     "eligibleCount": 505,
-    "evaluatedAt": "2026-12-28T05:26:35.131Z",
+    "evaluatedAt": "2026-12-28T05:27:06.938Z",
     "priceAsOf": "2026-12-24",
     "priceGeneratedAt": "2026-12-24T18:15:57+00:00",
     "marketGeneratedAt": "2026-12-28T04:26:35.685788+00:00",
@@ -80,8 +80,8 @@
   "brief": "섹터 전반 상승",
   "recap": {
     "asOf": "2026-12-24",
-    "weekStart": "2026-12-21",
-    "weekEnd": "2026-12-25",
+    "weekStart": "2026-12-28",
+    "weekEnd": "2027-01-01",
     "weekComplete": false,
     "timezone": "America/New_York",
     "method": "sector-etf-unadjusted-close-price-return",
@@ -94,12 +94,12 @@
         "close": 7430.93017578125,
         "day": 0.7114001711992834,
         "dayBaseDate": "2026-12-23",
-        "week": 1.7750203903879935,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "^IXIC",
@@ -109,12 +109,12 @@
         "close": 25187.150390625,
         "day": 0.6320256502857502,
         "dayBaseDate": "2026-12-23",
-        "week": 1.201255804477963,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "^DJI",
@@ -124,12 +124,12 @@
         "close": 50539.1484375,
         "day": 0.8635363422288211,
         "dayBaseDate": "2026-12-23",
-        "week": 1.945591026155724,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       }
     ],
     "sectors": [
@@ -141,12 +141,12 @@
         "close": 167.55999755859375,
         "day": 0.4496133391144852,
         "dayBaseDate": "2026-12-23",
-        "week": -0.42194490749376534,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLC",
@@ -156,12 +156,12 @@
         "close": 118.02999877929688,
         "day": 1.2090516202257318,
         "dayBaseDate": "2026-12-23",
-        "week": 3.544171410859742,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLY",
@@ -171,12 +171,12 @@
         "close": 119.01000213623047,
         "day": 0.5236952021103303,
         "dayBaseDate": "2026-12-23",
-        "week": 1.1387813275574699,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLF",
@@ -186,12 +186,12 @@
         "close": 56.099998474121094,
         "day": 1.0446650064397156,
         "dayBaseDate": "2026-12-23",
-        "week": 2.167180167575733,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLI",
@@ -201,12 +201,12 @@
         "close": 169.66000366210938,
         "day": 0.6466134487342012,
         "dayBaseDate": "2026-12-23",
-        "week": 2.217139432038029,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLV",
@@ -216,12 +216,12 @@
         "close": 181.47999572753906,
         "day": 0.9568320389761187,
         "dayBaseDate": "2026-12-23",
-        "week": 1.9321515227636032,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLP",
@@ -231,12 +231,12 @@
         "close": 89.01000213623047,
         "day": 0.7242269658899403,
         "dayBaseDate": "2026-12-23",
-        "week": -0.14583492742660242,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLRE",
@@ -246,12 +246,12 @@
         "close": 45.16999816894531,
         "day": 1.187273267346356,
         "dayBaseDate": "2026-12-23",
-        "week": 1.9638802412369705,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLU",
@@ -261,12 +261,12 @@
         "close": 43.689998626708984,
         "day": 0.7843141050878355,
         "dayBaseDate": "2026-12-23",
-        "week": 1.6755815349126957,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLB",
@@ -276,12 +276,12 @@
         "close": 49.72999954223633,
         "day": 0.8517504709963486,
         "dayBaseDate": "2026-12-23",
-        "week": 1.572713382684432,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       },
       {
         "symbol": "XLE",
@@ -291,16 +291,35 @@
         "close": 62.08000183105469,
         "day": 0.8774795376889521,
         "dayBaseDate": "2026-12-23",
-        "week": 3.3805205991431553,
-        "weekBaseDate": "2026-12-18",
+        "week": null,
+        "weekBaseDate": null,
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-        "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00"
+        "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+        "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00"
       }
     ]
   },
   "news": [
+    {
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "publishedAt": "2026-12-28T04:52:41+00:00",
+      "firstPublishedAt": "2026-12-27T22:12:03+00:00",
+      "source": "BBC 경제",
+      "category": "유가·원자재",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
+      "fromCache": false,
+      "sourceStatus": "ready",
+      "importance": "normal",
+      "importanceReason": "",
+      "sourceHash": "5f05297d7f8c5803d54956b2daf594b60f6e810a6a82ec71c9b3e9d146ee820e",
+      "translationMethod": "machine-translation",
+      "headlineKo": "트럼프는 인공지능 칩 수출을 제한하는 법안에 서명하지 않을 것이라고 말했습니다.",
+      "summaryKo": "도널드 트럼프는 이 법안은 중국과의 미국 관계에 해를 끼칠 것이지만, 그의 서명 없이 계속 진행될 수 있다고 말했습니다.",
+      "translationStatus": "ready",
+      "translationVersion": "home-news-ko-v2"
+    },
     {
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
       "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
@@ -308,7 +327,7 @@
       "firstPublishedAt": "2026-12-28T02:29:02+00:00",
       "source": "CNBC 주요",
       "category": "Fed·금리",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -327,7 +346,7 @@
       "firstPublishedAt": "2026-12-23T05:07:39+00:00",
       "source": "CNBC 주요",
       "category": "금융·시장",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -346,7 +365,7 @@
       "firstPublishedAt": "2026-12-27T22:58:31+00:00",
       "source": "CNBC 주요",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -359,32 +378,13 @@
       "translationVersion": "home-news-ko-v2"
     },
     {
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "publishedAt": "2026-12-27T22:57:46+00:00",
-      "firstPublishedAt": "2026-12-27T22:12:03+00:00",
-      "source": "BBC 경제",
-      "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
-      "fromCache": false,
-      "sourceStatus": "ready",
-      "importance": "normal",
-      "importanceReason": "",
-      "sourceHash": "0b6f317542d93a9e38400cd6b47fc77f71f3297a877c85b2d4a337c671656aa6",
-      "headlineKo": "트럼프는 인공지능 칩 수출을 제한하는 법안에 서명하지 않을 것이라고 말했습니다.",
-      "summaryKo": "도널드 트럼프는 이 법안은 중국과의 미국 관계에 해를 끼칠 것이지만, 그의 서명 없이 계속 진행될 것이라고 말했습니다.",
-      "translationStatus": "ready",
-      "translationMethod": "machine-translation",
-      "translationVersion": "home-news-ko-v2"
-    },
-    {
       "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
       "title": "2 big things we're watching in the stock market in the week ahead",
       "publishedAt": "2026-12-27T22:30:10+00:00",
       "firstPublishedAt": "2026-12-27T22:30:10+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -402,56 +402,56 @@
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-28T04:27:09.429440+00:00",
-      "lastSuccessAt": "2026-12-28T04:27:09.429440+00:00",
+      "lastAttemptAt": "2026-12-28T05:27:06.938571+00:00",
+      "lastSuccessAt": "2026-12-28T05:27:06.938571+00:00",
       "fromCache": false
     }
   ],
