@@ -42,73 +42,7 @@ function match(q,items){
  const words=q.toUpperCase().match(/[A-Z]+(?:[.-][A-Z]+)?/g)||[];
  const hits=[];
  for(const {symbol:s} of items){
- if(words.includes(s)&&(!['CPI','GDP','SO','IT','ON','ALL','ARE','A','GO','NOW'].includes(s)||key===s||q.includes('hits.push([s,100]);
- for(let a of (window.CompanyNames?.[s]||[])){
- a=a.toUpperCase().replace(/\s/g,'').replace(/,?INC\.$/,'');
- if(a.length>=2&&(/^[A-Z]+$/.test(a)?words.includes(a):key.includes(a)))hits.push([s,a.length]);
- }}
- return [...new Set(hits.filter(x=>x[1]===Math.max(...hits.map(y=>y[1]))).map(x=>x[0]))];
-}
-const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.json()};
-let last='',held=false;
-async function answer(q,box){
- function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
- function say(a,b){box.replaceChildren();add('strong',a);add('div',b)}
- const topic=topics.find(([re])=>re.test(q));
- const [index,m,home]=await Promise.all(['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null)));
- const hits=match(q,index?.items||[]);
- if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.join(' 또는 ')+' 중 한 종목의 영문 코드를 입력해 주세요.')}
- const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|금리|관세|전쟁)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
- const s=hits[0]||(follow?last:'');
- const age=d=>(Date.now()-Date.parse(d))/86400000;
- if(s){
- const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q);
- held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
- last=s;
- const e=await StockSnapshot.reader((url)=>fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(12000)})).stock(index,s);
- const p=TechnicalGuide.plan(e,null,m),h=p.holding;
- const label=(window.CompanyNames?.[s]?.[0]||s)+' · ';
- if(!e.fresh||e.status!=='ready'||!(e.price>0)||!(age(e.asOf)>=0&&age(e.asOf)<=5)||p.code==='unavailable'||h.code==='unavailable')
- say(label+'판단 보류', '최근 종가나 시장 위험 자료를 충분히 확인할 수 없어요.');
- else{
- const reason={buy:p.strategy==='breakout'?'최근 고점을 넘었고 사이트의 위험 기준도 통과했어요.':'상승 흐름에서 잠시 내렸다가 다시 올랐고 위험 기준도 통과했어요.',avoid:p.market==='risk'?'시장 전체의 위험 신호가 커졌어요.':'최근 몇 달의 주가 흐름이 약해요.',confirm:'가격이 다시 올라 힘을 되찾는지 확인이 필요해요.',overextended:'이미 많이 올라 지금 사면 작은 조정에도 손실이 커질 수 있어요.',riskwait:'기대할 수 있는 이익에 비해 손실 위험이 커요.',breakout:'최근 55거래일의 최고가를 넘는지 지켜볼 때예요.',pullback:'상승 흐름이지만 가격이 쉬었다가 다시 오르는지 확인이 필요해요.'};
- if(held&&h.code==='reduce')say(label+'일부 매도 검토','몇 달간의 흐름이 약해졌거나, 주가가 이전에 하락을 멈췄던 가격 아래로 내려갔어요.');
- else if(held&&h.code==='protect')say(label+'보유 주의','주가 흐름이 약해졌어요. 더 떨어질 경우 감당할 수 있는 손실 범위를 먼저 확인하세요.');
- else if(held)say(label+'보유 유지 검토','현재 가격 흐름이 유지되고 있어요. 아직 보유량을 줄일 신호는 없어요.');
- else say(label+(p.code==='buy'?'매수 검토':'지금은 매수 대기'),reason[p.code]||'아직 꾸준히 오르는 흐름이 뚜렷하지 않아요.');
- }
- add('small',s+' · '+e.asOf+' 종가 '+(Number.isFinite(e.price)?'$'+e.price.toFixed(2):'미확인'));
- add('a','종목 분석 보기').href='stocks.html?symbol='+encodeURIComponent(s);
- }else{
- last='';
- if(!topic)return say('판단 보류',index?'종목명이나 코드를 확인해 주세요. 금리·환율·관세·전쟁이 주식에 미치는 영향도 물어볼 수 있어요.':'종목 목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.');
- say('매매 판단 보류 · 이 이슈만으로는 부족해요.',topic[1]);
- }
- if(topic){
- if(s)add('div','시장 변수 · '+topic[1]);
- const id=/달러|환율|원화/.test(q)?'DTWEXBGS':/금리|국채|연준|물가|채권/.test(q)?'DGS10':'';
- if(!s&&/거시|시장|증시|국제|정세|뉴스|경제/.test(q)){
- const state=TechnicalGuide.marketState(m);
- if(['risk','watch','normal'].includes(state))add('small','사이트 금융시장 위험 신호 · '+({risk:'경고',watch:'주의',normal:'보통'})[state]+' · '+m.generatedAt.slice(0,10));
-}
-const i=m?.indicators?.find(x=>x.id===id&&x.status==='ready'&&Number.isFinite(x.value)&&age(x.asOf)>=0&&age(x.asOf)<=7);
- if(i)add('small',(id==='DGS10'?'미국 10년물 국채 수익률 '+i.value+'%':'미국 광의 달러 지수 '+i.value)+' · '+i.asOf);
- const news=home?.news?.find(n=>/^https:\/\//.test(n.url)&&age(n.publishedAt)>=0&&age(n.publishedAt)<3&&(topic[0].test(n.headlineKo+' '+n.title)||(/국제|정세/.test(q)&&n.category==='국제경제')));
- add('small','조건별 영향 설명입니다. 실제 사건 발생 여부는 별도로 확인하세요.');
- if(news){const a=add('a','관련 보도 · '+news.publishedAt.slice(0,10)+' · '+(news.headlineKo||news.title));a.href=new URL(news.url).href;a.target='_blank';a.rel='noopener noreferrer'}
- }
-}
-let busy=false;
-$('#ideas').onclick=e=>{if(!busy&&e.target.tagName==='BUTTON'){input.value=e.target.textContent;$('form').requestSubmit()}};
-$('form').onsubmit=async ev=>{
- ev.preventDefault();const q=input.value.trim();if(!q||busy)return;
- busy=true;input.value='';
- const me=document.createElement('article'),box=document.createElement('article');
- me.className='me';me.textContent=q;box.textContent='자료 확인 중…';log.append(me,box);log.scrollTop=log.scrollHeight;
- try{await answer(q,box)}catch{box.textContent='판단 보류\n자료를 확인하지 못했어요. 잠시 후 다시 질문해 주세요.'}
- busy=false;log.scrollTop=log.scrollHeight;
-};
-})();+s)))hits.push([s,100]);
+ if(words.includes(s)&&(!['CPI','GDP','SO','IT','ON','ALL','ARE','A','GO','NOW'].includes(s)||key===s||q.includes(String.fromCharCode(36)+s)))hits.push([s,100]);
  for(let a of (window.CompanyNames?.[s]||[])){
  a=a.toUpperCase().replace(/\s/g,'').replace(/,?INC\.$/,'');
  if(a.length>=2&&(/^[A-Z]+$/.test(a)?words.includes(a):key.includes(a)))hits.push([s,a.length]);
