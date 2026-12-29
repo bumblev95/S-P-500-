@@ -19,8 +19,8 @@ strong,a{display:block}strong{font-size:18px;margin-bottom:5px}a{color:#075e75;m
 #log{flex:1;min-height:0;overflow:auto}
 </style><section><header><a href="./" aria-label="메인으로 돌아가기">←</a>주식채팅</header>
 <div id="log" role="log" aria-live="polite"></div>
-<div id="ideas"><button>엔비디아 지금 사도 돼?</button><button>애플 계속 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁과 항공주는?</button></div>
-<form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="종목이나 경제 이슈를 물어보세요"><button>질문</button></form>
+<div id="ideas"><button>엔비디아 지금 사도 돼?</button><button>로켓랩(RKLB) 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁과 항공주는?</button></div>
+<form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="미국 종목명이나 티커, 경제 질문"><button>질문</button></form>
 <small>종가 기준 · 규칙형 분석 · 투자 참고용</small></section>`;
 const $=s=>ui.querySelector(s),log=$('#log'),input=$('input');
 const topics=[
@@ -36,17 +36,73 @@ const topics=[
 [/고용|실업|침체|소비|경기|GDP|거시|경제|증시|시황|시장|뉴스|주식시장/i,'고용이 약해지고 소비가 줄면 자동차나 여행처럼 구매를 미룰 수 있는 업종의 매출이 먼저 둔화될 수 있어요.'],
 [/은행|신용|유동성|금융/i,'은행이 대출을 줄이면 빚을 내서 운영하는 기업의 비용 부담이 커져요. 현금이 부족한 회사의 주가가 더 흔들릴 수 있어요.']
 ];
-function match(q,items){
- const key=q.toUpperCase().replace(/\s/g,'');
- const words=q.toUpperCase().match(/[A-Z]+(?:[.-][A-Z]+)?/g)||[];
- const hits=[];
- for(const {symbol:s} of items){
- if(words.includes(s)&&(!['CPI','GDP','SO','IT','ON','ALL','ARE','A','GO','NOW'].includes(s)||key===s||q.includes(String.fromCharCode(36)+s)))hits.push([s,100]);
- for(let a of (window.CompanyNames?.[s]||[])){
- a=a.toUpperCase().replace(/\s/g,'').replace(/,?INC\.$/,'');
- if(a.length>=2&&(/^[A-Z]+$/.test(a)?words.includes(a):key.includes(a)))hits.push([s,a.length]);
- }}
- return [...new Set(hits.filter(x=>x[1]===Math.max(...hits.map(y=>y[1]))).map(x=>x[0]))];
+const aliases={
+ RKLB:['로켓랩','로켓랩USA','Rocket Lab'],IONQ:['아이온큐','아이온큐스'],SOFI:['소파이','소파이테크놀로지스'],ACHR:['아처에비에이션','아처항공'],JOBY:['조비','조비에비에이션'],RGTI:['리게티','리게티컴퓨팅'],QBTS:['디웨이브','디웨이브퀀텀'],QUBT:['퀀텀컴퓨팅'],BBAI:['빅베어AI','빅베어에이아이'],SOUN:['사운드하운드','사운드하운드AI'],LUNR:['인튜이티브머신스'],ASTS:['AST스페이스모바일','에이에스티스페이스모바일'],PL:['플래닛랩스'],KULR:['쿨러테크놀로지'],OKLO:['오클로'],SMR:['뉴스케일파워','뉴스케일'],HIMS:['힘스','힘스앤허스'],OPEN:['오픈도어'],ONDS:['온다스'],NBIS:['네비우스'],IREN:['아이렌'],PLUG:['플러그파워'],AUR:['오로라이노베이션'],RXRX:['리커전','리커전파마슈티컬스'],TEM:['템퍼스AI','템퍼스에이아이'],CRSP:['크리스퍼테라퓨틱스'],U:['유니티'],HOOD:['로빈후드'],GME:['게임스탑'],RIVN:['리비안'],LCID:['루시드'],NIO:['니오'],MARA:['마라홀딩스'],RIOT:['라이엇플랫폼스']
+};
+const norm=x=>x.toUpperCase().replace(/[\s,.·()\-]/g,'');
+function match(q,items,extra){
+ const key=norm(q),words=q.toUpperCase().match(/\$?[A-Z]+(?:[.-][A-Z]+)?/g)||[];
+ const universe=new Set([...items.map(x=>x.symbol),...Object.keys(extra)]);
+ const direct=new Set();
+ for(let w of words){
+  const s=w.replace(/^\$/,'');
+  if(!universe.has(s))continue;
+  if(words.length===1&&q.trim().toUpperCase().startsWith(s)&&/^(사도|보유|팔까|매수|매도|지금|살까)/.test(key.slice(s.length))) {direct.add(s);continue;}
+  if(w[0]!=='$'&&key!==norm(s)&&(/^(CPI|GDP|SO|IT|ON|ALL|ARE|A|GO|NOW|AI|CEO|ETF|US|UK|NY|USD|IPO|FOMC|FED|PCE|EPS|PE|PER|USA|TV|EV|AM|PM|FOR|BY|OF|BE|AT|OR|IS|AN|CAN|TO|IN|DO|COSTS|OUT)$/.test(s)||words.length>1&&s.length<3))continue;
+  direct.add(s);
+ }
+ let best=0,hits=new Set();
+ for(const s of universe){
+  const [en,ko]=extra[s]||[];
+  const simple=en?.replace(/[, ]+(?:Inc\.?|Corp(?:oration)?\.?|Ltd\.?|Holdings|Limited|Technologies|Class [AB]|Common Stock)\b.*$/i,'');
+  for(const a of [...(window.CompanyNames?.[s]||[]),...(aliases[s]||[]),ko,en,simple]){
+   if(!a)continue;
+   const k=norm(a);
+   if(k.length<2||k.length<best)continue;
+   if(/^[A-Z0-9]+$/.test(k)){
+    if(k.length<4||!q.toUpperCase().replace(/[^A-Z0-9]+/g,' ').split(' ').includes(k)&&!key.startsWith(k))continue;
+    if(k===norm(simple||'')&&/^(MARKET|GLOBAL|FIRST|UNITED|AMERICAN|CHINA|ENERGY|TECHNOLOGY|FINANCIAL|BANK|NATIONAL|POWER|CAPITAL|INTERNATIONAL|HOLDINGS|STOCK|GOLD|SILVER|REAL|WORLD|TRUST|GROUP|APPLE)$/.test(k)&&key!==k&&s!=='AAPL')continue;
+   }else if(!key.includes(k))continue;
+   if(k.length>best){best=k.length;hits.clear()}
+   hits.add(s);
+  }
+ }
+ if(direct.size===1&&hits.has([...direct][0]))return [...direct];
+ if(direct.size===1&&best>2&&/[가-힣]/.test(q)&&[...hits].some(s=>key.startsWith(norm(extra[s]?.[1]||'!'))))return [...hits];
+ if(direct.size&&!(best>=4&&words.length>1))return [...direct];
+ return [...hits];
+}
+function outside(s,row,held,m,add,say,age){
+ const [en,ko,date,px,ma20,ma50,ma200]=row;
+ const name=aliases[s]?.[0]||ko||en||s;
+ const label=name+' ('+s+') · ';
+ const state=TechnicalGuide.marketState(m);
+ const fmt=n=>'$'+n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:4});
+ const missing=!(age(date)>=0&&age(date)<=5&&date===listings?.data?.AAPL?.[2]&&Number.isFinite(px)&&px>0);
+ if(missing)say(label+'판단 보류','최근 종가가 확인되지 않아요. 거래가 멈췄거나 시세 갱신이 늦었을 수 있어요.');
+ else if(![ma20,ma50,ma200].every(v=>Number.isFinite(v)&&v>0))
+ say(label+'판단 보류','최근 200거래일의 평균 가격을 확인하기에 자료가 부족해요.');
+ else if(state==='unknown')say(label+'판단 보류','시장 위험 자료가 아직 갱신되지 않았어요.');
+ else{
+  const rising=px>ma20&&ma20>ma50&&ma50>ma200;
+  const falling=px<ma20&&ma20<ma50&&ma50<ma200;
+  const evidence='종가가 최근 50거래일 평균('+fmt(ma50)+')'+(px>ma50?'보다 높아요.':px<ma50?'보다 낮아요.':'과 같아요.');
+  if(held&&falling)say(label+'일부 매도 검토','최근 주가가 계속 약해지고 있어요. '+evidence);
+  else if(held)say(label+(rising&&state!=='risk'?'보유 유지 검토':'보유 주의'),evidence+(state==='risk'?' 시장 전체의 위험 신호도 커졌어요.':rising?' 단기와 장기 흐름이 모두 좋아요.':' 상승 흐름이 뚜렷하지 않아요.'));
+  else if(state==='risk')say(label+'지금은 매수 대기','시장 전체의 위험 신호가 커졌어요. '+evidence);
+  else if(rising&&px<=ma20*1.08&&px>=5)say(label+'매수 검토','최근 평균 가격이 꾸준히 높아지고 있어요. '+evidence);
+  else say(label+'지금은 매수 대기',px<5?'주가가 5달러 미만이라 이 분석에서는 매수 판단을 보류해요.':rising?'최근 20거래일 평균보다 8% 넘게 올라 가격이 안정되는지 지켜볼 때예요.':evidence+' 아직 꾸준한 상승 흐름을 확인하기 어려워요.');
+ }
+ if(date&&Number.isFinite(px))add('small',date+' 종가 '+fmt(px)+(missing?' · 과거 자료':''));
+ add('small','미국 추가 종목 · 가격 추세 기준 · 실적·거래량 미반영');
+ add('a',en+' ↗').href='https://finance.yahoo.com/quote/'+encodeURIComponent(s.replace('.','-'))+'/';
+}
+let listings=null;
+async function universe(){
+ if(listings&&Date.now()-listings.at<900000)return listings.data;
+ const data=await get('market/chat/us.json');
+ if(!data||!Array.isArray(data.AAPL))throw Error();
+ listings={data,at:Date.now()};return data;
 }
 const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.json()};
 let last='',held=false;
@@ -54,16 +110,20 @@ async function answer(q,box){
  function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
  function say(a,b){box.replaceChildren();add('strong',a);add('div',b)}
  const topic=topics.find(([re])=>re.test(q));
- const [index,m,home]=await Promise.all(['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null)));
- const hits=match(q,index?.items||[]);
- if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.join(' 또는 ')+' 중 한 종목의 영문 코드를 입력해 주세요.')}
- const follow=/^(그럼|그건|이건|그거|이거|왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
+ const [extra,index,m,home]=await Promise.all([universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null))]);
+ const hits=match(q,index?.items||[],extra||{});
+ if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).join(' 또는 ')+' 중 한 종목의 영문 코드를 입력해 주세요.')}
+ const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
  const s=hits[0]||(follow?last:'');
  const age=d=>(Date.now()-Date.parse(d))/86400000;
  if(s){
- const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q);
+ const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q.replace(/팔란티어|페이팔/g,''));
  held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
  last=s;
+ if(!index?.items.some(item=>item.symbol===s)){
+  if(!extra?.[s])return say('판단 보류','추가 종목 시세를 확인하지 못했어요. 잠시 뒤 다시 시도해 주세요.');
+  outside(s,extra[s],held,m,add,say,age);
+ }else{
  const e=await StockSnapshot.reader((url)=>fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(12000)})).stock(index,s);
  const p=TechnicalGuide.plan(e,null,m),h=p.holding;
  const label=(window.CompanyNames?.[s]?.[0]||s)+' · ';
@@ -78,9 +138,10 @@ async function answer(q,box){
  }
  add('small',s+' · '+e.asOf+' 종가 '+(Number.isFinite(e.price)?'$'+e.price.toFixed(2):'미확인'));
  add('a','종목 분석 보기').href='stocks.html?symbol='+encodeURIComponent(s);
+ }
  }else{
  last='';
- if(!topic)return say('판단 보류',index?'종목명이나 코드를 확인해 주세요. 금리·환율·관세·전쟁이 주식에 미치는 영향도 물어볼 수 있어요.':'종목 목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.');
+ if(!topic)return say('판단 보류',index&&extra?'미국 상장 종목을 찾지 못했어요. 영문 티커로 다시 입력해 주세요. 예시로 $RKLB처럼 쓸 수 있어요.':'종목 목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.');
  say('매매 판단 보류 · 이 이슈만으로는 부족해요.',topic[1]);
  }
  if(topic){
