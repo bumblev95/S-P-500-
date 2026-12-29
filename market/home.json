@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T13:11:55.370173+00:00",
+  "generatedAt": "2026-12-29T14:04:07.885276+00:00",
   "rankings": {
     "buy": [
       {
-        "symbol": "AMT",
-        "name": "아메리칸 타워",
+        "symbol": "DPZ",
+        "name": "도미노 피자",
         "asOf": "2026-12-28",
-        "score": 100,
-        "code": "unavailable",
+        "score": 98,
+        "code": "buy",
         "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
-      },
-      {
-        "symbol": "ANET",
-        "name": "아리스타 네트웍스",
-        "asOf": "2026-12-28",
-        "score": 100,
-        "code": "unavailable",
-        "holdingCode": "hold",
-        "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "selection": "signal",
+        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
       },
       {
         "symbol": "CCI",
         "name": "크라운 캐슬",
         "asOf": "2026-12-28",
         "score": 100,
-        "code": "unavailable",
+        "code": "breakout",
         "holdingCode": "hold",
         "selection": "relative",
-        "reason": "시장 위험 데이터 확인 필요"
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
+      },
+      {
+        "symbol": "FTNT",
+        "name": "포티넷",
+        "asOf": "2026-12-28",
+        "score": 100,
+        "code": "breakout",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
       }
     ],
     "sell": [
@@ -40,7 +40,7 @@
         "name": "레나",
         "asOf": "2026-12-28",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -50,7 +50,7 @@
         "name": "NVR",
         "asOf": "2026-12-28",
         "score": 0,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -60,7 +60,7 @@
         "name": "티로 프라이스",
         "asOf": "2026-12-28",
         "score": 3,
-        "code": "unavailable",
+        "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
@@ -68,10 +68,10 @@
     ],
     "asOf": "2026-12-28",
     "eligibleCount": 505,
-    "evaluatedAt": "2026-12-29T13:11:55.370Z",
+    "evaluatedAt": "2026-12-29T14:04:07.885Z",
     "priceAsOf": "2026-12-28",
     "priceGeneratedAt": "2026-12-28T21:16:35+00:00",
-    "marketGeneratedAt": "2026-12-29T12:27:40.992732+00:00",
+    "marketGeneratedAt": "2026-12-29T13:23:20.275481+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
     "priceMaxAgeDays": 5,
