@@ -6,22 +6,26 @@ from collections import defaultdict
 root=Path('market/chat')
 target=root/'sec'
 target.mkdir(exist_ok=True)
-keys=dict(gross='GrossProfit',sales='TotalRevenue',net='NetIncome',flow='OperatingCashFlow',cash='CashAndCashEquivalents',current='CurrentAssets',due='CurrentLiabilities',assets='TotalAssets',liabilities='TotalLiabilitiesNetMinorityInterest',equity='StockholdersEquity',op='OperatingIncome',fcf='FreeCashFlow',debt='TotalDebt')
+keys=dict(sales='OperatingRevenue',gross='GrossProfit',cost='CostOfRevenue',total='TotalRevenue',net='NetIncome',flow='OperatingCashFlow',cash='CashAndCashEquivalents',current='CurrentAssets',due='CurrentLiabilities',assets='TotalAssets',liabilities='TotalLiabilitiesNetMinorityInterest',equity='StockholdersEquity',op='OperatingIncome',fcf='FreeCashFlow',debt='TotalDebt')
 def quote(s):
     t=s.replace('.','-')
     url='https://query1.finance.yahoo.com/ws/fundamentals-timeseries/v1/finance/timeseries/'+t+'?symbol='+t+'&type='+','.join('quarterly'+k for k in keys.values())+'&period1='+str(int(time.time())-800*86400)+'&period2='+str(int(time.time()))
     req=urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0','Accept':'application/json'})
     with urllib.request.urlopen(req,timeout=10) as res:r=json.load(res)['timeseries']['result']
-    if s=='AAPL':print('revenue samples',[(item['meta'],item.get('quarterlyTotalRevenue',[])[:1]) for item in r if 'quarterlyTotalRevenue' in item])
+    if s=='AAPL':print('revenue samples',[(item['meta'],item.get('quarterlyOperatingRevenue',[])[:1]) for item in r if 'quarterlyOperatingRevenue' in item])
     bydate=defaultdict(dict)
     for item in r or []:
         if t not in item['meta']['symbol']:continue
         for k,tag in keys.items():
             for p in item.get('quarterly'+tag,[]) or []:
                 if not p or p.get('currencyCode')!='USD':continue
-                if k in ('sales','net','flow','op','fcf') and p.get('periodType')!='3M':continue
+                if k in ('sales','total','cost','gross','net','flow','op','fcf') and p.get('periodType')!='3M':continue
                 v=p['reportedValue']['raw']
                 if math.isfinite(v):bydate[p['asOfDate']][k]=v
+    for row in bydate.values():
+        if 'total' in row:row['sales']=row['total']
+        elif 'cost' in row and 'gross' in row:row['sales']=row['cost']+row['gross']
+        elif 'sales' in row:row['operatingOnly']=True
     for d in sorted(bydate,reverse=True):
         row=bydate[d].copy()
         if not ('net' in row or 'sales' in row):continue
