@@ -1,0 +1,33 @@
+name: SEC financials for chat
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '25 10 * * 2-6'
+  push:
+    branches: [main]
+    paths: ['scripts/chat_financials.py', '.github/workflows/chat-financials.yml']
+permissions:
+  contents: write
+concurrency: chat-financials
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            market/chat
+      - run: python3 -u scripts/chat_financials.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add market/chat/sec
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh financial statement summaries from SEC EDGAR"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 4
+          done
+          exit 1
