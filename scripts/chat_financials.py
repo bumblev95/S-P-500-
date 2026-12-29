@@ -18,7 +18,7 @@ def download(url,out):
         except Exception as ex:
             print(ex)
             if i==2:raise
-            time.sleep(5)
+            time.sleep(10)
 fields={
  'sales':['RevenueFromContractWithCustomerExcludingAssessedTax','Revenues','SalesRevenueNet','RevenueFromContractWithCustomerIncludingAssessedTax','Revenue'],
  'net':['NetIncomeLoss','ProfitLoss'],
@@ -59,9 +59,10 @@ def summary(d):
 def run():
     symbols=set(json.loads((ROOT/'us.json').read_text()))
     mapping=defaultdict(list)
-    for row in download('https://www.sec.gov/files/company_tickers.json',None).values():
-        s=row['ticker']
-        for ticker in {s,s.replace('-','.')} & symbols:mapping[int(row['cik_str'])].append(ticker)
+    records=download('https://www.sec.gov/files/company_tickers_exchange.json',None)
+    for row in [dict(zip(records['fields'],r)) for r in records['data']]:
+        s=row['ticker'] or ''
+        for ticker in {s,s.replace('-','.')} & symbols:mapping[int(row['cik'])].append(ticker)
     print('mapped',len(mapping))
     result={}
     with tempfile.TemporaryFile() as tmp:
