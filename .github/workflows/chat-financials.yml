@@ -1,4 +1,4 @@
-name: SEC financials for chat
+name: Quarterly financials for chat
 on:
   workflow_dispatch:
   schedule:
@@ -12,20 +12,22 @@ concurrency: chat-financials
 jobs:
   refresh:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: |
             scripts
             market/chat
+            forecasts/by-symbol
       - run: python3 -u scripts/chat_financials.py
       - run: |
           git config user.name github-actions[bot]
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
-          git add market/chat/sec
+          git add market/chat/financials
+          git add -u market/chat
           git diff --cached --quiet && exit 0
-          git commit -m "Refresh financial statement summaries from SEC EDGAR"
+          git commit -m "Refresh financial statement summaries from Yahoo Finance"
           for attempt in 1 2 3; do
             git pull --rebase origin main && git push origin HEAD:main && exit 0
             sleep 4
