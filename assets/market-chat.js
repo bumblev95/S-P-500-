@@ -3,27 +3,26 @@ const host=document.getElementById('market-chat');
 if(!host)return;
 const ui=host.attachShadow({mode:'open'});
 ui.innerHTML=`<style>
-:host{display:block;margin:14px 0;font:16px/1.55 system-ui,sans-serif;color:#142e38}
-details{background:white;border:1px solid #b4d6cf;border-radius:18px;overflow:hidden}
-summary{cursor:pointer;list-style:none;background:#103837;color:white;padding:15px 18px;font-size:18px;font-weight:750}
-summary::-webkit-details-marker{display:none}summary:after{content:'열기 ＋';float:right;color:#94f5ce;font-size:15px}
-details[open] summary:after{content:'접기 −'}
-section{padding:14px}small{color:#506472;display:block;font-size:14px;margin:6px 0}
+:host{display:block;font:16px/1.55 system-ui,sans-serif;color:#142e38}
+section{max-width:760px;margin:auto;height:100vh;height:100dvh;display:flex;flex-direction:column;box-sizing:border-box;padding:0 16px env(safe-area-inset-bottom)}
+header{display:flex;align-items:center;gap:16px;font-size:20px;font-weight:750;padding:15px 0;border-bottom:1px solid #deebe6}
+header a{margin:0;text-decoration:none;color:#076554;font-size:24px;line-height:1.3;padding:4px 10px}
+#ideas{text-align:center;margin:auto 0;padding:20px 0}
+#log:empty{flex:0}#log:not(:empty)+#ideas{display:none}
+small{text-align:center;color:#506472;display:block;font-size:14px;margin:6px 0}
 button,input{font:inherit;border:1px solid #c2d6d3;border-radius:12px;padding:10px;min-width:0}
 button{cursor:pointer;background:#ecf9f4;color:#105747;margin:3px 2px}
 form{display:flex;gap:5px;margin:10px 0}input{flex:1;background:white;color:#152f38}form button{background:#076554;color:white;margin:0}
 article{border-radius:14px;background:#f1f5f7;padding:13px;margin:10px 0;white-space:pre-line;overflow-wrap:anywhere;max-width:85%}
 article.me{margin-left:auto;width:fit-content;background:#116555;color:white}
 strong,a{display:block}strong{font-size:18px;margin-bottom:5px}a{color:#075e75;margin-top:6px}
-#log{max-height:45vh;overflow:auto}
-</style><details><summary>주식 · 경제 질문하기</summary><section>
-<small>미국 주식 종가와 시장 뉴스로 답하는 규칙형 채팅입니다. 개인별 투자 조언이나 실시간 시세는 제공하지 않아요.</small>
+#log{flex:1;min-height:0;overflow:auto}
+</style><section><header><a href="./" aria-label="메인으로 돌아가기">←</a>주식채팅</header>
 <div id="log" role="log" aria-live="polite"></div>
 <div id="ideas"><button>엔비디아 지금 사도 돼?</button><button>애플 계속 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁과 항공주는?</button></div>
-<form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="종목명이나 경제 이슈를 입력하세요"><button>질문</button></form>
-<small>종목은 한 번에 하나씩 입력하세요. 대화는 새로고침하면 사라져요.</small></section></details>`;
+<form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="종목이나 경제 이슈를 물어보세요"><button>질문</button></form>
+<small>종가 기준 · 규칙형 분석 · 투자 참고용</small></section>`;
 const $=s=>ui.querySelector(s),log=$('#log'),input=$('input');
-if(location.hash==='#market-chat')$('details').open=true;
 const topics=[
 [/대만|taiwan/i,'대만에서 반도체 공급이 막히면 칩을 설계하는 엔비디아와 기기를 만드는 애플 모두 제품 출하가 늦어질 수 있어요.'],
 [/관세|무역|tariff/i,'관세가 오르면 수입 비용이 늘어요. 판매가를 올리기 어려운 유통사와 해외 생산 비중이 높은 기업은 이익이 줄 수 있어요.'],
