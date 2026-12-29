@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "model": "public-early-warning-v1",
-  "generatedAt": "2026-12-28T23:50:02.455761+00:00",
+  "generatedAt": "2026-12-29T00:49:53.733721+00:00",
   "observations": {
     "DGS10": [
       [
@@ -6841,10 +6841,6 @@
     ],
     "IORB": [
       [
-        "2024-12-28",
-        4.4
-      ],
-      [
         "2024-12-29",
         4.4
       ],
@@ -9763,6 +9759,10 @@
       [
         "2026-12-28",
         4.15
+      ],
+      [
+        "2026-12-29",
+        4.15
       ]
     ]
   },
@@ -9783,11 +9783,11 @@
       "change": 0.1900000000000004,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "daily"
     },
     {
@@ -9806,11 +9806,11 @@
       "change": 1.2713999999999999,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "daily"
     },
     {
@@ -9833,11 +9833,11 @@
       "change": -0.01100000000000001,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "weekly"
     },
     {
@@ -9860,11 +9860,11 @@
       "change": -0.16660000000000003,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "weekly"
     },
     {
@@ -9887,11 +9887,11 @@
       "change": 1.7,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "quarterly"
     },
     {
@@ -9902,7 +9902,7 @@
       "source": "Federal Reserve Bank of New York",
       "url": "https://fred.stlouisfed.org/series/SOFR",
       "thresholds": null,
-      "status": "ready",
+      "status": "stale",
       "value": 4.22,
       "asOf": "2026-12-24",
       "previous": 3.95,
@@ -9910,11 +9910,11 @@
       "change": 0.2699999999999996,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "daily"
     },
     {
@@ -9927,17 +9927,17 @@
       "thresholds": null,
       "status": "ready",
       "value": 4.15,
-      "asOf": "2026-12-28",
+      "asOf": "2026-12-29",
       "previous": 3.9,
-      "previousDate": "2026-11-30",
+      "previousDate": "2026-12-01",
       "change": 0.25000000000000044,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-12-28",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-12-29",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "frequency": "daily"
     },
     {
@@ -9952,7 +9952,7 @@
         15,
         30
       ],
-      "status": "ready",
+      "status": "stale",
       "asOf": "2026-12-24",
       "value": 7.0,
       "previous": 4.0,
@@ -9963,8 +9963,8 @@
       "frequency": "daily",
       "fromCache": false,
       "fetchStatus": "ready",
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "id": "GZ_SPREAD",
@@ -9982,8 +9982,8 @@
       "change": 0.06690711785965586,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "id": "EBP",
@@ -10001,17 +10001,19 @@
       "change": 0.18596803881095014,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00"
     }
   ],
   "credit": {
-    "status": "watch",
-    "score": 8,
-    "coverage": 4,
+    "status": "stable",
+    "score": 0,
+    "coverage": 3,
     "expected": 4,
-    "complete": true,
-    "missingFamilies": []
+    "complete": false,
+    "missingFamilies": [
+      "단기자금조달"
+    ]
   },
   "news": [
     {
@@ -10023,7 +10025,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Bowman, Opening Remarks",
@@ -10034,7 +10036,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
@@ -10045,7 +10047,7 @@
       "interpretation": "은행 대출 여건과 차입 의존 기업에 대한 영향을 확인하세요.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
@@ -10056,7 +10058,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
@@ -10067,7 +10069,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Bowman, Cross Currents in the U.S. Economy and Outlook for Monetary Policy",
@@ -10078,7 +10080,7 @@
       "interpretation": "정책 변화는 할인율과 성장주 가격 변동에 영향을 줄 수 있습니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "title": "Bowman, Introductory Remarks",
@@ -10089,25 +10091,25 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "lastAttemptAt": "2026-12-28T23:50:02.455761+00:00",
+      "lastAttemptAt": "2026-12-29T00:49:53.733721+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-28T23:50:02.455761+00:00"
+      "lastSuccessAt": "2026-12-29T00:49:53.733721+00:00"
     }
   ],
   "errors": [],
