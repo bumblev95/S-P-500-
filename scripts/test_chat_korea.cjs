@@ -1,0 +1,35 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const dom={},root={attachShadow:()=>({querySelector:k=>dom[k]??={}})};
+const today=new Date().toISOString().slice(0,10);
+const data={},f={};
+for(let i=0;i<440;i++){
+ const [s,name,iBoard]=[['005930','삼성전자',0],['005935','삼성전자우',0],['247540','에코프로비엠',1],['000660','SK하이닉스',0]][i]||[String(900000+i),'가상회사'+i,i%2];
+ data[s]=[name,iBoard?'KOSDAQ':'KOSPI',today,101000,100000,97000,93000];
+ f[s]={end:today,months:3,currency:'KRW',symbol:s+(iBoard?'.KQ':'.KS'),net:5e11,netPrev:4e11,sales:2e12,salesPrev:1e12,flow:12e10,op:1e10,fcf:4e10,assets:2e13,liabilities:1e13,checked:today};
+}
+const ctx={document:{getElementById:()=>root,createElement:()=>({})},window:{CompanyNames:{}},
+ TechnicalGuide:{marketState:()=> 'risk'},AbortSignal,location:{hash:''},
+ fetch:async path=>({ok:true,json:async()=>path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:{items:[]}})};
+vm.runInNewContext(fs.readFileSync('assets/market-chat.js','utf8').replace('let busy=false','globalThis.ask=answer;let busy=false'),ctx);
+async function test(q,expect){
+ const out=[];
+ await ctx.ask(q,{replaceChildren(){out.length=0},append(el){out.push(el.textContent)}});
+ const text=out.join(' ');
+ for(const v of expect)assert.ok(text.includes(v),q+' => '+text);
+ assert.ok(!text.includes('$')&&!text.includes('달러'),text);
+}
+(async()=>{
+ await test('삼전 사도 돼?',['삼성전자','005930','101,000원','매수 검토']);
+ await test('재무제표는?',['2조','005930']);
+ await test('삼성전자우 살까?',['005935']);
+ await test('005930',['삼성전자']);
+ await test('에코프로비엠 보유할까?',['KOSDAQ','247540']);
+ await test('하이닉스 사도 돼?',['000660']);
+ await test('삼전과 하이닉스',['종목을 골라','005930','000660']);
+ await test('한국 주식 뭐 살까?',['한국 주식 후보']);
+ await test('코스닥 종목 추천',['KOSDAQ 후보']);
+ await test('999999',['한국 종목 확인 필요']);
+ f['005930'].currency='USD';
+ await test('삼성전자',['매수 판단 보류']);
+ console.log('Korean chat tests passed');
+})();
