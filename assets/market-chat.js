@@ -19,7 +19,7 @@ strong,a{display:block}strong{font-size:18px;margin-bottom:5px}a{color:#075e75;m
 #log{flex:1;min-height:0;overflow:auto}
 </style><section><header><a href="./" aria-label="메인으로 돌아가기">←</a>주식채팅</header>
 <div id="log" role="log" aria-live="polite"></div>
-<div id="ideas"><button>엔비디아 지금 사도 돼?</button><button>로켓랩(RKLB) 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁과 항공주는?</button></div>
+<div id="ideas"><button>지금 뭐 살까?</button><button>로켓랩(RKLB) 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁이 길어지면?</button></div>
 <form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="미국 종목명이나 티커, 경제 질문"><button>질문</button></form>
 <small>종가와 재무제표 · 규칙형 분석 · 투자 참고용</small></section>`;
 const $=s=>ui.querySelector(s),log=$('#log'),input=$('input');
@@ -133,6 +133,102 @@ function statement(f,q,age){
  url:'https://finance.yahoo.com/quote/'+f.symbol+'/financials/',source:'Yahoo Finance · 분기 재무제표 ↗'};
 }
 
+function adjust(a,b,r,f,row,state,held,p){
+ if(!r||a.endsWith('판단 보류'))return [a,b];
+ const prefix=a.slice(0,a.lastIndexOf(' · ')+3);
+ const answer=(title,why)=>[a.includes(' · ')?prefix+title:title,why];
+ if(held){
+  if(r.limited&&a.endsWith('일부 매도 검토'))return answer('보유 주의',b);
+  if((r.risky||r.limited)&&a.endsWith('보유 유지 검토'))return answer('보유 주의','주가는 버티고 있지만 다음 실적에서 이익과 현금흐름을 확인하세요.');
+  return [a,b];
+ }
+ if(state==='risk')return answer('신규 매수 피하기','시장 위험 경보가 풀리는지 먼저 확인하세요.');
+ if(r.limited)return answer('매수 판단 보류','최근 순이익, 영업현금흐름, 자산과 부채를 모두 확인해야 해요.');
+ const [, , ,x,m20,m50,m200]=row||[];
+ const valid=[x,m20,m50,m200].every(v=>Number.isFinite(v)&&v>0);
+ const usd=v=>'$'+v.toFixed(2);
+ const falling=valid&&x<m20&&m20<m50&&m50<m200;
+ if(r.risky){
+  if(f.assets<f.liabilities||f.net<0&&f.flow<0)return answer('신규 매수 피하기',f.assets<f.liabilities?'부채가 자산보다 많아 재무 구조가 개선되는지 먼저 봐야 해요.':'적자에 현금 유출까지 겹쳤어요. 영업으로 현금이 들어오기 시작하는지 확인하세요.');
+  if(f.net<=0&&f.salesPrev>0&&f.sales>f.salesPrev&&f.flow>0)return answer('매수보다 실적 개선 확인','매출은 늘었지만 아직 이익이 나지 않아요. 다음 분기에 적자가 줄면서 영업 현금도 계속 남는지 보세요.');
+  return answer('신규 매수 피하기',f.current<f.due*.7&&f.fcf<0?'단기 부채가 단기 자산보다 많고 투자 후 현금도 부족해요. 다음 분기 현금 잔액을 보세요.':f.flow<=0?'영업으로 현금이 남는지 다음 분기에 다시 확인하세요.':f.net<=0||f.op<0?'분기 흑자가 확인되는지 먼저 보세요.':'매출이나 이익이 크게 줄었다면 다음 분기에 회복되는지 확인하세요.');
+ }
+ if(a.endsWith('매수 검토'))return [a,b];
+ if(!valid)return answer('매수 조건 미충족',b);
+ if(x<5)return answer('저가주 · 변동 위험 확인',b);
+ if(falling||p?.code==='avoid')return answer('지금은 매수 피하기',x<m50?'주가가 50일 평균('+usd(m50)+')을 회복하는지 먼저 보세요.':b);
+ if(p?.code==='riskwait')return answer('손실 위험이 커요',b);
+ if(p?.code==='overextended'||x>m20*1.08)return answer('추격 매수 피하기','20일 평균은 '+usd(m20)+'예요. 가격이 이 평균에 가까워질 때도 상승 흐름이 이어지는지 보세요.');
+ const quality=f.salesPrev>0&&f.sales>f.salesPrev&&f.netPrev>0&&f.net>=f.netPrev&&f.fcf>0&&f.op>0&&f.assets>f.liabilities&&!(f.current<f.due);
+ const near=x>=m20*.97&&x<=m20*1.03&&x>=m50&&m20>=m50&&m50>m200;
+ if(quality&&near&&(!p||['pullback','watch','breakout'].includes(p.code)))return answer('분할 매수 후보','매출이 늘고 투자 후에도 현금이 남았어요. 상승 흐름에서 20일 평균('+usd(m20)+') 근처예요. 50일 평균('+usd(m50)+') 아래로 내려가면 다시 판단하세요.');
+ if(p?.code==='breakout'&&p.breakoutLevel>0)return answer('고점 돌파 확인','종가가 최근 고점 '+usd(p.breakoutLevel)+'을 넘는지 지켜보세요.');
+ if(quality&&!p&&x>m20&&x>=m50&&m20>=m50&&x<=m20*1.03&&x>=m200&&m50<=m200&&m50>=m200*.97)return answer('회복 초기 · 소액 분할 매수 후보','매출과 이익이 뒷받침되고 주가가 세 평균선 위에 있어요. 50일 평균이 아직 200일 평균을 넘지 않아 장기 상승은 확인 전이에요.');
+ if(x<m50)return answer(quality?'실적 양호 · 주가 회복 확인':'반등 확인 후 재검토','종가가 50일 평균 '+usd(m50)+'을 회복하면 다시 살펴볼 만해요.');
+ if(x<m200||m50<=m200)return answer('장기 추세 회복 확인','50일 평균은 '+usd(m50)+', 200일 평균은 '+usd(m200)+'예요. 주가와 50일 평균이 모두 200일 평균 위에 있는지 보세요.');
+ return answer('관심 종목 · 반등 확인','20일 평균 '+usd(m20)+' 부근에서 가격이 다시 오르는지 보세요. 50일 평균 '+usd(m50)+'을 밑돌면 주의하세요.');
+}
+function scenario(q){
+ const peace=/휴전|종전|끝나|끝났|끝날|완화|평화|종식|협상 타결/.test(q)&&!/결렬|깨지|파기|실패|재개|안 끝/.test(q);
+ const oil=/중동|호르무즈|이란|이스라엘|사우디|유가|원유|홍해|석유|항공주|oil|iran/i;
+ const asia=/대만|양안|taiwan/i;
+ const europe=/러시아|우크라|ukraine|russia/i;
+ const war=/전쟁|분쟁|확전|침공|공습|충돌|군사|방산|미사일|공격|전면전|전시|전투|나토|북한|war\b/i;
+ if(/언제|몇 월|몇월/.test(q)&&(war.test(q)||peace))return [war,'날짜를 예측하기보다 휴전 이행과 물류 회복을 보세요','협상 발표 뒤에도 실제 공격이 줄고 항로가 다시 열리는지 확인하세요. 유가와 항공유가 함께 내려가면 항공주 비용 부담이 줄 수 있어요.',['DAL','XOM']];
+ if(/무역전쟁|관세전쟁|무역 전쟁|관세 전쟁/.test(q))return [/관세|무역/,'관세가 오르면 수입 비용을 떠안는 기업이 불리해요','부품을 해외에서 사는 기업은 마진이 줄 수 있어요. 애플(AAPL) 같은 기업의 관세 면제 여부와 다음 분기 이익 전망을 확인하세요.',['AAPL']];
+ if(/미중|중국/.test(q)&&war.test(q)&&!asia.test(q))return [/중국|미중/,'미중 충돌이 커지면 반도체와 전자제품 공급망이 취약해요','칩 수출 제한은 엔비디아(NVDA)의 판매에, 조립·운송 차질은 애플(AAPL)의 출하에 부담이 될 수 있어요. 수출 허가와 생산 일정을 보세요.',['NVDA','AAPL']];
+ if(asia.test(q))return [asia,peace?'대만 긴장 완화 시 반도체 공급 위험이 줄어요':'대만 해협이 막히면 반도체·전자제품에 부담이에요',peace?'운송과 생산이 정상화되면 엔비디아(NVDA)와 애플(AAPL)의 출하 지연 우려가 줄어요. 실제 납기가 짧아지는지 보세요.':'대만산 칩 출하가 늦어지면 엔비디아(NVDA)와 애플(AAPL)도 제품을 제때 팔기 어려워져요. TSMC의 생산 공지와 선박 운항부터 확인하세요.',['NVDA','AAPL']];
+ if(europe.test(q))return [europe,peace?'유럽 재건과 에너지 비용 하락에 주목하세요':'유럽 가스 공급이 줄면 미국 가스 수출주에 기회가 생겨요',peace?'가스 공급이 회복되면 제조업 비용이 줄 수 있어요. 캐터필러(CAT) 같은 장비 업체는 재건 예산과 실제 계약이 나오는지 확인하세요.':'유럽이 미국산 액화천연가스 구매를 늘리면 셰니어 에너지(LNG)에 유리할 수 있어요. 반대로 가스를 많이 쓰는 유럽 공장은 부담이 커져요. 유럽 가스 가격과 신규 계약을 보세요.',peace?['CAT','LNG']:['LNG','LMT']];
+ if(oil.test(q)){
+ const down=peace||/하락|내리|떨어|급락/.test(q)&&!/급등|상승|봉쇄/.test(q);
+ return [oil,down?'유가가 내리면 항공사는 유리하고 원유 생산사는 불리해요':'유가 상승은 원유 생산에 유리하고 항공사에 불리해요',down?'항공유 가격도 내려야 델타항공(DAL)의 비용이 줄어요. 반면 엑슨모빌(XOM)은 원유 판매 가격이 낮아질 수 있어요. 실제 운송 재개와 항공유 가격을 보세요.':'유가가 오르면 엑슨모빌(XOM)의 원유 판매에는 유리하지만 델타항공(DAL)은 연료비가 늘어요. 호르무즈 해협 통항량과 브렌트유를 보세요. 운송이 정상화되면 효과가 반대로 바뀔 수 있어요.',['XOM','DAL']];
+ }
+ if(/방산|군수/.test(q)&&!peace)return [/방산|군수/,'방산주는 신규 계약과 실제 이익을 같이 보세요','록히드마틴(LMT)과 RTX를 비교해 보세요. 발주가 늘어도 계약 금액이 고정돼 있으면 원가 상승으로 이익이 줄 수 있어요. 수주 잔액과 영업이익을 함께 확인하세요.',['LMT','RTX']];
+ if(war.test(q)||peace)return [war,peace?'휴전 뒤에는 유가와 실제 군수 주문을 보세요':'군수 주문이 늘면 방산주, 원유 공급이 줄면 에너지주가 유리해요',peace?'유가가 내리면 델타항공(DAL)은 연료비 부담이 줄어요. 록히드마틴(LMT)은 기존 계약이 있어 휴전만으로 매출이 바로 줄지는 않아요.':'록히드마틴(LMT)은 정부가 실제로 무기를 추가 주문하는지 보세요. 엑슨모빌(XOM)은 유가가 오를 때 유리할 수 있고, 항공사는 같은 이유로 비용이 늘어요.',['LMT',peace?'DAL':'XOM']];
+ if(/금리|연준|국채/.test(q)&&/동결/.test(q))return [/금리|연준/,'동결이 예상됐는지가 중요해요','인하를 기대했던 시장이라면 기술주가 흔들릴 수 있어요. 발표 직후 미국 10년물 국채 금리가 오르는지 보세요.'];
+ if(/달러|환율/.test(q)&&/약세|하락|내리/.test(q))return [/달러|환율/,'달러 약세는 미국 수출 기업에 유리할 수 있어요','해외 매출을 달러로 환산하면 금액이 커져요. 반면 부품을 수입하는 기업은 비용이 늘 수 있어요.'];
+ const pair=topics.find(([re])=>re.test(q));
+ if(!pair)return null;
+ const title=['반도체 공급을 확인하세요','관세 인상은 수입 원가가 큰 기업에 부담이에요','유가와 항공유 가격을 함께 보세요','수출 규제가 늘면 중국 매출이 큰 기업이 불리해요','에너지 비용을 확인하세요','국제 정세는 운송비와 신규 주문부터 보세요','물가가 예상보다 높으면 성장주에 부담이에요',/인하|내리|떨어|하락/.test(q)?'금리 인하는 성장주에 유리할 수 있어요':'금리 상승은 기술주에 부담이에요','강달러는 해외 매출이 큰 미국 기업에 부담이에요','경기가 둔화되면 소비 관련주부터 살펴보세요','대출이 줄면 차입금이 많은 기업이 불리해요'][topics.indexOf(pair)];
+ return [pair[0],title,pair[1]];
+}
+function examples(topic,extra,age){
+ const rows=[];
+ for(const s of topic[3]||[]){
+  const row=extra?.[s];
+  if(!row||row[2]!==extra.AAPL?.[2]||!(age(row[2])>=0&&age(row[2])<=5&&row[3]>0&&row[5]>0))continue;
+  const gap=(row[3]/row[5]-1)*100;
+  rows.push(s+' '+(gap>=0?'+':'')+gap.toFixed(1)+'%');
+ }
+ return rows.length?extra.AAPL[2]+' 종가와 50일 평균의 차이 · '+rows.join(' / '):'';
+}
+async function ideas(extra,index,m,age,say,add){
+ const state=TechnicalGuide.marketState(m);
+ if(!extra||!index||state==='unknown'||state==='risk')return say('시장 위험부터 확인하세요','시장 경보가 있거나 최신 자료가 부족해 종목 선정을 쉬고 있어요.');
+ const base=new Set(index.items.map(x=>x.symbol)),pool=[];
+ const files={};
+ for(const [s,row] of Object.entries(extra)){
+  const [en,ko,date,x,a,b,c]=row;
+  if(base.has(s)||date!==extra.AAPL?.[2]||!(age(date)>=0&&age(date)<=5&&x>=5&&x>=b&&a>=b&&b>c&&c>0&&Math.abs(x/a-1)<=.03))continue;
+  pool.push([s,row]);
+  files[s[0]]=null;
+ }
+ const letters=Object.keys(files);
+ for(let i=0;i<letters.length;i+=6)await Promise.all(letters.slice(i,i+6).map(async l=>{files[l]=await get('market/chat/financials/'+l+'.json').catch(()=>null)}));
+ const picks=[];
+ for(const [s,row] of pool){
+  const f=files[s[0]]?.[s];
+  if(!f||f.symbol!==s.replace('.','-'))continue;
+  const report=statement(f,'',age);
+  if(report.limited||report.risky||!(f.salesPrev>0&&f.sales>f.salesPrev&&f.netPrev>0&&f.net>=f.netPrev&&f.fcf>0&&f.op>0&&f.assets>f.liabilities&&!(f.current<f.due)))continue;
+  picks.push({s,row,f,gap:Math.abs(row[3]/row[4]-1)});
+ }
+ picks.sort((a,b)=>a.gap-b.gap);
+ if(!picks.length)return say('조건을 확인한 후보가 없어요','수집된 자료에서 실적과 상승 흐름을 모두 충족하는 종목을 찾지 못했어요.');
+ say('S&P 500 밖에서 살펴볼 후보 '+Math.min(3,picks.length)+'개','매출이 늘고 순이익이 줄지 않았으며 투자 후 현금이 남은 기업 중 20일 평균에 가까운 순서예요.');
+ for(const {s,row,f} of picks.slice(0,3))add('div',(aliases[s]?.[0]||row[1]||row[0])+' ('+s+') · $'+row[3].toFixed(2)+' · 매출 증가율 +'+((f.sales/f.salesPrev-1)*100).toFixed(1)+'%');
+ add('small',extra.AAPL[2]+' 종가 기준 · 매출은 전년 동기 대비 · 종목 코드를 입력하면 위험 요인도 볼 수 있어요.');
+}
 function outside(s,row,held,m,add,say,age){
  const [en,ko,date,px,ma20,ma50,ma200]=row;
  const name=aliases[s]?.[0]||ko||en||s;
@@ -166,20 +262,13 @@ async function universe(){
  listings={data,at:Date.now()};return data;
 }
 const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.json()};
-let last='',held=false;
+let last='',held=false,context='';
 async function answer(q,box){
  function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
- let report;
+ let report,financial,priceRow,plan;
  function say(a,b){
   box.replaceChildren();
-  if(report){
-   if(report.limited||report.risky){
-    if(a.endsWith('매수 검토'))b=report.limited?'주가 흐름은 좋지만 재무 자료를 더 확인해야 해요.':'주가 흐름은 좋지만 재무 위험이 있어 매수는 기다리는 쪽이에요.';
-    a=a.replace(/매수 검토$/,report.limited?'매수 판단 보류':'지금은 매수 대기').replace(/보유 유지 검토$/,'보유 주의');
-    if(report.limited)a=a.replace(/일부 매도 검토$/,'보유 주의');
-   }
-   if(report.risky||report.limited)b=b.replace('아직 보유량을 줄일 신호는 없어요.','');
-  }
+  if(report)[a,b]=adjust(a,b,report,financial,priceRow,TechnicalGuide.marketState(m),held,plan);
   add('strong',a);
   if(report){
    add('div',report.reason);
@@ -189,8 +278,13 @@ async function answer(q,box){
   add('div',b);
   if(report?.url)add('a',report.source).href=report.url;
  }
- const topic=topics.find(([re])=>re.test(q));
+ const more=context&&/^(그럼|그러면|그래서|그렇다면)?\s*(휴전|종전|끝나|확전|길어지|어떤 종목|어떤 주식|뭘 사|뭐 사|수혜|피해)/.test(q);
+ const topic=scenario(more?context+' '+q:q);
+ context=topic?.[3]?(more?context:q):'';
  const [extra,index,m,home]=await Promise.all([universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null))]);
+ if((!topic||(!topic[3]&&/주식시장|증시/.test(q)))&&/^(지금|오늘|요즘|그럼|지금은|미국|소형주|중소형주|미국주식|주식)*((뭐|뭘|어떤종목|무슨주식|어떤주식|뭐를)(을|를)?(사|살|매수)|살만한|매수후보|종목추천|추천종목|추천해|주식추천|매수할만한)/.test(q.replace(/\s/g,''))){
+  last='';return ideas(extra,index,m,d=>(Date.now()-Date.parse(d))/86400000,say,add);
+ }
  const hits=match(q,index?.items||[],extra||{});
  if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).join(' 또는 ')+' 중 한 종목의 영문 코드를 입력해 주세요.')}
  const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
@@ -201,13 +295,15 @@ async function answer(q,box){
  held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
  last=s;
  const filings=await get('market/chat/financials/'+s[0]+'.json').catch(()=>null);
- report=statement(filings?.[s]?.symbol===s.replace('.','-')?filings[s]:null,q,age);
+ financial=filings?.[s]?.symbol===s.replace('.','-')?filings[s]:null;
+ report=statement(financial,q,age);
+ priceRow=extra?.[s];
  if(!index?.items.some(item=>item.symbol===s)){
   if(!extra?.[s])return say('판단 보류','추가 종목 시세를 확인하지 못했어요. 잠시 뒤 다시 시도해 주세요.');
   outside(s,extra[s],held,m,add,say,age);
  }else{
  const e=await StockSnapshot.reader((url)=>fetch(url,{cache:'no-cache',signal:AbortSignal.timeout(12000)})).stock(index,s);
- const p=TechnicalGuide.plan(e,null,m),h=p.holding;
+ const p=TechnicalGuide.plan(e,null,m),h=p.holding;plan=p;priceRow=[null,null,e.asOf,e.price,e.inputs?.ma20,e.inputs?.ma50,e.inputs?.ma200];
  const label=(window.CompanyNames?.[s]?.[0]||s)+' · ';
  if(!e.fresh||e.status!=='ready'||!(e.price>0)||!(age(e.asOf)>=0&&age(e.asOf)<=5)||p.code==='unavailable'||h.code==='unavailable')
  say(label+'판단 보류', '최근 종가나 시장 위험 자료를 충분히 확인할 수 없어요.');
@@ -224,15 +320,15 @@ async function answer(q,box){
  }else{
  last='';
  if(!topic)return say('판단 보류',index&&extra?'미국 상장 종목을 찾지 못했어요. 영문 티커로 다시 입력해 주세요. 예시로 $RKLB처럼 쓸 수 있어요.':'종목 목록을 불러오지 못했어요. 잠시 후 다시 시도해 주세요.');
- say('매매 판단 보류 · 이 이슈만으로는 부족해요.',topic[1]);
+ say(topic[1],topic[2]);
  }
  if(topic){
- if(s)add('div','시장 변수 · '+topic[1]);
+ if(s)add('div','시장 변수 · '+topic[2]);else{const note=examples(topic,extra,age);if(note)add('small',note)}
  const id=/달러|환율|원화/.test(q)?'DTWEXBGS':/금리|국채|연준|물가|채권/.test(q)?'DGS10':'';
  const i=m?.indicators?.find(x=>x.id===id&&x.status==='ready'&&Number.isFinite(x.value)&&age(x.asOf)>=0&&age(x.asOf)<=7);
  if(i)add('small',(id==='DGS10'?'미국 10년물 국채 수익률 '+i.value+'%':'미국 광의 달러 지수 '+i.value)+' · '+i.asOf);
  const news=home?.news?.find(n=>/^https:\/\//.test(n.url)&&age(n.publishedAt)>=0&&age(n.publishedAt)<3&&topic[0].test(n.headlineKo+' '+n.title));
- add('small','조건별 영향 설명입니다. 실제 사건 발생 여부는 별도로 확인하세요.');
+ if(topic[3])add('small','상황별 전망 · 종목 코드를 입력하면 실적과 주가를 확인할 수 있어요.');
  if(news){const a=add('a','관련 보도 · '+news.publishedAt.slice(0,10)+' · '+(news.headlineKo||news.title));a.href=new URL(news.url).href;a.target='_blank';a.rel='noopener noreferrer'}
  }
 }
