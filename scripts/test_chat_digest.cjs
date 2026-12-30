@@ -1,0 +1,12 @@
+const fs=require('node:fs'),assert=require('node:assert/strict');
+const code=fs.readFileSync('assets/market-chat.js','utf8');
+const digest=Function(code.slice(code.indexOf('function digest('),code.indexOf('async function companyContext'))+';return digest')();
+const test=(rows,s='279570',news=[])=>digest(s,rows,{news},Number);
+const msg=test([[1,'기업 대출 확대'],[2,'AI 데이터센터 신설'],[3,'AI 데이터센터 신설 소식'],[8,'계약 해지'],[-1,'리콜 실시']]);
+assert.match(msg,/이자 수입/);assert.equal(msg.split('데이터센터').length,2);
+assert.doesNotMatch(msg,/리콜|취소|http/);
+assert.match(test([[1,'계약 해지 사실무근']]),/구체적인 변화/);
+assert.match(test([], 'DAL',[{publishedAt:1,headlineKo:'유가 급등'}]),/항공유/);
+assert.doesNotMatch(test([], 'DAL',[{publishedAt:9,headlineKo:'유가 급등'}]),/항공유/);
+assert.match(test([[2,'칩 경쟁 증가'],[1,'이익 성장 전망']],'NVDA'),/경쟁.*이익이 늘/);
+console.log('News summary checks passed');

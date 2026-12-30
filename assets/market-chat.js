@@ -363,11 +363,11 @@ function outside(s,row,held,m,add,say,age,board){
  if(date&&Number.isFinite(px))add('small',date+' 종가 '+fmt(px)+(missing?' · 과거 자료':''));
  if(board){
   if(board.date)add('small',en+' · '+board.date+' 기준 50일 평균 이상인 종목 '+Math.round(board.share*100)+'%');
-  add('a',ko+' 국내 시세 ↗').href='https://finance.naver.com/item/main.naver?code='+s;
+
   return;
  }
  add('small','미국 추가 종목 · 거래량 미반영');
- add('a',en+' ↗').href='https://finance.yahoo.com/quote/'+encodeURIComponent(s.replace('.','-'))+'/';
+
 }
 let listings=null;
 async function universe(){
@@ -377,57 +377,78 @@ async function universe(){
  listings={data,at:Date.now()};return data;
 }
 const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.json()};
+function digest(s,rows,home,age){
+ const recent=d=>age(d)>=0&&age(d)<7;
+ const events=new Map();
+ function note(key,weight,sign,msg){
+  if(!events.has(key)||events.get(key).weight<weight)events.set(key,{weight,sign,msg});
+ }
+ // Each theme gets one vote, regardless of how many outlets repeated it.
+ const rules=[
+ ['credit',8,1,/법인\s*대출.{0,15}(확대|진출)|기업\s*대출\s*확대/,'기업 대출 확대는 이자 수입을 늘려 주가에 힘이 될 수 있어요.'],
+ ['arrears',10,-1,/연체율.{0,10}(상승|올라|늘어)/,'연체율이 오르면 못 받을 돈에 대비해 비용을 더 쌓아야 해 이익이 줄 수 있어요.'],
+ ['capex',7,-1,/데이터센터.{0,12}(신설|착공|건립|구축)|신규 공장 착공|공장 증설/,'설비를 늘리는 데 먼저 돈이 들어가요. 새 설비가 매출이나 비용 절감으로 이어져야 주가에 힘이 돼요.'],
+ ['capex',8,-1,/AI.{0,8}데이터센터.{0,12}(신설|착공|건립|구축)/i,'AI 데이터센터를 새로 지으면 초기에 비용이 들어 당분간 이익이 줄 수 있어요.'],
+ ['memory',9,-1,/메모리 비용.{0,24}(증가|상승)|메모리 가격 급등|rising memory costs/i,'메모리 구입비가 오르면 제품 가격을 올리지 못할 경우 한 대를 팔아 남기는 돈이 줄어요.'],
+ ['competition',9,-1,/칩 경쟁.{0,8}(증가|심화)|경쟁.{0,5}격화|rising competition/i,'칩 경쟁이 치열해져 고객사가 다른 업체로 주문을 돌리면 가격을 낮춰야 할 수 있어 이익과 주가에 부담이에요.'],
+ ['forecast',7,1,/(수익|이익).{0,42}(성장|증가).{0,12}(예상|전망)|실적 전망 상향|raises guidance/i,'이익이 늘 거라는 전망은 주가에 힘이 되지만 실제 실적이 기대에 못 미치면 하락 폭도 커질 수 있어요.'],
+ ['forecastDown',9,-1,/실적 전망 하향|lowers guidance|cuts outlook/i,'실적 전망을 낮췄다는 소식은 앞으로 벌 돈에 대한 기대를 줄여 주가에 부담이 될 수 있어요.'],
+ ['orderLost',10,-1,/(공급|수주)계약.{0,4}(해지|취소|해제)/,'계약이 취소되면 기대했던 매출이 빠져 주가가 약해질 수 있어요.'],
+ ['order',9,1,/수주 성공|공급계약.{0,5}체결|wins contract/i,'새 계약은 납품이 시작되면 매출을 늘릴 수 있어요. 원가가 높으면 이익 증가 폭은 작아져요.'],
+ ['earnings',9,1,/흑자\s*전환|영업이익.{0,12}(증가|급증)|beats earnings/i,'이익 개선은 주가에 유리해요. 일회성 수익이라면 효과가 오래가기는 어려워요.'],
+ ['loss',10,-1,/적자\s*전환|영업이익.{0,12}(감소|급감)|earnings miss/i,'실적 악화로 회사가 벌어들일 돈에 대한 기대가 낮아지면 주가도 약해질 수 있어요.'],
+ ['dilution',9,-1,/유상증자 결정|유상증자 발표/,'새 주식을 발행하면 같은 이익도 더 많은 주식에 나뉘어 기존 주주에게 부담이 될 수 있어요.'],
+ ['device',6,1,/모니터.{0,25}(공개|출시)/,'새로 공개한 모니터는 판매가 늘어야 실적에 도움이 돼요.'],
+ ['phone',7,1,/아이폰.{0,10}(성장|판매 증가)|iphone sales rise/i,'아이폰 판매 성장이 이어지면 기기 매출이 늘어 주가를 뒷받침할 수 있어요.'],
+ ['product',4,1,/신제품.{0,18}(공개|출시)|신차 출시|launches new/i,'신제품 출시로 판매량이 늘면 매출에 도움이 되지만 초기 마케팅 비용이 이익을 줄일 수도 있어요.'],
+ ['buyback',7,1,/자사주.{0,5}소각 결정/,'자사주를 없애면 같은 이익이라도 주식 한 주에 돌아가는 몫이 커질 수 있어요.'],
+ ['manager',3,0,/경영인.{0,10}자사주 취득|임원.{0,10}장내매수/,'경영진의 자사주 매입 소식은 투자 심리에 긍정적일 수 있어요.'],
+ ['regulation',9,-1,/수출 (통제|규제) 강화|tighter export controls/i,'수출 규제가 강화되면 판매할 수 있는 시장이 좁아져 매출에 부담이 될 수 있어요.'],
+ ['recall',9,-1,/리콜 실시|대규모 리콜/,'리콜에 드는 수리 비용과 판매 차질로 이익이 줄 수 있어요.']
+ ];
+ for(const [date,title,,status,reason] of rows){
+  if(!recent(date)||!title||/부인|사실무근|오보|철회|denies|not true/i.test(title))continue;
+  for(const [key,w,sign,re,msg] of rules){
+   if(!re.test(title))continue;
+   if(key==='memory'&&/^(005930|000660|MU)$/.test(s))continue;
+   if(key==='product'&&/모니터/.test(title))continue;
+   if(/예상|전망|검토|가능성|추진|계획/.test(title)&&['order','loss','earnings','buyback','recall','orderLost'].includes(key))continue;
+   note(key,w,sign,msg);
+  }
+  if(reason&&['positive','negative'].includes(status)&&/[가-힣]/.test(reason))
+   note('impact'+status,2,status==='positive'?1:-1,reason);
+ }
+ for(const n of home?.news||[]){
+  if(!recent(n.publishedAt))continue;
+  const h=n.headlineKo||'';
+  if(/호르무즈|유가 급등|원유 공급 차질/.test(h)){
+   if(/^(UAL|DAL|003490|AAL|LUV)$/.test(s))note('oil',8,-1,'원유 공급 불안으로 유가가 오르면 항공유 비용이 늘어 이익이 줄 수 있어요.');
+   if(/^(XOM|CVX|OXY|COP)$/.test(s))note('oil',8,1,'원유 공급 불안으로 가격이 오르면 같은 양의 원유를 팔아도 수입이 늘 수 있어요.');
+  }
+  if(/대만 해협|대만.{0,10}(봉쇄|군사훈련|긴장)/.test(h)&&/^(NVDA|AMD|AVGO|TSM|AAPL|005930|000660)$/.test(s))
+   note('taiwan',8,-1,'대만 주변 긴장이 반도체 운송 차질로 이어지면 납품이 늦어져 매출이 밀릴 수 있어요.');
+  if(/기준금리 인하/.test(h)&&/^(279570|323410|105560|055550)$/.test(s)&&/한국은행|한은/.test(h))
+   note('rates',7,-1,'한국의 금리 인하로 대출 금리가 예금 금리보다 빨리 내려가면 은행의 이자 이익이 줄 수 있어요.');
+ }
+ const list=[...events.values()].sort((a,b)=>b.weight-a.weight);
+ if(!list.length)return rows.some(a=>recent(a[0]))?'최근 보도에서 매출이나 비용을 바꿀 만한 구체적인 변화는 확인되지 않았어요.':'최근 7일간 분석할 회사·업종 기사를 확보하지 못했어요.';
+ const first=list[0],second=list.find(x=>x.sign*first.sign<0)||list[1];
+ const pair=second?[first,second]:[first];
+ return pair.map(x=>x.msg).join(second&&first.sign*second.sign<0?' 다만 ':' ');
+}
 async function companyContext(s,add,age,home){
  const kr=/^\d/.test(s);
  const payload=await get('market/chat/context/'+s[0]+'.json').catch(()=>null);
  const v=payload?.[s]||{};
- function line(t,url){
-  if(/^https:\/\//.test(url||'')){
-   const a=add('a',t+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';
-  }else add('div',t);
- }
- const news=(v.news||[]).filter(a=>age(a[0])>=0&&age(a[0])<7).sort((a,b)=>Date.parse(b[0])-Date.parse(a[0]));
- const related=[
-  [/^(005930|000660|NVDA|AMD|AVGO|MU|TSM|INTC|ASML|281820)$/, /반도체|엔비디아|HBM|파운드리|대만 해협/, '반도체 공급과 주문에 영향 가능'],
-  [/^(279570|323410|105560|055550|JPM|BAC|WFC|C)$/, /기준금리|대출 연체|은행 규제/, '대출 수익과 부실 위험에 영향 가능'],
-  [/^(005380|000270|TSLA|F|GM)$/, /자동차 관세|전기차 보조금|배터리 규제/, '판매량과 생산비에 영향 가능'],
-  [/^(XOM|CVX|OXY|UAL|DAL|003490)$/, /국제유가|원유 가격|호르무즈/, '원유 가격과 연료비에 영향 가능']
- ].find(([pattern])=>pattern.test(s));
- const sector=related&&home?.news?.find(a=>age(a.publishedAt)>=0&&age(a.publishedAt)<7&&related[1].test(a.headlineKo));
- if(!news.length&&sector)line('업종 뉴스 · '+sector.headlineKo+' · '+related[2],sector.url);
- else if(news.length){
-  const good=new Set(),bad=new Set();
-  for(const a of news){
-   if(a[3]==='positive'||a[3]==='mixed')good.add(a);
-   if(a[3]==='negative'||a[3]==='mixed')bad.add(a);
-   if(kr&&!/예상|전망|가능|부인|검토|추진|관측|기대/.test(a[1])){
-    if(/흑자전환|사상 최대 실적|공급계약 체결|수주 성공|영업이익.{0,12}증가/.test(a[1]))good.add(a);
-    if(/적자전환|계약 해지|공급계약 해제|영업이익.{0,12}감소|리콜 실시/.test(a[1]))bad.add(a);
-   }
-  }
-  const a=news.find(x=>good.has(x)||bad.has(x))||news[0];
-  const view=good.size&&bad.size?'엇갈린 소식':good.size?'긍정적 소식':bad.size?'부담 요인':'영향 불확실';
-  const why=[
-   [/법인대출|기업뱅킹/,'대출 수익과 연체율을 함께 보세요'],
-   [/출시|신제품|신모델|공개|선보/,'실제 판매량이 매출 증가로 이어지는지 보세요'],
-   [/유상증자/,'새 주식이 늘면 기존 주주 지분이 줄 수 있어요'],
-   [/수주|공급계약/,'계약 규모와 납품 시기가 매출을 좌우해요'],
-   [/관세|수출 규제/,'수출 비용이 늘면 이익이 줄 수 있어요'],
-   [/투자 확대|증설/,'초기 비용과 향후 주문량을 함께 보세요'],
-   [/영업이익|분기|실적/,'이익이 다음 분기에도 유지되는지 보세요']
-  ].find(([re])=>re.test(a[1]))?.[1];
-  const t=a[1].replace(/\s+/g,' ');
-  line('뉴스 · '+a[0].slice(5,10)+' '+(t.length>74?t.slice(0,73)+'…':t)+' · '+(good.size&&bad.size?view:why||view),a[2]);
- }else line(Array.isArray(v.news)&&age(v.checked)>=0&&age(v.checked)<5?'뉴스 · 최근 7일 수집분에 관련 기사가 없어요.':'뉴스 · 최근 기사 확인 필요',kr?'https://m.stock.naver.com/domestic/stock/'+s+'/news':'https://finance.yahoo.com/quote/'+s.replace('.','-')+'/news/');
+ add('div','최근 7일 뉴스 · '+digest(s,v.news||[],home,age));
  const trades=(v.trades||[]).filter(a=>age(a[0])>=0&&age(a[0])<30&&['Buy','Sale'].includes(a[1])).sort((a,b)=>b[0].localeCompare(a[0]));
  const a=trades[0],scope=kr?'주요주주 등':'내부자';
- const url=kr?'https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s:'https://finviz.com/quote.ashx?t='+s.replace('.','-')+'#insider';
  if(a){
   const both=trades.some(b=>b[1]!==a[1]);
-  line(scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'),a[3]);
+  add('div',scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'));
  }else{
   const d=kr?v.screen:null;
-  line(scope+' · '+(!kr&&payload?._screen&&age(payload._screen)>=0&&age(payload._screen)<5?'최근 공개 목록에 매매 미포착 · 전체 내역 확인':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'),url);
+  add('div',scope+' · '+(!kr&&payload?._screen&&age(payload._screen)>=0&&age(payload._screen)<5?'최근 공개 목록에서 매매를 찾지 못했어요.':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'));
  }
 }
 
@@ -445,8 +466,8 @@ async function answer(q,box){
    
   }
   add('div',b);
-  if(report?.url)add('a',report.source).href=report.url;
-  if(report?.note){add('a','연체율 · 연합뉴스 ↗').href=report.note.creditUrl;add('a','BIS 비율 · KT 실적 자료 ↗').href=report.note.capitalUrl;}
+
+
  }
  const more=context&&/^(그럼|그러면|그래서|그렇다면)?\s*(휴전|종전|끝나|확전|길어지|어떤 종목|어떤 주식|뭘 사|뭐 사|수혜|피해)/.test(q);
  const compact=q.replace(/\s/g,'');
@@ -466,9 +487,13 @@ async function answer(q,box){
  }
  const hits=localHits.length||domestic?localHits:match(q,index?.items||[],extra||{});
  if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).map(x=>kr?.items[x]?kr.items[x][1]+' '+x:x).join(' 또는 ')+' 중 한 종목의 코드를 입력해 주세요.')}
- const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(뉴스|최근 뉴스|관련 뉴스|내부자|인사이더|인사이드|공시|왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
+ const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(뉴스|최근 *뉴스|관련 *뉴스|최근 *소식|호재|악재|내부자|인사이더|인사이드|공시|왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
  const s=hits[0]||(follow&&(!domestic||/^\d/.test(last))?last:'');
  const age=d=>(Date.now()-Date.parse(d))/86400000;
+ if(s&&/뉴스|최근 *소식|호재|악재/.test(q)&&!/(사도|살까|매수|매도|팔까|보유)/.test(q)){
+  last=s;box.replaceChildren();add("strong",(kr?.items[s]?.[1]||window.CompanyNames?.[s]?.[0]||s)+" · 주가에 미칠 영향");
+  return companyContext(s,add,age,home);
+ }
  if(s){
  const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q.replace(/팔란티어|페이팔|홀딩스/g,''));
  held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
@@ -503,7 +528,7 @@ async function answer(q,box){
  else say(label+(p.code==='buy'?'매수 검토':'지금은 매수 대기'),reason[p.code]||'아직 꾸준히 오르는 흐름이 뚜렷하지 않아요.');
  }
  add('small',s+' · '+e.asOf+' 종가 '+(Number.isFinite(e.price)?'$'+e.price.toFixed(2):'미확인'));
- add('a','종목 분석 보기').href='stocks.html?symbol='+encodeURIComponent(s);
+
  }
  }
   await companyContext(s,add,age,home).catch(()=>{});
@@ -524,9 +549,8 @@ async function answer(q,box){
  const id=/달러|환율|원화/.test(q)?'DTWEXBGS':/금리|국채|연준|물가|채권/.test(q)?'DGS10':'';
  const i=!board&&m?.indicators?.find(x=>x.id===id&&x.status==='ready'&&Number.isFinite(x.value)&&age(x.asOf)>=0&&age(x.asOf)<=7);
  if(i)add('small',(id==='DGS10'?'미국 10년물 국채 수익률 '+i.value+'%':'미국 광의 달러 지수 '+i.value)+' · '+i.asOf);
- const news=home?.news?.find(n=>/^https:\/\//.test(n.url)&&age(n.publishedAt)>=0&&age(n.publishedAt)<3&&topic[0].test(n.headlineKo+' '+n.title));
  if(topic[3])add('small','상황별 전망 · 종목 코드를 입력하면 실적과 주가를 확인할 수 있어요.');
- if(news){const a=add('a','관련 보도 · '+news.publishedAt.slice(0,10)+' · '+(news.headlineKo||news.title));a.href=new URL(news.url).href;a.target='_blank';a.rel='noopener noreferrer'}
+
  }
 }
 let busy=false;
