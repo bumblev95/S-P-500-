@@ -15,17 +15,75 @@ def news(s):
 def dart(day,page):
     return table(f'https://dart.fss.or.kr/dsac001/mainD.do?selectDate={day}&currentPage={page}')
 def trades(page):
-    return table(f'https://finviz.com/insidertrading.ashx?or=-1&tv=100000&tc=7&o=-filingdate&r={page}')
+    return table(f'https://finviz.com/insidertrading.ashx?r={page}')
 from concurrent.futures import ThreadPoolExecutor
-def sample(url):
+from collections import defaultdict
+import threading
+kr=json.loads(Path('market/chat/kr/index.json').read_text())
+data=defaultdict(dict)
+def save():
+    groups=defaultdict(dict)
+    for s,v in data.items():
+        if v: groups[s[0]][s]=v
+    for k,v in groups.items():
+        out=root/(k+'.json')
+        tmp=out.with_suffix('.tmp')
+        tmp.write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'),sort_keys=True))
+        tmp.replace(out)
+us=json.loads(Path('news/latest.json').read_text())
+for symbol,cik in us['symbols'].items():
+    issuer=us['issuers'].get(str(cik),{})
+    items=[]
+    for a in issuer.get('articles',[]):
+        ko=a.get('ko') or {}
+        title=ko.get('summary') if ko.get('status')=='ready' else a['title']
+        impact=a.get('impact') or {}
+        items.append([a['publishedAt'],title[:125],a['source']['url'],impact.get('status'),impact.get('reason')])
+    data[symbol.replace('-','.')]['news']=items
+def headlines(s):
+    name=kr[s][0]
+    items=[]
+    for group in news(s):
+        for a in group.get('items',[]):
+            title=html.unescape(a['title']).strip()
+            if name.lower() not in title.lower() or not a.get('mobileNewsUrl'): continue
+            stamp=dt.datetime.strptime(a['datetime'][:12],'%Y%m%d%H%M').isoformat()+'+09:00'
+            items.append([stamp,title[:110],a['mobileNewsUrl']])
+            break
+    return items
+seen=set()
+for page in range(1,4001,200):
     try:
-        r=read(url)
-        b=BeautifulSoup(r,'html.parser')
-        print(url,len(r),(' '.join(b.stripped_strings)[:270] if '<html' in r.lower() else r[:290]))
-    except Exception as e: print(url,str(e))
-with ThreadPoolExecutor(4) as pool:
-    list(pool.map(sample,['https://m.stock.naver.com/api/stock/005930/disclosure?pageSize=30&page=1','https://m.stock.naver.com/api/news/disclosure/005930?pageSize=30&page=1','https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd=005930','https://dart.fss.or.kr/dsac001/mainD.do','https://comp.fnguide.com/SVO2/ASP/SVD_shareanalysis.asp?pGB=1&gicode=A005930','https://m.stock.naver.com/api/stock/005930/notice?pageSize=30&page=1']))
-for row in trades(1):
-    if 'fv-insider-row' in row.get('class',[]) and ('Buy' in row.text or 'Sale' in row.text and 'Proposed' not in row.text):
-        print([x.get_text(strip=True) for x in row.select('td')],row.select('a')[-1].get('href'))
+        rows=trades(page)
+        before=len(seen)
+        for row in rows:
+            cells=[x.get_text(strip=True) for x in row.select('td')]
+            if len(cells)!=10 or cells[4] not in ('Buy','Sale'): continue
+            link=row.select('a')[-1].get('href','').replace('http://','https://')
+            if not link.startswith('https://www.sec.gov/Archives/'): continue
+            day=dt.datetime.strptime(cells[3],"%b %d '%y").date()
+            key=tuple(cells)
+            if key in seen: continue
+            seen.add(key)
+            if not 0<=(today-day).days<30: continue
+            data[cells[0].replace('-','.')].setdefault('trades',[]).append([str(day),cells[4],cells[6],link])
+        if before==len(seen): break
+        time.sleep(1)
+    except Exception as e:
+        print('US',page,str(e))
         break
+print('US trades',len(seen),'issuers',len(data))
+if seen:
+    for v in data.values(): v['screen']=str(today)
+    data['US']['screen']=str(today)
+save()
+def owners(s):
+    return table('https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s)
+for s in ['005930','279570','000660']:
+    try:
+        rows=owners(s)
+        hits=[r for r in rows if re.search('장내|변동일|매도|매수|변동사유',r.get_text())]
+        print(s,len(rows),len(hits))
+        for r in hits[:6]: print([c.get_text(strip=True)[:60] for c in r.find_all(['td','th'],recursive=False)][:15])
+        print('news',len(headlines(s)))
+    except Exception as e: print(str(e))
