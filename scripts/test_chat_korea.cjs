@@ -9,10 +9,11 @@ for(let i=0;i<440;i++){
 }
 data['279570']=['케이뱅크','KOSPI',today,4765,4953,5110,5724];
 f['279570']={...f['005930'],symbol:'279570.KS',flow:undefined};
+const contextRows={};
 const ctx={document:{getElementById:()=>root,createElement:()=>({})},window:{CompanyNames:{}},
  TechnicalGuide:{marketState:()=> 'risk'},AbortSignal,location:{hash:''},
- fetch:async path=>({ok:true,json:async()=>path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:{items:[]}})};
-vm.runInNewContext(fs.readFileSync('assets/market-chat.js','utf8').replace('let busy=false','globalThis.ask=answer;let busy=false'),ctx);
+ fetch:async path=>({ok:true,json:async()=>path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:path.includes('/context/')?contextRows:{items:[]}})};
+vm.runInNewContext(fs.readFileSync('assets/market-chat.js','utf8').replace('let busy=false','globalThis.resetPrices=()=>{koreanCache=null};globalThis.ask=answer;let busy=false'),ctx);
 async function test(q,expect){
  const out=[];
  await ctx.ask(q,{replaceChildren(){out.length=0},append(el){out.push(el.textContent)}});
@@ -34,6 +35,25 @@ async function test(q,expect){
  for(const q of ['K뱅크 사도되','케이뱅크 사도되','케뱅 사도돼'])await test(q,['279570','5,110원','매수 피하기']);
  await test('코스피 3개만',['KOSPI 후보']);
  await test('한국 전쟁나면 어떤 주식 사야 해',['한국 방산 기업']);
+ const prior=new Date(Date.now()-86400000).toISOString().slice(0,10);
+ const c=contextRows['005930']={screen:today,news:[],trades:[[today,'Sale','1'],[today,'Sale','2']]};
+ await test('삼성전자 사도 돼?',['매수 검토','매매 참고만']);
+ c.trades.push([prior,'Sale','100']);
+ await test('삼성전자 사도 돼?',['분할 매수 후보','여러 날 매도']);
+ c.screen='2020-01-01';
+ await test('삼성전자 사도 돼?',['매수 검토']);
+ c.screen=today;
+ c.trades.push([today,'Buy','100']);
+ await test('삼성전자 사도 돼?',['매수 검토','매수·매도 혼재']);
+ c.news=[[today,'공급계약 해지'],[today,'공급계약 해지']];
+ await test('삼성전자 사도 돼?',['신규 매수 대기','부정적 뉴스']);
+ await test('삼성전자 보유중',['보유 주의']);
+ data['005930'][3]=95000;ctx.resetPrices();
+ await test('삼성전자 보유중',['일부 매도 검토']);
+ c.news=[[today,'공급계약 체결']];
+ c.trades=[[today,'Buy','100'],[prior,'Buy','500']];
+ await test('삼성전자 사도 돼?',['주가 회복 확인','여러 날 매수']);
+ data['005930'][3]=101000;ctx.resetPrices();
  await test('999999',['한국 종목 확인 필요']);
  f['005930'].currency='USD';
  await test('삼성전자',['매수 판단 보류']);

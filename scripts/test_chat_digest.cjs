@@ -10,3 +10,17 @@ assert.match(test([], 'DAL',[{publishedAt:1,headlineKo:'유가 급등'}]),/항�
 assert.doesNotMatch(test([], 'DAL',[{publishedAt:9,headlineKo:'유가 급등'}]),/항공유/);
 assert.match(test([[2,'칩 경쟁 증가'],[1,'이익 성장 전망']],'NVDA'),/경쟁.*이익이 늘/);
 console.log('News summary checks passed');
+const {factors,combined}=Function(code.slice(code.indexOf('function digest('),code.indexOf('async function companyContext'))+';return {factors,combined}')();
+const run=(news,trades)=>factors('NVDA',{_screen:1,NVDA:{news,trades}},Number,{});
+const neg=run([[1,'칩 경쟁 증가']],[[1,'Sale','1,000'],[2,'Sale','50']]);
+assert.ok(neg.risk);
+const pos=run([[1,'공급계약 체결']],[[1,'Buy','30'],[2,'Buy','60']]);
+assert.equal(pos.rank,3);
+assert.equal(run([[9,'공급계약 해지']],[ [32,'Sale','20'] ]).rank,0);
+const decide=(c,report={},state='ok')=>combined('엔비디아 · 분할 매수 후보','',report,{},['','','',100,99,98,90],state,false,c)[0];
+assert.equal(decide(pos),'엔비디아 · 매수 검토');
+assert.equal(decide(neg),'엔비디아 · 신규 매수 대기');
+assert.equal(decide(pos,{limited:true}),'엔비디아 · 분할 매수 후보');
+assert.equal(decide(pos,{},'risk'),'엔비디아 · 분할 매수 후보');
+console.log('Combined signal checks passed');
+
