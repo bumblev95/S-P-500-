@@ -50,6 +50,7 @@ def batch(codes):
         s=obj['symbol'].split('.')[0]
         if s not in codes or obj['symbol']!=yahoo(s):continue
         d=obj['response'][0]
+        if s in leaders:print('meta',s,d['meta'].get('currency'),len(d.get('timestamp',[])),d['meta'].get('regularMarketPrice'))
         if d['meta'].get('currency')!='KRW':continue
         vals=[(day(t),v) for t,v in zip(d['timestamp'],d['indicators']['quote'][0]['close']) if v and v>0 and math.isfinite(v)]
         if not vals:continue
@@ -60,15 +61,20 @@ def batch(codes):
 leaders='005930 000660 005935 035420 035720 005380 000270 373220 247540 086520 068270 207940 012450 042660 034020 267260 196170 005490 006400 051910 030200 017670 028300 277810'.split()
 codes=sorted(stocks,key=lambda s:(s not in leaders,s))
 errors=0
-for i in range(0,len(codes),20):
+for i in range(0,20,20):
     try:batch(codes[i:i+20]);errors=0
     except Exception as e:
         errors+=1;print('prices',i,e)
         if errors>=4:break
     time.sleep(.55)
 print('prices',sum(len(x)>2 for x in stocks.values()),stocks['005930'],stocks['247540'])
-assert len(stocks['005930'])>2 and sum(len(x)>2 for x in stocks.values())>1500
-path.write_text(json.dumps(stocks,ensure_ascii=False,separators=(',',':')))
+for code in ('005930','247540'):
+    for url in ['https://fchart.stock.naver.com/sise.nhn?symbol='+code+'&timeframe=day&count=245&requestType=0','https://m.stock.naver.com/api/stock/'+code+'/price?pageSize=245&page=1','https://m.stock.naver.com/api/stock/'+code+'/finance/quarter']:
+        try:
+            blob=read(url)
+            print('sample',code,len(blob),blob[:330].decode('utf-8','ignore'),blob[-130:].decode('utf-8','ignore'))
+        except Exception as ex:print('failed',ex)
+if False:path.write_text(json.dumps(stocks,ensure_ascii=False,separators=(',',':')))
 keys=dict(sales='OperatingRevenue',gross='GrossProfit',cost='CostOfRevenue',total='TotalRevenue',net='NetIncome',flow='OperatingCashFlow',cash='CashAndCashEquivalents',current='CurrentAssets',due='CurrentLiabilities',assets='TotalAssets',liabilities='TotalLiabilitiesNetMinorityInterest',equity='StockholdersEquity',op='OperatingIncome',fcf='FreeCashFlow',debt='TotalDebt')
 def quote(s):
     t=yahoo(s)
@@ -116,8 +122,9 @@ for i,s in enumerate(ordered):
         errors+=1
         if errors<4:print('report',s,e)
         if errors>=6 or getattr(e,'code',0)==429:break
-    if i==15 and ok==0:break
+    if i==24:break
     time.sleep(.18)
 print('reports',ok,records.get('005930'),records.get('247540'))
+raise SystemExit()
 for n in '0123456789':
     (root/('f'+n+'.json')).write_text(json.dumps({s:r for s,r in records.items() if s[0]==n},separators=(',',':')))
