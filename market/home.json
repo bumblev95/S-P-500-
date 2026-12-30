@@ -1,23 +1,13 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T20:27:42.750467+00:00",
+  "generatedAt": "2026-12-30T21:17:48.439373+00:00",
   "rankings": {
     "buy": [
       {
         "symbol": "VRSN",
         "name": "베리사인",
-        "asOf": "2026-12-29",
-        "score": 100,
-        "code": "buy",
-        "holdingCode": "hold",
-        "selection": "signal",
-        "reason": "가격 돌파·위험 조건 충족 · 거래량 보강 없음"
-      },
-      {
-        "symbol": "PTC",
-        "name": "PTC",
-        "asOf": "2026-12-29",
-        "score": 84,
+        "asOf": "2026-12-30",
+        "score": 99,
         "code": "buy",
         "holdingCode": "hold",
         "selection": "signal",
@@ -26,8 +16,18 @@
       {
         "symbol": "FOXA",
         "name": "폭스 A",
-        "asOf": "2026-12-29",
+        "asOf": "2026-12-30",
         "score": 100,
+        "code": "breakout",
+        "holdingCode": "hold",
+        "selection": "relative",
+        "reason": "직전 55거래일 고점 돌파 확인 대기"
+      },
+      {
+        "symbol": "ANET",
+        "name": "아리스타 네트웍스",
+        "asOf": "2026-12-30",
+        "score": 99,
         "code": "breakout",
         "holdingCode": "hold",
         "selection": "relative",
@@ -38,7 +38,7 @@
       {
         "symbol": "LEN",
         "name": "레나",
-        "asOf": "2026-12-29",
+        "asOf": "2026-12-30",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -48,7 +48,7 @@
       {
         "symbol": "NVR",
         "name": "NVR",
-        "asOf": "2026-12-29",
+        "asOf": "2026-12-30",
         "score": 0,
         "code": "avoid",
         "holdingCode": "reduce",
@@ -58,19 +58,19 @@
       {
         "symbol": "CDNS",
         "name": "케이던스 디자인 시스템즈",
-        "asOf": "2026-12-29",
-        "score": 3,
+        "asOf": "2026-12-30",
+        "score": 2,
         "code": "avoid",
         "holdingCode": "reduce",
         "selection": "signal",
         "reason": "중기 하락 또는 이전 지지 이탈이 확인됐습니다."
       }
     ],
-    "asOf": "2026-12-29",
+    "asOf": "2026-12-30",
     "eligibleCount": 505,
-    "evaluatedAt": "2026-12-30T20:27:42.750Z",
-    "priceAsOf": "2026-12-29",
-    "priceGeneratedAt": "2026-12-29T21:16:26+00:00",
+    "evaluatedAt": "2026-12-30T21:17:48.439Z",
+    "priceAsOf": "2026-12-30",
+    "priceGeneratedAt": "2026-12-30T21:16:19+00:00",
     "marketGeneratedAt": "2026-12-30T20:22:56.212697+00:00",
     "basis": "technical-relative-ranking",
     "policy": "daily-top3-v1",
