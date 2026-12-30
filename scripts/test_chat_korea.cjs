@@ -7,6 +7,8 @@ for(let i=0;i<440;i++){
  data[s]=[name,iBoard?'KOSDAQ':'KOSPI',today,101000,100000,97000,93000];
  f[s]={end:today,months:3,currency:'KRW',symbol:s+(iBoard?'.KQ':'.KS'),net:5e11,netPrev:4e11,sales:2e12,salesPrev:1e12,flow:12e10,op:1e10,fcf:4e10,assets:2e13,liabilities:1e13,checked:today};
 }
+data['279570']=['케이뱅크','KOSPI',today,4765,4953,5110,5724];
+f['279570']={...f['005930'],symbol:'279570.KS',flow:undefined};
 const ctx={document:{getElementById:()=>root,createElement:()=>({})},window:{CompanyNames:{}},
  TechnicalGuide:{marketState:()=> 'risk'},AbortSignal,location:{hash:''},
  fetch:async path=>({ok:true,json:async()=>path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:{items:[]}})};
@@ -28,6 +30,8 @@ async function test(q,expect){
  await test('삼전과 하이닉스',['종목을 골라','005930','000660']);
  await test('한국 주식 뭐 살까?',['한국 주식 후보']);
  await test('코스닥 종목 추천',['KOSDAQ 후보']);
+ for(const q of ['한국 주식 추천','국장 뭐 살까?','국내주식 top3','한국은?','한국 주식도 알려줘','한국 증시에서 매수할 만한 주식','우리나라 주식 3개 골라줘'])await test(q,['한국 주식 후보 3개','매출 증가율']);
+ for(const q of ['K뱅크 사도되','케이뱅크 사도되','케뱅 사도돼'])await test(q,['279570','5,110원','매수 피하기']);
  await test('999999',['한국 종목 확인 필요']);
  f['005930'].currency='USD';
  await test('삼성전자',['매수 판단 보류']);
