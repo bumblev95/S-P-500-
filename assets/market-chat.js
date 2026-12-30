@@ -21,7 +21,7 @@ strong,a{display:block}strong{font-size:18px;margin-bottom:5px}a{color:#075e75;m
 <div id="log" role="log" aria-live="polite"></div>
 <div id="ideas"><button>엔비디아 지금 사도 돼?</button><button>로켓랩(RKLB) 보유할까?</button><button>금리가 오르면 기술주는?</button><button>중동 전쟁과 항공주는?</button></div>
 <form><input aria-label="주식 또는 경제 질문" required maxlength="180" autocomplete="off" placeholder="미국 종목명이나 티커, 경제 질문"><button>질문</button></form>
-<small>종가 기준 · 규칙형 분석 · 투자 참고용</small></section>`;
+<small>종가와 재무제표 · 규칙형 분석 · 투자 참고용</small></section>`;
 const $=s=>ui.querySelector(s),log=$('#log'),input=$('input');
 const topics=[
 [/대만|taiwan/i,'대만에서 반도체 공급이 막히면 칩을 설계하는 엔비디아와 기기를 만드는 애플 모두 제품 출하가 늦어질 수 있어요.'],
@@ -72,6 +72,67 @@ function match(q,items,extra){
  if(direct.size&&!(best>=4&&words.length>1))return [...direct];
  return [...hits];
 }
+function statement(f,q,age){
+ const num=Number.isFinite;
+ const missing={limited:true,reason:'최근 분기 재무제표를 확인하지 못해 재무 판단을 보류해요.'};
+ if(!f||!/^\d{4}-\d{2}-\d{2}$/.test(f.end)||!(/^[A-Z-]{1,9}$/.test(f.symbol))||!(age(f.end)>=0))return missing;
+ const stale=age(f.end)>185||!(age(f.checked)<=21);
+ const fmt=x=>{
+  const n=Math.abs(x),[div,u]=n>=1e8?[1e8,'억']:n>=1e4?[1e4,'만']:[1,''];
+  return (x<0?'−':'')+(n/div).toLocaleString('ko-KR',{maximumFractionDigits:2})+u+' 달러';
+ };
+ const change=(v,p)=>{if(!num(p)||p<=0)return '';
+ const d=(v/p-1)*100;
+ return Math.abs(d)<0.05?'전년 동기와 비슷해요':'전년 동기보다 '+Math.abs(d).toFixed(1)+'% '+(d>0?'늘었어요':'줄었어요')};
+ const lines=[];
+ const risk=[];
+ if(num(f.sales)){
+  lines.push((f.operatingOnly?'영업수익은 ':'매출은 ')+(change(f.sales,f.salesPrev)||fmt(f.sales)+'예요')+'.');
+  if(f.salesPrev>0&&f.sales<f.salesPrev*.9)risk.push('매출 감소');
+ }
+ if(num(f.net)){
+  let word=f.net<0?'순손실':f.net>0?'순이익':'순이익';
+  let note='';
+  if(num(f.netPrev)){
+   if(f.netPrev<0&&f.net>0)note='흑자로 돌아섰어요';
+   else if(f.netPrev>0&&f.net<0)note='적자로 돌아섰어요';
+   else if(f.netPrev<0&&f.net<0)note=f.net<f.netPrev?'전년 동기보다 적자가 커졌어요':f.net>f.netPrev?'전년 동기보다 적자가 줄었어요':'적자 규모가 같아요';
+   else if(f.netPrev>0)note=change(f.net,f.netPrev);
+  }
+  lines.push(word+'은 '+fmt(Math.abs(f.net))+(note?'예요. '+note:'예요')+'.');
+  if(f.net<=0||f.netPrev>0&&f.net<f.netPrev*.75)risk.push('이익 약화');
+ }
+ if(num(f.flow)){
+  lines.push(f.flow<0?'영업으로 현금이 '+fmt(-f.flow)+' 빠져나갔어요.':'영업으로 남긴 현금은 '+fmt(f.flow)+'예요.');
+  if(f.flow<=0)risk.push('영업 현금 부족');
+ }
+ if(num(f.assets)&&num(f.liabilities)&&f.assets<f.liabilities){
+  lines.push('전체 부채가 자산보다 많아요.');risk.push('자본 부족');
+ }else if(num(f.current)&&num(f.due)&&f.current<f.due){
+  lines.push('1년 안에 갚을 부채가 단기 자산보다 많아요.');
+  if(f.current<f.due*.7&&f.fcf<0)risk.push('단기 부담');
+ }
+ if(num(f.debt)&&num(f.cash)&&f.debt>f.cash&&f.flow<0&&f.cash<(-f.flow*2)){
+  lines.push('빚이 보유 현금보다 많고, 현금도 최근 영업에서 빠져나간 돈의 두 배가 안 돼요.');risk.push('현금 부족');
+ }
+ if(f.op<0&&f.net>=0){risk.push('영업적자');lines.push('순이익과 별개로 본업은 적자예요.')}
+ const details=[];
+ if(/영업|이익|재무|재표|제표|실적|매출|순익|이익|적자|흑자|현금|부채|자산|빚|얼마/.test(q)){
+  for(const [k,label] of [['sales',f.operatingOnly?'영업수익':'매출'],['op','영업이익'],['fcf','잉여현금흐름'],['cash','현금·현금성 자산'],['debt','총차입금'],['liabilities','총부채'],['assets','총자산']]){
+   if(num(f[k]))details.push(label+' '+fmt(f[k]));
+  }
+  if(!num(f.flow))details.push('영업현금흐름 미확인');
+  if(!num(f.net))details.push('순이익 미확인');
+  if(!num(f.sales))details.push('매출 미확인');
+ }
+ const limited=stale||![f.net,f.flow,f.assets,f.liabilities].every(num);
+ const warning=stale?'오래된 자료라 현재 판단에 쓰지 않았어요. ':limited?'일부 손익·현금흐름·자산부채 자료가 부족해요. ':'';
+ return {limited,risky:!stale&&risk.length>0,
+ reason:warning+f.end+'까지 '+f.months+'개월간 '+lines.slice(0,3).join(' ')+(lines.length>3?' '+lines.slice(3).join(' '):''),
+ details:details.join(' · '),
+ url:'https://finance.yahoo.com/quote/'+f.symbol+'/financials/',source:'Yahoo Finance · 분기 재무제표 ↗'};
+}
+
 function outside(s,row,held,m,add,say,age){
  const [en,ko,date,px,ma20,ma50,ma200]=row;
  const name=aliases[s]?.[0]||ko||en||s;
@@ -94,7 +155,7 @@ function outside(s,row,held,m,add,say,age){
   else say(label+'지금은 매수 대기',px<5?'주가가 5달러 미만이라 이 분석에서는 매수 판단을 보류해요.':rising?'최근 20거래일 평균보다 8% 넘게 올라 가격이 안정되는지 지켜볼 때예요.':evidence+' 아직 꾸준한 상승 흐름을 확인하기 어려워요.');
  }
  if(date&&Number.isFinite(px))add('small',date+' 종가 '+fmt(px)+(missing?' · 과거 자료':''));
- add('small','미국 추가 종목 · 가격 추세 기준 · 실적·거래량 미반영');
+ add('small','미국 추가 종목 · 거래량 미반영');
  add('a',en+' ↗').href='https://finance.yahoo.com/quote/'+encodeURIComponent(s.replace('.','-'))+'/';
 }
 let listings=null;
@@ -108,18 +169,39 @@ const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSi
 let last='',held=false;
 async function answer(q,box){
  function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
- function say(a,b){box.replaceChildren();add('strong',a);add('div',b)}
+ let report;
+ function say(a,b){
+  box.replaceChildren();
+  if(report){
+   if(report.limited||report.risky){
+    if(a.endsWith('매수 검토'))b=report.limited?'주가 흐름은 좋지만 재무 자료를 더 확인해야 해요.':'주가 흐름은 좋지만 재무 위험이 있어 매수는 기다리는 쪽이에요.';
+    a=a.replace(/매수 검토$/,report.limited?'매수 판단 보류':'지금은 매수 대기').replace(/보유 유지 검토$/,'보유 주의');
+    if(report.limited)a=a.replace(/일부 매도 검토$/,'보유 주의');
+   }
+   if(report.risky||report.limited)b=b.replace('아직 보유량을 줄일 신호는 없어요.','');
+  }
+  add('strong',a);
+  if(report){
+   add('div',report.reason);
+   if(report.details)add('small',report.details);
+   
+  }
+  add('div',b);
+  if(report?.url)add('a',report.source).href=report.url;
+ }
  const topic=topics.find(([re])=>re.test(q));
  const [extra,index,m,home]=await Promise.all([universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null))]);
  const hits=match(q,index?.items||[],extra||{});
  if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).join(' 또는 ')+' 중 한 종목의 영문 코드를 입력해 주세요.')}
- const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
+ const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
  const s=hits[0]||(follow?last:'');
  const age=d=>(Date.now()-Date.parse(d))/86400000;
  if(s){
  const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q.replace(/팔란티어|페이팔/g,''));
  held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
  last=s;
+ const filings=await get('market/chat/financials/'+s[0]+'.json').catch(()=>null);
+ report=statement(filings?.[s]?.symbol===s.replace('.','-')?filings[s]:null,q,age);
  if(!index?.items.some(item=>item.symbol===s)){
   if(!extra?.[s])return say('판단 보류','추가 종목 시세를 확인하지 못했어요. 잠시 뒤 다시 시도해 주세요.');
   outside(s,extra[s],held,m,add,say,age);
