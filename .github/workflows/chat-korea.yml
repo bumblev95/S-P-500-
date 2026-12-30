@@ -1,0 +1,33 @@
+name: Korean stock chat data
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '20 08 * * 1-5'
+  push:
+    branches: [main]
+    paths: ['scripts/chat_korea.py', '.github/workflows/chat-korea.yml']
+permissions:
+  contents: write
+concurrency: chat-korea
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            market/chat
+      - run: python3 -u scripts/chat_korea.py
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add market/chat/kr
+          git diff --cached --quiet && exit 0
+          git commit -m "Refresh Korean prices and quarterly statements for chat"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep 4
+          done
+          exit 1
