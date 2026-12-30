@@ -12,20 +12,26 @@ def table(url):
     return BeautifulSoup(read(url),'html.parser').select('tr')
 def news(s):
     return json.loads(read('https://m.stock.naver.com/api/news/stock/'+s+'?pageSize=20&page=1'))
-def dart(day,page):
-    return table(f'https://dart.fss.or.kr/dsac001/mainD.do?selectDate={day}&currentPage={page}')
 def trades(page):
     return table(f'https://finviz.com/insidertrading.ashx?r={page}')
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
-import threading
+import os
 kr=json.loads(Path('market/chat/kr/index.json').read_text())
 data=defaultdict(dict)
+for path in root.glob('*.json'):
+    for s,v in json.loads(path.read_text()).items():
+        if s[0].isdigit(): data[s]=v
+        elif isinstance(v,dict):
+            for a in v.get('trades',[]):
+                if 0<=(today-dt.date.fromisoformat(a[0])).days<30:
+                    data[s].setdefault('trades',[]).append(a)
 def save():
     groups=defaultdict(dict)
     for s,v in data.items():
         if v: groups[s[0]][s]=v
     for k,v in groups.items():
+        if k.isalpha() and seen: v['_screen']=str(today)
         out=root/(k+'.json')
         tmp=out.with_suffix('.tmp')
         tmp.write_text(json.dumps(v,ensure_ascii=False,separators=(',',':'),sort_keys=True))
@@ -33,6 +39,7 @@ def save():
 us=json.loads(Path('news/latest.json').read_text())
 for symbol,cik in us['symbols'].items():
     issuer=us['issuers'].get(str(cik),{})
+    data[symbol.replace('-','.')]['checked']=issuer.get('feed',{}).get('lastSuccessAt')
     items=[]
     for a in issuer.get('articles',[]):
         ko=a.get('ko') or {}
@@ -66,24 +73,44 @@ for page in range(1,4001,200):
             if key in seen: continue
             seen.add(key)
             if not 0<=(today-day).days<30: continue
-            data[cells[0].replace('-','.')].setdefault('trades',[]).append([str(day),cells[4],cells[6],link])
+            lst=data[cells[0].replace('-','.')].setdefault('trades',[])
+            item=[str(day),cells[4],cells[6],link]
+            if item not in lst: lst.append(item)
         if before==len(seen): break
         time.sleep(1)
     except Exception as e:
         print('US',page,str(e))
         break
 print('US trades',len(seen),'issuers',len(data))
-if seen:
-    for v in data.values(): v['screen']=str(today)
-    data['US']['screen']=str(today)
-save()
 def owners(s):
     return table('https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s)
-for s in ['005930','279570','000660']:
+def collect(s):
+    v=data[s]
+    try:
+        v['news']=headlines(s)
+        v['checked']=str(today)
+    except Exception: pass
+    time.sleep(.25)
     try:
         rows=owners(s)
-        hits=[r for r in rows if re.search('장내|변동일|매도|매수|변동사유',r.get_text())]
-        print(s,len(rows),len(hits))
-        for r in hits[:6]: print([c.get_text(strip=True)[:60] for c in r.find_all(['td','th'],recursive=False)][:15])
-        print('news',len(headlines(s)))
-    except Exception as e: print(str(e))
+        if not any('변동사유' in r.text for r in rows): return
+        items=[]
+        for row in rows:
+            c=[x.get_text(strip=True) for x in row.find_all('td',recursive=False)]
+            if len(c)<7 or not re.fullmatch('장내(매수|매도).*',c[-1]): continue
+            if not re.fullmatch('[0-9]{2}/[0-9]{2}/[0-9]{2}',c[-4]): continue
+            day=dt.datetime.strptime(c[-4],'%y/%m/%d').date()
+            n=c[-3].lstrip('-')
+            if not 0<=(today-day).days<30 or not n.replace(',','').isdigit(): continue
+            items.append([str(day),'Buy' if '매수' in c[-1] else 'Sale',n,'https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s,c[-7]])
+        v.update(trades=items,screen=str(today))
+    except Exception: pass
+    time.sleep(.4)
+priority=list(dict.fromkeys(['279570','005930','000660','126560','950190','281820','323410','247540']+list(kr)[:42]))
+rest=[s for s in kr if s not in priority]
+rest.sort(key=lambda s:min(data[s].get('screen',''),data[s].get('checked','')))
+batch=priority if os.getenv('GITHUB_EVENT_NAME')=='push' else priority+rest[:680]
+with ThreadPoolExecutor(4) as pool:
+    list(pool.map(collect,batch))
+print('KR requested/news/ownership/traded',len(batch),*[sum(bool(data[s].get(k)) for s in batch) for k in ['checked','screen','trades']])
+save()
