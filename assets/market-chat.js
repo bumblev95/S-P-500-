@@ -377,6 +377,51 @@ async function universe(){
  listings={data,at:Date.now()};return data;
 }
 const get=async path=>{const r=await fetch(path,{cache:'no-cache',signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();return r.json()};
+async function companyContext(s,add,age,home){
+ const kr=/^\d/.test(s);
+ const payload=await get('market/chat/context/'+s[0]+'.json').catch(()=>null);
+ const v=payload?.[s]||{};
+ function line(t,url){
+  if(/^https:\/\//.test(url||'')){
+   const a=add('a',t+' ↗');a.href=url;a.target='_blank';a.rel='noopener noreferrer';
+  }else add('div',t);
+ }
+ const news=(v.news||[]).filter(a=>age(a[0])>=0&&age(a[0])<7).sort((a,b)=>Date.parse(b[0])-Date.parse(a[0]));
+ const related=[
+  [/^(005930|000660|NVDA|AMD|AVGO|MU|TSM|INTC|ASML|281820)$/, /반도체|엔비디아|HBM|파운드리|대만 해협/, '반도체 공급과 주문에 영향 가능'],
+  [/^(279570|323410|105560|055550|JPM|BAC|WFC|C)$/, /기준금리|대출 연체|은행 규제/, '대출 수익과 부실 위험에 영향 가능'],
+  [/^(005380|000270|TSLA|F|GM)$/, /자동차 관세|전기차 보조금|배터리 규제/, '판매량과 생산비에 영향 가능'],
+  [/^(XOM|CVX|OXY|UAL|DAL|003490)$/, /국제유가|원유 가격|호르무즈/, '원유 가격과 연료비에 영향 가능']
+ ].find(([pattern])=>pattern.test(s));
+ const sector=related&&home?.news?.find(a=>age(a.publishedAt)>=0&&age(a.publishedAt)<7&&related[1].test(a.headlineKo));
+ if(!news.length&&sector)line('업종 뉴스 · '+sector.headlineKo+' · '+related[2],sector.url);
+ else if(news.length){
+  const good=new Set(),bad=new Set();
+  for(const a of news){
+   if(a[3]==='positive'||a[3]==='mixed')good.add(a);
+   if(a[3]==='negative'||a[3]==='mixed')bad.add(a);
+   if(kr&&!/예상|전망|가능|부인|검토|추진|관측|기대/.test(a[1])){
+    if(/흑자전환|사상 최대 실적|공급계약 체결|수주 성공|영업이익.{0,12}증가/.test(a[1]))good.add(a);
+    if(/적자전환|계약 해지|공급계약 해제|영업이익.{0,12}감소|리콜 실시/.test(a[1]))bad.add(a);
+   }
+  }
+  const a=news.find(x=>good.has(x)||bad.has(x))||news[0];
+  const view=good.size&&bad.size?'엇갈린 소식':good.size?'긍정적 소식':bad.size?'부담 요인':'영향 불확실';
+  const t=a[1].replace(/\s+/g,' ');
+  line('뉴스 · '+a[0].slice(5,10)+' '+(t.length>74?t.slice(0,73)+'…':t)+' · '+view,a[2]);
+ }else line(Array.isArray(v.news)&&age(v.checked)>=0&&age(v.checked)<5?'뉴스 · 최근 7일 수집분에 관련 기사가 없어요.':'뉴스 · 최근 기사 확인 필요',kr?'https://m.stock.naver.com/domestic/stock/'+s+'/news':'https://finance.yahoo.com/quote/'+s.replace('.','-')+'/news/');
+ const trades=(v.trades||[]).filter(a=>age(a[0])>=0&&age(a[0])<30&&['Buy','Sale'].includes(a[1])).sort((a,b)=>b[0].localeCompare(a[0]));
+ const a=trades[0],scope=kr?'주요주주 등':'내부자';
+ const url=kr?'https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s:'https://finviz.com/quote.ashx?t='+s.replace('.','-')+'#insider';
+ if(a){
+  const both=trades.some(b=>b[1]!==a[1]);
+  line(scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'),a[3]);
+ }else{
+  const d=v.screen||(!kr&&payload?._screen);
+  line(scope+' · '+(age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'),url);
+ }
+}
+
 let last='',held=false,context='';
 async function answer(q,box){
  function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
@@ -399,7 +444,7 @@ async function answer(q,box){
  const domestic=/한국|우리나라|국내|국장|코스피|코스닥|KOSPI|KOSDAQ/i.test(compact.replace(/미국장/g,''));
  const topic=scenario(more?context+' '+q:q);
  context=topic?.[3]?(more?context:q):'';
- const [kr,extra,index,m,home]=await Promise.all([korea().catch(()=>null),universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null))]);
+ const [kr,extra,index,m,home]=await Promise.all([korea().catch(()=>null),universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json','market/home.json'].map(p=>get(p).catch(()=>null))]);
  if(!domestic&&(!topic||(!topic[3]&&/주식시장|증시/.test(q)))&&(/^(그럼|그러면)?미국(장|주식)?(은|도|는|추천|TOP3)[?？!]*$/i.test(compact)||/^(지금|오늘|요즘|그럼|지금은|미국|소형주|중소형주|미국주식|주식)*((뭐|뭘|어떤종목|무슨주식|어떤주식|뭐를)(을|를)?(사|살|매수)|살만한|매수후보|종목추천|추천종목|추천해|주식추천|매수할만한)/.test(compact))){
   last='';return ideas(extra,index,m,d=>(Date.now()-Date.parse(d))/86400000,say,add);
  }
@@ -412,7 +457,7 @@ async function answer(q,box){
  }
  const hits=localHits.length||domestic?localHits:match(q,index?.items||[],extra||{});
  if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).map(x=>kr?.items[x]?kr.items[x][1]+' '+x:x).join(' 또는 ')+' 중 한 종목의 코드를 입력해 주세요.')}
- const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
+ const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(뉴스|최근 뉴스|관련 뉴스|내부자|인사이더|인사이드|공시|왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
  const s=hits[0]||(follow&&(!domestic||/^\d/.test(last))?last:'');
  const age=d=>(Date.now()-Date.parse(d))/86400000;
  if(s){
@@ -452,6 +497,7 @@ async function answer(q,box){
  add('a','종목 분석 보기').href='stocks.html?symbol='+encodeURIComponent(s);
  }
  }
+  await companyContext(s,add,age,home).catch(()=>{});
  }else{
  last='';
  if(domestic&&krTopic(q)){
