@@ -1,0 +1,24 @@
+{
+  "version": "frozen-cohort-lifecycle-evidence-v1",
+  "checkedDate": "2026-12-29",
+  "events": [
+    {
+      "symbol": "AES",
+      "completed": "2026-12-02",
+      "event": "Company announced take-private completion and cessation of NYSE trading.",
+      "source": "https://www.aes.com/energy-insights/aes-announces-completion-acquisition-consortium-led-global-infrastructure-partners"
+    },
+    {
+      "symbol": "TECH",
+      "completed": "2026-12-02",
+      "event": "Merger completion is stated in Form 8-K. Company release states common stock will cease trading and be delisted.",
+      "sources": [
+        "https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/ef20086889_8k.htm",
+        "https://investors.bio-techne.com/press-releases/detail/545/merck-kgaa-darmstadt-germany-completes-us-11-3-billion"
+      ]
+    }
+  ],
+  "interpretation": "For AES and TECH a later ordinary traded share close cannot be assumed. The frozen protocol does not define conversion from cancellation/cash rights to its required target-price archive. Any lifecycle-aware return evaluation needs an explicitly versioned methodology and additional verification, not a silent price fill.",
+  "scoresComputed": false,
+  "promotion": false
+}

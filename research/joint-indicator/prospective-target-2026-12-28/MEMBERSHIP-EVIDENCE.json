@@ -1,0 +1,41 @@
+{
+  "version": "frozen-cohort-membership-evidence-v1",
+  "mainCommit": "5c7ce096bdc8000269a0e9a9e1eb22c8f7bc06f7",
+  "universeGitBlob": "067764744cb3b1ed0807a74bc2fc502efda30952",
+  "targetGitBlob": "1f2aa4b15e78d3822885974103ca90b9c81a6b45",
+  "currentMemberStatus": {
+    "AES": false,
+    "ARE": false,
+    "MOS": false,
+    "Q": true,
+    "TECH": false
+  },
+  "officialRemovalEvidence": [
+    {
+      "symbols": [
+        "ARE",
+        "MOS"
+      ],
+      "announcement": "2026-12-04",
+      "effective": "2026-12-21",
+      "url": "https://press.spglobal.com/2026-12-04-Cheniere-Energy-and-Roivant-Sciences-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+    },
+    {
+      "symbols": [
+        "AES"
+      ],
+      "announcement": "2026-11-23",
+      "effective": "2026-12-02",
+      "url": "https://press.spglobal.com/2026-11-23-SharkNinja-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
+    },
+    {
+      "symbols": [
+        "TECH"
+      ],
+      "announcement": "2026-12-01",
+      "effective": "2026-12-04",
+      "url": "https://press.spglobal.com/2026-12-01-Rocket-Companies-Set-to-Join-S-P-500"
+    }
+  ],
+  "interpretation": "Four absent target rows also left the index, which exposes the current-universe target collector's coverage gap. Q remains a current member; its missing target cause is unverified. Do not equate index removal with delisting, or assume terminal wealth from an acquisition headline."
+}
