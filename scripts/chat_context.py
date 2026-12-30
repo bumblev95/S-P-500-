@@ -1,12 +1,13 @@
 import datetime as dt, json, re, time, urllib.request as web, html
 from pathlib import Path
 from bs4 import BeautifulSoup
+from insider_intent import qualify
 root=Path('market/chat/context')
 root.mkdir(parents=True,exist_ok=True)
 today=dt.datetime.now(dt.timezone.utc).date()
-def read(url):
+def read(url, timeout=10):
     req=web.Request(url,headers={'User-Agent':'Mozilla/5.0 (compatible; BumbleV Research; https://github.com/bumblev95/S-P-500-)'})
-    with web.urlopen(req,timeout=10) as r:
+    with web.urlopen(req,timeout=timeout) as r:
         return r.read().decode('utf-8','replace')
 def table(url):
     return BeautifulSoup(read(url),'html.parser').select('tr')
@@ -129,6 +130,9 @@ hot='NVDA AAPL TSLA MSFT AMZN META GOOGL PLTR AVGO AMD INTC NFLX COIN MU RKLB IO
 with ThreadPoolExecutor(2) as pool:
     list(pool.map(us_owner,hot))
 print('US individual matches',sum(bool(data[s].get('trades')) for s in hot))
+# SEC provides the original filing. Unclassified rows are kept for display
+# but cannot change directional scores. Bound requests for SEC fair access.
+print('SEC filings checked',qualify(data,lambda url:read(url,timeout=5),hot,limit=100,pause=lambda:time.sleep(.15),seconds=120))
 priority=list(dict.fromkeys(['279570','005930','000660','126560','950190','281820','323410','247540']+list(kr)[:42]))
 rest=[s for s in kr if s not in priority]
 rest.sort(key=lambda s:data[s].get('attempt',''))

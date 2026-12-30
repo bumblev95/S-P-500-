@@ -12,9 +12,9 @@ assert.match(test([[2,'칩 경쟁 증가'],[1,'이익 성장 전망']],'NVDA'),/
 console.log('News summary checks passed');
 const {factors,combined}=Function(code.slice(code.indexOf('function digest('),code.indexOf('async function companyContext'))+';return {factors,combined}')();
 const run=(news,trades)=>factors('NVDA',{_screen:1,NVDA:{news,trades}},Number,{});
-const neg=run([[1,'칩 경쟁 증가']],[[1,'Sale','1,000'],[2,'Sale','50']]);
+const neg=run([[1,'칩 경쟁 증가']],[[1,'Sale','1,000','','','open_market'],[2,'Sale','50','','','open_market']]);
 assert.ok(neg.risk);
-const pos=run([[1,'공급계약 체결']],[[1,'Buy','30'],[2,'Buy','60']]);
+const pos=run([[1,'공급계약 체결']],[[1,'Buy','30','','','open_market'],[2,'Buy','60','','','open_market']]);
 assert.equal(pos.rank,3);
 assert.equal(run([[9,'공급계약 해지']],[ [32,'Sale','20'] ]).rank,0);
 const decide=(c,report={},state='ok')=>combined('엔비디아 · 분할 매수 후보','',report,{},['','','',100,99,98,90],state,false,c)[0];
@@ -24,3 +24,31 @@ assert.equal(decide(pos,{limited:true}),'엔비디아 · 분할 매수 후보');
 assert.equal(decide(pos,{},'risk'),'엔비디아 · 분할 매수 후보');
 console.log('Combined signal checks passed');
 
+
+const row=(day,side,intent)=>[day,side,'100','','',intent];
+const planned=run([[1,'칩 경쟁 증가']],[row(1,'Sale','planned'),row(2,'Sale','planned')]);
+assert.equal(planned.flow,0);assert.equal(planned.risk,false);assert.equal(planned.rank,-2);
+assert.equal(run([],[row(1,'Sale','unknown'),row(2,'Sale','unknown')]).flow,0);
+assert.equal(run([],[row(1,'Sale','non_discretionary'),row(2,'Sale','non_discretionary')]).flow,0);
+assert.equal(run([],[row(1,'Sale','open_market'),row(2,'Sale','planned')]).flow,0);
+assert.equal(run([],[row(1,'Sale','open_market'),row(1,'Sale','open_market')]).flow,0);
+assert.equal(run([],[row(1,'Sale','open_market'),row(2,'Sale','open_market'),row(3,'Buy','planned')]).flow,-1);
+assert.equal(run([],[row(1,'Sale','open_market'),row(2,'Sale','open_market'),row(3,'Buy','open_market')]).flow,0);
+assert.equal(factors('NVDA',{_screen:5,NVDA:{trades:[row(1,'Sale','open_market'),row(2,'Sale','open_market')]}},Number,{}).flow,0);
+assert.equal(factors('005930',{'005930':{screen:1,trades:[row(1,'Sale'),row(2,'Sale')]}},Number,{}).flow,0);
+const actual=JSON.parse(fs.readFileSync('scripts/fixtures/insider-intent-nvda.json','utf8'));
+const today=Date.parse('2026-12-30T00:00:00Z'),age=d=>Math.floor((today-Date.parse(d))/86400000);
+const actualResult=factors('NVDA',actual,age,{news:[]});
+assert.equal(actualResult.trades.length,3);
+assert(actualResult.trades.every(t=>t[5]==='planned'));
+assert.equal(actualResult.flow,0);
+assert.equal(actualResult.risk,false);
+const company=Function(code.slice(code.indexOf('function digest('),code.indexOf("let last=''"))+';return companyContext')();
+(async ()=>{
+ const lines=[];await company('NVDA',(_,t)=>lines.push(t),age,{},actualResult);
+ assert(lines.some(t=>t.includes('사전 매매계획(10b5-1)')));
+ assert(lines.some(t=>t.includes('3건')));
+ const missing=[];await company('NFLX',(_,t)=>missing.push(t),age,{},factors('NFLX',actual,age,{}));
+ assert(missing.some(t=>t.includes('최근 공개 목록에서 매매를 찾지 못했어요')));
+ console.log('Insider intent checks passed', {flow:actualResult.flow,tone:actualResult.tone,risk:actualResult.risk,rank:actualResult.rank});
+})().catch(e=>{console.error(e);process.exitCode=1});

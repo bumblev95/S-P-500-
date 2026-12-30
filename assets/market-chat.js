@@ -455,7 +455,7 @@ function factors(s,payload,age,home){
  const v=payload?.[s]||{}, news={};
  const text=digest(s,Array.isArray(v.news)?v.news.filter(Array.isArray):[],home,age,news);
  const trades=(Array.isArray(v.trades)?v.trades:[]).filter(a=>Array.isArray(a)&&age(a[0])>=0&&age(a[0])<30&&['Buy','Sale'].includes(a[1])&&Number(String(a[2]).replace(/,/g,''))>0).sort((a,b)=>age(a[0])-age(b[0]));
- const days=side=>new Set(trades.filter(a=>a[1]===side).map(a=>a[0])).size;
+ const days=side=>new Set(trades.filter(a=>a[1]===side&&a[5]==='open_market').map(a=>a[0])).size;
  const buy=days('Buy'),sell=days('Sale'),asOf=v.screen||payload?._screen;
  const fresh=age(asOf)>=0&&age(asOf)<5;
  const flow=!fresh||buy&&sell?0:buy>=2?1:sell>=2?-1:0;
@@ -463,7 +463,7 @@ function factors(s,payload,age,home){
  const risk=!!news.severe||tone<0&&flow<0;
  const rank=risk?-3:tone*2+flow;
  const label=[news.up&&news.down?'뉴스 엇갈림':tone>0?'긍정적 뉴스':tone<0?'부정적 뉴스':'',
-  flow>0?'여러 날 매수':flow<0?'여러 날 매도':buy&&sell?'매수·매도 혼재':trades.length?'매매 참고만':''].filter(Boolean).join(' · ');
+  flow>0?'확인된 장내 매수 여러 날':flow<0?'확인된 장내 매도 여러 날':buy&&sell?'확인된 매수·매도 혼재':trades.length?'내부자 매매 참고만':''].filter(Boolean).join(' · ');
  return {v,text,trades,flow,tone,risk,rank,label,screen:payload?._screen};
 }
 async function contextFor(s,age,home,cache={}){
@@ -486,11 +486,11 @@ function combined(a,b,r,f,row,state,held,c){
  if(r.risky||state==='risk'||state==='unknown')return [a,b];
  if(/매수 검토$|매수 후보$/.test(a)){
   if(c.risk||c.tone<0)return change('신규 매수 대기','최근 악재가 실적에 미칠 영향을 확인한 뒤 매수하는 편이 나아요.');
-  if(c.flow<0&&!c.tone&&a.endsWith('매수 검토'))return change('분할 매수 후보','여러 날 매도가 있어 한 번에 매수하기보다 나눠 접근하는 쪽으로 봤어요.');
+  if(c.flow<0&&!c.tone&&a.endsWith('매수 검토'))return change('분할 매수 후보','사전계획 표시 없는 장내 매도가 여러 날 확인돼 한 번에 매수하기보다 나눠 접근하는 쪽으로 봤어요.');
   if(c.rank>=2&&strong&&a.endsWith('분할 매수 후보')&&!r.bank)return change('매수 검토','실적과 상승 흐름에 긍정적인 뉴스까지 겹쳤어요.');
  }
  if(!r.bank&&strong&&c.rank>=1&&f.net>0&&f.op>0&&f.flow>0&&f.fcf>0&&f.sales>f.salesPrev&&/관심 종목 · 반등 확인$/.test(a))
-  return [a.split(' · ')[0]+' · 분할 매수 후보','매출이 늘고 현금이 남았어요. 주가가 상승 흐름에서 20일 평균에 가깝고 '+(c.tone>0?'뉴스도 긍정적이에요.':'내부자 매수가 여러 날 확인됐어요.')];
+  return [a.split(' · ')[0]+' · 분할 매수 후보','매출이 늘고 현금이 남았어요. 주가가 상승 흐름에서 20일 평균에 가깝고 '+(c.tone>0?'뉴스도 긍정적이에요.':'사전계획 표시 없는 내부자 장내 매수가 여러 날 확인됐어요.')];
  return [a,b];
 }
 async function companyContext(s,add,age,home,c){
@@ -498,9 +498,12 @@ async function companyContext(s,add,age,home,c){
  const {v,text,trades,screen}=c||await contextFor(s,age,home);
  add('div','최근 7일 뉴스 · '+text);
  const a=trades[0],scope=kr?'주요주주 등':'내부자';
+ const intentLabel=a=>a[5]==='planned'?'사전 매매계획(10b5-1) · 판단 제외':a[5]==='non_discretionary'?'자동·비재량 거래 · 판단 제외':a[5]==='open_market'?'공시상 사전계획 표시 없는 장내 거래':'거래 성격 미확인 · 판단 제외';
  if(a){
   const both=trades.some(b=>b[1]!==a[1]);
-  add('div',scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'));
+  add('div',scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도')+' · '+intentLabel(a));
+  const count=trades.filter(t=>t[5]==='planned').length;
+  if(count)add('small','최근 30일 확인된 사전계획 거래 '+count+'건은 매수·매도 점수에서 제외했어요.');
  }else{
   const d=kr?v.screen:null;
   add('div',scope+' · '+(!kr&&screen&&age(screen)>=0&&age(screen)<5?'최근 공개 목록에서 매매를 찾지 못했어요.':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'));
