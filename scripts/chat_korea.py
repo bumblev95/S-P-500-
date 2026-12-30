@@ -70,6 +70,31 @@ for i in range(0,len(codes),20):
         errors+=1;print('prices',i,e)
         if errors>=4:break
     time.sleep(.55)
+# Fill late or missing bars with a complete domestic price series, never mix two series.
+import xml.etree.ElementTree as ET
+from collections import Counter
+now=datetime.now(zone)
+reference=Counter(r[2] for r in stocks.values() if len(r)>2).most_common(1)[0][0]
+late=[s for s in codes if len(stocks[s])<3 or stocks[s][2]<reference]
+filled=0
+for s in late[:140]:
+    try:
+        blob=read('https://fchart.stock.naver.com/sise.nhn?symbol='+s+'&timeframe=day&count=260&requestType=0')
+        chart=ET.fromstring(blob.decode('cp949','replace'))
+        bars={}
+        for item in chart.iter('item'):
+            fields=item.get('data','').split('|')
+            d=datetime.strptime(fields[0],'%Y%m%d').date().isoformat()
+            if d<=reference and float(fields[4])>0 and float(fields[5])>0:bars[d]=float(fields[4])
+        if reference in bars:
+            values=[bars[d] for d in sorted(bars)]
+            stocks[s][2:]=[reference,values[-1]]+[round(statistics.mean(values[-k:]),2) if len(values)>=k else None for k in (20,50,200)]
+            filled+=1
+    except Exception as exc:
+        print('domestic price',s,exc)
+        if getattr(exc,'code',0)==429:break
+    time.sleep(.3)
+print('domestic price fixes',filled,'of',len(late),'current',sum(len(r)>2 and r[2]==reference for r in stocks.values()))
 print('prices',sum(len(x)>2 for x in stocks.values()),stocks['005930'],stocks['247540'])
 assert len(stocks['005930'])>2 and sum(len(x)>2 for x in stocks.values())>1500
 path.write_text(json.dumps(stocks,ensure_ascii=False,separators=(',',':')))
@@ -109,7 +134,8 @@ records={s:r for s,r in records.items() if s in stocks and r.get('symbol')==yaho
 ordered=sorted(stocks,key=lambda s:(s not in leaders,records.get(s,{}).get('attempt',''),s))
 errors=ok=0
 for i,s in enumerate(ordered):
-    if os.environ.get('GITHUB_EVENT_NAME')=='schedule' and i>=600:break
+    if i>=600 and os.environ.get('GITHUB_EVENT_NAME')=='schedule':break
+    if os.environ.get('GITHUB_EVENT_NAME')=='push' and records.get(s,{}).get('attempt')==str(date.today()):continue
     try:
         row=quote(s)
         if row:
