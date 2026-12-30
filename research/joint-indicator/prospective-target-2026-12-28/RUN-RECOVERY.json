@@ -1,0 +1,32 @@
+{
+  "version": "prospective-publication-recovery-2026-12-29",
+  "runId": 52653299639,
+  "workflow": "Schedule isolated 21-session research publication",
+  "firstJobId": 162943555465,
+  "retryJobId": 162956164732,
+  "attempts": [
+    {
+      "attempt": 1,
+      "conclusion": "failure",
+      "providerInputFailures": 508
+    },
+    {
+      "attempt": 2,
+      "conclusion": "failure",
+      "providerInputFailures": 508,
+      "completedAt": "2026-12-30T01:55:22Z"
+    }
+  ],
+  "error": "Missing, stale, duplicate or short adjusted history",
+  "errorReasonDisaggregated": false,
+  "rootCause": "unresolved; logs do not distinguish which history condition failed, and raw rejected payloads were not archived by this workflow",
+  "retriedByThisRun": true,
+  "newForecastsIssued": 0,
+  "newCohortsFrozen": 0,
+  "stateCommitAfterRetry": "f3a4f642df2ffa236fad2d435bc3034b8f4f96f8",
+  "automaticRecoverySucceeded": false,
+  "rawPricesOrModelGuardsAltered": false,
+  "promotion": false,
+  "next": "Diagnose source freshness and raw history validation with preserved responses before another retry. Keep missing endpoints and cash-conversion handling separate from live forecast publication.",
+  "url": "https://github.com/bumblev95/S-P-500-/actions/runs/52653299639/attempts/2"
+}
