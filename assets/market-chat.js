@@ -338,6 +338,7 @@ async function ideas(extra,index,m,age,say,add,home,kr,market){
    selected.push(...batch.filter(p=>!p.info.risk&&p.info.tone>=0));
  }
  picks=selected.sort((a,b)=>b.info.rank-a.info.rank||a.gap-b.gap);
+ choices=picks.slice(0,3).map(p=>p.s);
  if(!picks.length)return say('조건을 확인한 후보가 없어요','수집된 자료에서 실적과 상승 흐름을 모두 충족하는 종목을 찾지 못했어요.');
  say((kr?(market||'한국 주식')+' 후보 ':'S&P 500 밖에서 살펴볼 후보 ')+Math.min(3,picks.length)+'개','매출과 이익, 현금흐름을 확인하고 20일 평균에 가까운 종목 중 최근 뉴스와 공개 매매를 반영했어요.');
  for(const {s,row,f,info} of picks.slice(0,3)){
@@ -502,11 +503,25 @@ async function companyContext(s,add,age,home,c){
   add('div',scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'));
  }else{
   const d=kr?v.screen:null;
-  add('div',scope+' · '+(!kr&&screen&&age(payload._screen)>=0&&age(payload._screen)<5?'최근 공개 목록에서 매매를 찾지 못했어요.':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'));
+  add('div',scope+' · '+(!kr&&screen&&age(screen)>=0&&age(screen)<5?'최근 공개 목록에서 매매를 찾지 못했어요.':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'));
  }
 }
 
-let last='',held=false,context='';
+let last='',held=false,context='',choices=[];
+function reference(q){
+ const text=q.replace(/[\s,.?!？!~…]/g,'').replace(/^(그럼|그러면|그래서|그렇다면|근데|혹시|만약에?|나는|내가|난|지금은|지금|현재|이미|아직|오늘|일단|좀|이거는?|그거는?|이건데|그건|이건|그종목은?|이종목은?|이주식은?|그주식은?)*/,'');
+ const pick=text.match(/^(첫번째|첫째|첫번|1번|두번째|둘째|2번|세번째|셋째|3번|마지막)/);
+ const ordinal=pick?(/첫|1/.test(pick[1])?0:/두|둘|2/.test(pick[1])?1:/마지막/.test(pick[1])?choices.length-1:2):null;
+ const follow=/^(있으면|있는데|있어|있다면|있다|있을|내주식|반만|다팔|전부팔|그냥|수익중|손해중|손실중|이미샀|평단|없는|없다|없으|없어|없는데|안샀|샀|산상태|사놨|사뒀|갖고|가진|들고|가지고|보유|남겨|홀딩|유지|정리|처분|매도|팔|파는|손절|익절|추매|추가|물타|매수|사도|살까|사야|사면|사말아|사$|더사|더살|더들고|더가지고|더보유|더기다|언제팔|언제사|어떻게|어때|어쩌|기다|계속|왜|이유|근거|뉴스|최근뉴스|관련뉴스|최근소식|호재|악재|내부자|인사이더|인사이드|공시|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성|차트|주가|전망|[0-9]+주(있|보유|들고|샀))/.test(text);
+ return {ordinal,follow:follow&&!/[a-z]/i.test(text)};
+}
+function position(q,previous){
+ const text=q.replace(/\s/g,'').replace(/팔란티어|페이팔|홀딩스/g,'');
+ if(/내부자|주요주주|임원|인사이더|인사이드/.test(text))return previous;
+ if(/미보유|안샀|없으면|없는데|없어|없다면|다팔았|전량매도했|신규매수|추매|추가매수|더사|더살|물타|살까|사도|사야|사면|사[?？]?$/.test(text))return false;
+ if(/팔|파는|매도|보유|가지고|갖고|들고|샀|사놨|사뒀|손절|익절|홀딩|정리할|처분|있으면|있다면|있는데|있어|있을때|매수했/.test(text))return true;
+ return /매수/.test(text)?false:previous;
+}
 async function answer(q,box){
  function add(tag,t){const el=document.createElement(tag);el.textContent=t;box.append(el);return el}
  let report,financial,priceRow,plan,board,info;
@@ -515,6 +530,7 @@ async function answer(q,box){
   if(report)[a,b]=adjust(a,b,report,financial,priceRow,board?.state||TechnicalGuide.marketState(m),held,plan);
   if(report&&info)[a,b]=combined(a,b,report,financial,priceRow,board?.state||TechnicalGuide.marketState(m),held,info);
   add('strong',a);
+  if(report&&held)add('small','보유 중인 경우');
   if(info?.label)add('small','종합 판단 · '+info.label+(report?.limited||a.endsWith('판단 보류')?' · 참고만':''));
   if(report){
    add('div',report.reason);
@@ -532,29 +548,33 @@ async function answer(q,box){
  context=topic?.[3]?(more?context:q):'';
  const [kr,extra,index,m,home]=await Promise.all([korea().catch(()=>null),universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json','market/home.json'].map(p=>get(p).catch(()=>null))]);
  if(!domestic&&(!topic||(!topic[3]&&/주식시장|증시/.test(q)))&&(/^(그럼|그러면)?미국(장|주식)?(은|도|는|추천|TOP3)[?？!]*$/i.test(compact)||/^(지금|오늘|요즘|그럼|지금은|미국|소형주|중소형주|미국주식|주식)*((뭐|뭘|어떤종목|무슨주식|어떤주식|뭐를)(을|를)?(사|살|매수)|살만한|매수후보|종목추천|추천종목|추천해|주식추천|매수할만한)/.test(compact))){
-  last='';return ideas(extra,index,m,d=>(Date.now()-Date.parse(d))/86400000,say,add,home);
+  last='';choices=[];return ideas(extra,index,m,d=>(Date.now()-Date.parse(d))/86400000,say,add,home);
  }
  const localHits=koreanHits(q,kr);
  const wantsPicks=/추천|살까|사야|살만|(뭐[를가]?|뭘|무엇을|어떤주식|무슨주식)(사|살|매수|좋|괜찮)|어디에?투자|[1-9]개만|후보|매수할|어떤종목|골라|뽑아|뭐가좋|top\d*|베스트|종목.*알려|주식도?알려/i.test(compact)||/^(그럼|그러면)?(한국|우리나라|국내|국장|코스닥|코스피)(주식)?(은|는|도)[?？!]*$/.test(compact);
  if(domestic&&!localHits.length&&wantsPicks&&!krTopic(q)&&(!topic||(!topic[3]&&/증시|주식시장/.test(compact)))){
-  last='';
+  last='';choices=[];
   if(!kr)return say('한국 시세 확인 중','국내 종목 자료를 불러오지 못했어요.');
   return ideas(kr.items,null,m,d=>(Date.now()-Date.parse(d))/86400000,say,add,home,kr,/코스닥|KOSDAQ/i.test(q)?'KOSDAQ':/코스피|KOSPI/i.test(q)?'KOSPI':'');
  }
  const hits=localHits.length||domestic?localHits:match(q,index?.items||[],extra||{});
- if(hits.length>1){last='';return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).map(x=>kr?.items[x]?kr.items[x][1]+' '+x:x).join(' 또는 ')+' 중 한 종목의 코드를 입력해 주세요.')}
- const follow=/^(그럼 *|그건 *|이건 *|그거 *|이거 *)?(뉴스|최근 *뉴스|관련 *뉴스|최근 *소식|호재|악재|내부자|인사이더|인사이드|공시|왜|계속|팔|보유|살까|사도|추가|매도|매수|가지고|더 사|이미|재무|실적|부채|현금|매출|적자|흑자|순이익|영업이익|빚|영업현금|자산|영업적자|연체율|자본비율|건전성)/.test(q)&&!/[a-z]/i.test(q)&&q.length<22;
- const s=hits[0]||(follow&&(!domestic||/^\d/.test(last))?last:'');
+ if(hits.length>1){last='';choices=hits.slice(0,5);return say('판단 보류 · 종목을 골라 주세요.',hits.slice(0,5).map(x=>kr?.items[x]?kr.items[x][1]+' '+x:x).join(' 또는 ')+' 중 한 종목의 코드를 입력해 주세요.')}
+ const {follow,ordinal}=reference(q);
+ const selected=ordinal===null?'':choices[ordinal];
+ const s=hits[0]||selected||(ordinal===null&&follow&&!domestic&&(!topic||/뉴스|소식/.test(q)&&!topic?.[3])?last:'');
+ if(!s&&ordinal!==null&&!topic)return say('종목을 골라 주세요','직전에 나온 목록의 번호나 종목명을 알려 주세요.');
+ if(!s&&follow&&!domestic&&!topic)return say('어느 종목인가요?','종목명이나 코드를 한 번 알려 주면 이어서 답할게요.');
+ if(s){
+  held=position(q,s===last&&held);
+  last=s;
+ }
  const age=d=>(Date.now()-Date.parse(d))/86400000;
- if(s&&/뉴스|최근 *소식|호재|악재/.test(q)&&!/(사도|살까|매수|매도|팔까|보유)/.test(q)){
-  last=s;box.replaceChildren();add("strong",(kr?.items[s]?.[1]||window.CompanyNames?.[s]?.[0]||s)+" · 주가에 미칠 영향");
+ if(s&&/뉴스|최근 *소식|호재|악재|내부자|인사이더|인사이드/.test(q)&&!/(사도|살까|매수할|매도할|팔아|팔까|보유)/.test(q)){
+  box.replaceChildren();add("strong",(kr?.items[s]?.[1]||window.CompanyNames?.[s]?.[0]||extra?.[s]?.[1]||s)+" · 주가에 미칠 영향");
   return companyContext(s,add,age,home);
  }
  if(s){
  info=await contextFor(s,age,home);
- const holding=/팔|매도|보유|가지고|들고|샀|손절|익절|홀딩/.test(q.replace(/팔란티어|페이팔|홀딩스/g,''));
- held=/추가|더 사|미보유|안 샀|없어|매수|살까|사도/.test(q)?false:holding||(!hits.length&&held);
- last=s;
  if(/^\d/.test(s)){
   const row=kr?.items[s];
   if(!row){last='';return say('한국 종목 확인 필요',kr?'해당 코드를 찾지 못했어요. 코스피·코스닥 종목명이나 6자리 코드를 입력하세요.':'국내 종목 자료를 불러오지 못했어요.')}

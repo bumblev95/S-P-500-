@@ -11,17 +11,33 @@ data['279570']=['케이뱅크','KOSPI',today,4765,4953,5110,5724];
 f['279570']={...f['005930'],symbol:'279570.KS',flow:undefined};
 const contextRows={};
 const ctx={document:{getElementById:()=>root,createElement:()=>({})},window:{CompanyNames:{}},
- TechnicalGuide:{marketState:()=> 'risk'},AbortSignal,location:{hash:''},
- fetch:async path=>({ok:true,json:async()=>path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:path.includes('/context/')?contextRows:{items:[]}})};
+ TechnicalGuide:{marketState:m=>m?.usTest?'normal':'risk'},AbortSignal,location:{hash:''},
+ fetch:async path=>({ok:true,json:async()=>
+ path.endsWith('us.json')?{AAPL:['Apple','애플',today],BWXT:['BWX Technologies','BWX 테크놀로지스',today,139.17,130,127.66,169.4]}:
+ path.endsWith('financials/B.json')?{BWXT:{...f['005930'],currency:'USD',symbol:'BWXT'}}:
+ path.endsWith('context/B.json')?{_screen:today}:
+ path.endsWith('latest.json')?{usTest:true}:path.endsWith('kr/index.json')?data:path.includes('/kr/f')?f:path.includes('/context/')?contextRows:{items:[]}})};
 vm.runInNewContext(fs.readFileSync('assets/market-chat.js','utf8').replace('let busy=false','globalThis.resetPrices=()=>{koreanCache=null};globalThis.ask=answer;let busy=false'),ctx);
 async function test(q,expect){
  const out=[];
  await ctx.ask(q,{replaceChildren(){out.length=0},append(el){out.push(el.textContent)}});
  const text=out.join(' ');
  for(const v of expect)assert.ok(text.includes(v),q+' => '+text);
+ if(text.includes('BWXT'))return;
  assert.ok(!text.includes('$')&&!text.includes('달러'),text);
 }
 (async()=>{
+ await test('있으면 팔아?',['어느 종목']);
+ await test('Bwxt 사?',['BWXT','장기 추세']);
+ await test('있으면 팔아?',['BWXT','보유 중인 경우','보유 주의']);
+ await test('왜?',['BWXT','보유 주의']);
+ await test('뉴스는?',['BWX 테크놀로지스','내부자']);
+ await test('그럼 계속 들고 가?',['BWXT','보유 주의']);
+ await test('없으면 사도 돼?',['BWXT','장기 추세']);
+ await test('그럼 만약 내가 가지고 있으면 팔까?',['BWXT','보유 주의']);
+ await test('삼성전자',['005930','매수 검토']);
+ await test('이미 샀는데?',['005930','보유 유지 검토']);
+ await test('추매는?',['005930','매수 검토']);
  await test('삼전 사도 돼?',['삼성전자','005930','101,000원','매수 검토']);
  await test('재무제표는?',['2조','005930']);
  await test('삼성전자우 살까?',['005935']);
@@ -30,6 +46,8 @@ async function test(q,expect){
  await test('하이닉스 사도 돼?',['000660']);
  await test('삼전과 하이닉스',['종목을 골라','005930','000660']);
  await test('한국 주식 뭐 살까?',['한국 주식 후보']);
+ await test('첫 번째는?',['매수 검토']);
+ await test('두 번째 있으면 팔아?',['보유 유지 검토']);
  await test('코스닥 종목 추천',['KOSDAQ 후보']);
  for(const q of ['한국 주식 뭐살래','국내주식 뭐살지 알려줘','한국 주식 뭐가 괜찮아','국장 어디 투자해','한국 주식 뭐사면되','한국 주식 뭐사','한국 주식 추천','국장 뭐 살까?','국내주식 top3','한국은?','한국 주식도 알려줘','한국 증시에서 매수할 만한 주식','우리나라 주식 3개 골라줘'])await test(q,['한국 주식 후보 3개','매출 증가율']);
  for(const q of ['K뱅크 사도되','케이뱅크 사도되','케뱅 사도돼'])await test(q,['279570','5,110원','매수 피하기']);
