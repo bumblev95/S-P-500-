@@ -407,8 +407,17 @@ async function companyContext(s,add,age,home){
   }
   const a=news.find(x=>good.has(x)||bad.has(x))||news[0];
   const view=good.size&&bad.size?'엇갈린 소식':good.size?'긍정적 소식':bad.size?'부담 요인':'영향 불확실';
+  const why=[
+   [/법인대출|기업뱅킹/,'대출 수익과 연체율을 함께 보세요'],
+   [/출시|신제품|신모델|공개|선보/,'실제 판매량이 매출 증가로 이어지는지 보세요'],
+   [/유상증자/,'새 주식이 늘면 기존 주주 지분이 줄 수 있어요'],
+   [/수주|공급계약/,'계약 규모와 납품 시기가 매출을 좌우해요'],
+   [/관세|수출 규제/,'수출 비용이 늘면 이익이 줄 수 있어요'],
+   [/투자 확대|증설/,'초기 비용과 향후 주문량을 함께 보세요'],
+   [/영업이익|분기|실적/,'이익이 다음 분기에도 유지되는지 보세요']
+  ].find(([re])=>re.test(a[1]))?.[1];
   const t=a[1].replace(/\s+/g,' ');
-  line('뉴스 · '+a[0].slice(5,10)+' '+(t.length>74?t.slice(0,73)+'…':t)+' · '+view,a[2]);
+  line('뉴스 · '+a[0].slice(5,10)+' '+(t.length>74?t.slice(0,73)+'…':t)+' · '+(good.size&&bad.size?view:why||view),a[2]);
  }else line(Array.isArray(v.news)&&age(v.checked)>=0&&age(v.checked)<5?'뉴스 · 최근 7일 수집분에 관련 기사가 없어요.':'뉴스 · 최근 기사 확인 필요',kr?'https://m.stock.naver.com/domestic/stock/'+s+'/news':'https://finance.yahoo.com/quote/'+s.replace('.','-')+'/news/');
  const trades=(v.trades||[]).filter(a=>age(a[0])>=0&&age(a[0])<30&&['Buy','Sale'].includes(a[1])).sort((a,b)=>b[0].localeCompare(a[0]));
  const a=trades[0],scope=kr?'주요주주 등':'내부자';
@@ -417,8 +426,8 @@ async function companyContext(s,add,age,home){
   const both=trades.some(b=>b[1]!==a[1]);
   line(scope+' · '+(both?'매수·매도 모두 확인, 예시 ':'')+a[0].slice(5)+' '+(a[4]?a[4]+' ':'')+a[2]+'주 '+(a[1]==='Buy'?'매수':'매도'),a[3]);
  }else{
-  const d=v.screen||(!kr&&payload?._screen);
-  line(scope+' · '+(age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'),url);
+  const d=kr?v.screen:null;
+  line(scope+' · '+(!kr&&payload?._screen&&age(payload._screen)>=0&&age(payload._screen)<5?'최근 공개 목록에 매매 미포착 · 전체 내역 확인':age(d)>=0&&age(d)<5?'최근 30일 수집분에 매수·매도 내역이 없어요.':'최근 매매 확인 필요'),url);
  }
 }
 

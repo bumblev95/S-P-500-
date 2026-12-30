@@ -86,6 +86,7 @@ def owners(s):
     return table('https://navercomp.wisereport.co.kr/v2/company/c1070001.aspx?cmp_cd='+s)
 def collect(s):
     v=data[s]
+    v['attempt']=dt.datetime.now(dt.timezone.utc).isoformat()
     try:
         v['news']=headlines(s)
         v['checked']=str(today)
@@ -106,10 +107,32 @@ def collect(s):
         v.update(trades=items,screen=str(today))
     except Exception: pass
     time.sleep(.4)
+def us_owner(s):
+    v=data[s]
+    try:
+        rows=table('https://finviz.com/quote.ashx?t='+s.replace('.','-'))
+        for row in rows:
+            cells=[c.get_text(strip=True) for c in row.find_all('td',recursive=False)]
+            if len(cells)!=9 or cells[3] not in ('Buy','Sale'): continue
+            links=row.select('a[href*="sec.gov/Archives/"]')
+            if not links: continue
+            url=links[-1]['href'].replace('http://','https://')
+            if not url.startswith('https://www.sec.gov/Archives/'): continue
+            try: d=dt.datetime.strptime(cells[2],"%b %d '%y").date()
+            except ValueError: continue
+            if not 0<=(today-d).days<30 or not cells[5].replace(',','').isdigit(): continue
+            a=[str(d),cells[3],cells[5],url]
+            if a not in v.setdefault('trades',[]): v['trades'].append(a)
+    except Exception: pass
+    time.sleep(1)
+hot='NVDA AAPL TSLA MSFT AMZN META GOOGL PLTR AVGO AMD INTC NFLX COIN MU RKLB IONQ SOFI RGTI SMCI ASTS'.split()
+with ThreadPoolExecutor(2) as pool:
+    list(pool.map(us_owner,hot))
+print('US individual matches',sum(bool(data[s].get('trades')) for s in hot))
 priority=list(dict.fromkeys(['279570','005930','000660','126560','950190','281820','323410','247540']+list(kr)[:42]))
 rest=[s for s in kr if s not in priority]
-rest.sort(key=lambda s:min(data[s].get('screen',''),data[s].get('checked','')))
-batch=priority if os.getenv('GITHUB_EVENT_NAME')=='push' else priority+rest[:680]
+rest.sort(key=lambda s:data[s].get('attempt',''))
+batch=priority+rest[:75 if os.getenv('GITHUB_EVENT_NAME')=='push' else 680]
 with ThreadPoolExecutor(4) as pool:
     list(pool.map(collect,batch))
 print('KR requested/news/ownership/traded',len(batch),*[sum(bool(data[s].get(k)) for s in batch) for k in ['checked','screen','trades']])
