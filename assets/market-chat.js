@@ -109,6 +109,8 @@ function koreanHits(q,kr){
  const hits=[];
  for(const [name,ids] of Object.entries(kr.names)){
   if(!name||!key.includes(name))continue;
+  if(name.length<=2&&/^[가-힣]+$/.test(name)&&!raw.includes(name)&&/^(한국|미국|국내|국장|코스피|코스닥)\s/.test(raw)&&!key.slice(2).includes(name))continue;
+  if(name==='국전'&&!key.replace(/한국전쟁|미국전쟁/g,'').includes(name))continue;
   if(['대상','대신','우리','동일','한화','한진','동양','화성','금호','미래'].includes(name)&&key!==name&&!key.startsWith(name))continue;
   if(name.length<=2&&/^[가-힣]+$/.test(name)&&!['삼전','삼바','기아'].includes(name)&&key!==name&&!domestic&&!new RegExp('^'+name+'(은|는|이|가|을|를|주식|지금|주가|팔|살|사도|어때|보유|매수|매도|실적|재무|[?])').test(key))continue;
   if(/^[A-Z0-9]+$/.test(name)&&name!=='NAVER'&&!domestic&&(/^[A-Z]{1,3}$/.test(name)||!/^[A-Z0-9]+$/.test(raw)&&!key.startsWith(name)))continue;
@@ -398,12 +400,12 @@ async function answer(q,box){
  const topic=scenario(more?context+' '+q:q);
  context=topic?.[3]?(more?context:q):'';
  const [kr,extra,index,m,home]=await Promise.all([korea().catch(()=>null),universe().catch(()=>null),...['forecasts/by-symbol/index.json','market/latest.json',...(topic?['market/home.json']:[])].map(p=>get(p).catch(()=>null))]);
- if(!domestic&&(!topic||(!topic[3]&&/주식시장|증시/.test(q)))&&/^(지금|오늘|요즘|그럼|지금은|미국|소형주|중소형주|미국주식|주식)*((뭐|뭘|어떤종목|무슨주식|어떤주식|뭐를)(을|를)?(사|살|매수)|살만한|매수후보|종목추천|추천종목|추천해|주식추천|매수할만한)/.test(q.replace(/\s/g,''))){
+ if(!domestic&&(!topic||(!topic[3]&&/주식시장|증시/.test(q)))&&(/^(그럼|그러면)?미국(장|주식)?(은|도|는|추천|TOP3)[?？!]*$/i.test(compact)||/^(지금|오늘|요즘|그럼|지금은|미국|소형주|중소형주|미국주식|주식)*((뭐|뭘|어떤종목|무슨주식|어떤주식|뭐를)(을|를)?(사|살|매수)|살만한|매수후보|종목추천|추천종목|추천해|주식추천|매수할만한)/.test(compact))){
   last='';return ideas(extra,index,m,d=>(Date.now()-Date.parse(d))/86400000,say,add);
  }
  const localHits=koreanHits(q,kr);
- const wantsPicks=/추천|살까|사야|살만|뭐[를가]?사|뭘사|후보|매수할|어떤종목|골라|뽑아|뭐가좋|top\d*|베스트|종목.*알려|주식도?알려/i.test(compact)||/^(그럼|그러면)?(한국|우리나라|국내|국장|코스닥|코스피)(주식)?(은|는|도)[?？!]*$/.test(compact);
- if(domestic&&!localHits.length&&wantsPicks&&(!topic||(!topic[3]&&/증시|주식시장/.test(compact)))){
+ const wantsPicks=/추천|살까|사야|살만|(뭐[를가]?|뭘|무엇을|어떤주식|무슨주식)(사|살|매수|좋|괜찮)|어디에?투자|[1-9]개만|후보|매수할|어떤종목|골라|뽑아|뭐가좋|top\d*|베스트|종목.*알려|주식도?알려/i.test(compact)||/^(그럼|그러면)?(한국|우리나라|국내|국장|코스닥|코스피)(주식)?(은|는|도)[?？!]*$/.test(compact);
+ if(domestic&&!localHits.length&&wantsPicks&&!krTopic(q)&&(!topic||(!topic[3]&&/증시|주식시장/.test(compact)))){
   last='';
   if(!kr)return say('한국 시세 확인 중','국내 종목 자료를 불러오지 못했어요.');
   return ideas(kr.items,null,m,d=>(Date.now()-Date.parse(d))/86400000,say,add,kr,/코스닥|KOSDAQ/i.test(q)?'KOSDAQ':/코스피|KOSPI/i.test(q)?'KOSPI':'');
