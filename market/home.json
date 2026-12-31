@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T21:24:30.774975+00:00",
+  "generatedAt": "2026-12-31T21:41:17.929751+00:00",
   "rankings": {
     "buy": [
       {
@@ -68,7 +68,7 @@
     ],
     "asOf": "2026-12-31",
     "eligibleCount": 505,
-    "evaluatedAt": "2026-12-31T21:24:30.774Z",
+    "evaluatedAt": "2026-12-31T21:41:17.929Z",
     "priceAsOf": "2026-12-31",
     "priceGeneratedAt": "2026-12-31T21:16:25+00:00",
     "marketGeneratedAt": "2026-12-31T19:52:03.429369+00:00",
@@ -98,8 +98,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "^IXIC",
@@ -113,8 +113,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "^DJI",
@@ -128,8 +128,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       }
     ],
     "sectors": [
@@ -138,15 +138,15 @@
         "name": "기술",
         "icon": "cpu",
         "asOf": "2026-12-31",
-        "close": 163.0,
-        "day": -1.3615733736762503,
+        "close": 162.99000549316406,
+        "day": -1.3676214867388459,
         "dayBaseDate": "2026-12-30",
-        "week": -2.7214118077312444,
+        "week": -2.7273765409501216,
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLC",
@@ -160,8 +160,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLY",
@@ -175,23 +175,23 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLF",
         "name": "금융",
         "icon": "landmark",
         "asOf": "2026-12-31",
-        "close": 54.91999816894531,
-        "day": -0.9200832282565408,
+        "close": 54.900001525878906,
+        "day": -0.9561587161806107,
         "dayBaseDate": "2026-12-30",
-        "week": -2.1033874104651074,
+        "week": -2.139032051481682,
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLI",
@@ -205,8 +205,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLV",
@@ -220,23 +220,23 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLP",
         "name": "필수소비재",
         "icon": "shopping-basket",
         "asOf": "2026-12-31",
-        "close": 87.86000061035156,
-        "day": -0.27241528708996654,
+        "close": 87.87999725341797,
+        "day": -0.24971762146823728,
         "dayBaseDate": "2026-12-30",
-        "week": -1.2919913473530942,
+        "week": -1.2695257338417032,
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLRE",
@@ -250,8 +250,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLU",
@@ -265,8 +265,8 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLB",
@@ -280,23 +280,23 @@
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       },
       {
         "symbol": "XLE",
         "name": "에너지",
         "icon": "fuel",
         "asOf": "2026-12-31",
-        "close": 62.77000045776367,
-        "day": 0.1595696373706268,
+        "close": 62.7400016784668,
+        "day": 0.11170178963906263,
         "dayBaseDate": "2026-12-30",
-        "week": 1.1114668272510064,
+        "week": 1.0631440527470337,
         "weekBaseDate": "2026-12-24",
         "status": "ready",
         "fromCache": false,
-        "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
-        "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00"
+        "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
+        "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00"
       }
     ]
   },
@@ -308,7 +308,7 @@
       "firstPublishedAt": "2026-12-31T20:07:56+00:00",
       "source": "CNBC 주요",
       "category": "유가·원자재",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -328,7 +328,7 @@
       "firstPublishedAt": "2026-12-31T19:29:07+00:00",
       "source": "CNBC 주요",
       "category": "주식시장",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -347,7 +347,7 @@
       "firstPublishedAt": "2026-12-31T12:52:18+00:00",
       "source": "CNBC 주요",
       "category": "국제경제",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -366,16 +366,16 @@
       "firstPublishedAt": "2026-12-31T17:45:33+00:00",
       "source": "CNBC 주요",
       "category": "전쟁·국제",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
       "importanceReason": "",
       "sourceHash": "d94da698b4005bb0fd413d33ce3875d0c879b0aa0b8f0a50f58e68bbf159cb5d",
-      "translationMethod": "machine-translation",
       "headlineKo": "후티는 적해 남부에 있는 석유 침착소에서 광산을 배치하고 있다고 사우디 군은 말했습니다",
       "summaryKo": "사우디아라비아가 이끄는 연합군이 지금까지 26개의 해군 기뢰를 발견하고 제거했다고 연합의 대변인은 성명을 발표했다.",
       "translationStatus": "ready",
+      "translationMethod": "machine-translation",
       "translationVersion": "home-news-ko-v2"
     },
     {
@@ -385,7 +385,7 @@
       "firstPublishedAt": "2026-12-31T12:33:17+00:00",
       "source": "BBC 국제",
       "category": "전쟁·국제",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false,
       "sourceStatus": "ready",
       "importance": "normal",
@@ -403,56 +403,56 @@
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 경제",
       "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "BBC 국제",
       "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 주요",
       "url": "https://www.cnbc.com/id/100003114/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 금융",
       "url": "https://www.cnbc.com/id/10000664/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     },
     {
       "name": "CNBC 경제",
       "url": "https://www.cnbc.com/id/20910258/device/rss/rss.html",
       "status": "ready",
-      "lastAttemptAt": "2026-12-31T21:24:30.774975+00:00",
-      "lastSuccessAt": "2026-12-31T21:24:30.774975+00:00",
+      "lastAttemptAt": "2026-12-31T21:41:17.929751+00:00",
+      "lastSuccessAt": "2026-12-31T21:41:17.929751+00:00",
       "fromCache": false
     }
   ],
