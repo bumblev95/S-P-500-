@@ -1,13 +1,9 @@
 {
   "schemaVersion": 2,
   "model": "public-early-warning-v1",
-  "generatedAt": "2026-12-31T23:49:52.634043+00:00",
+  "generatedAt": "2027-01-01T00:46:12.087406+00:00",
   "observations": {
     "DGS10": [
-      [
-        "2024-12-31",
-        4.58
-      ],
       [
         "2025-01-02",
         4.57
@@ -2002,10 +1998,6 @@
       ]
     ],
     "DTWEXBGS": [
-      [
-        "2024-12-31",
-        129.2775
-      ],
       [
         "2025-01-02",
         129.4598
@@ -4863,10 +4855,6 @@
     ],
     "SOFR": [
       [
-        "2024-12-31",
-        4.49
-      ],
-      [
         "2025-01-02",
         4.4
       ],
@@ -6856,10 +6844,6 @@
       ]
     ],
     "IORB": [
-      [
-        "2024-12-31",
-        4.4
-      ],
       [
         "2025-01-01",
         4.4
@@ -9779,6 +9763,10 @@
       [
         "2026-12-31",
         4.15
+      ],
+      [
+        "2027-01-01",
+        4.15
       ]
     ]
   },
@@ -9799,11 +9787,11 @@
       "change": -0.010000000000000675,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "daily"
     },
     {
@@ -9822,11 +9810,11 @@
       "change": 1.2713999999999999,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "daily"
     },
     {
@@ -9849,11 +9837,11 @@
       "change": -0.03400000000000003,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "weekly"
     },
     {
@@ -9876,11 +9864,11 @@
       "change": -0.5838000000000001,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=STLFSI4&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "weekly"
     },
     {
@@ -9903,11 +9891,11 @@
       "change": 1.7,
       "severity": 0,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DRTSCILM&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "quarterly"
     },
     {
@@ -9926,11 +9914,11 @@
       "change": 0.20999999999999996,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "daily"
     },
     {
@@ -9943,17 +9931,17 @@
       "thresholds": null,
       "status": "ready",
       "value": 4.15,
-      "asOf": "2026-12-31",
+      "asOf": "2027-01-01",
       "previous": 3.9,
-      "previousDate": "2026-12-03",
+      "previousDate": "2026-12-04",
       "change": 0.25000000000000044,
       "severity": null,
       "fetchStatus": "ready",
-      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2024-12-31",
+      "dataUrl": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2025-01-01",
       "fetchWarnings": [],
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "frequency": "daily"
     },
     {
@@ -9979,8 +9967,8 @@
       "frequency": "daily",
       "fromCache": false,
       "fetchStatus": "ready",
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "id": "GZ_SPREAD",
@@ -9998,8 +9986,8 @@
       "change": 0.06690711785965586,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "id": "EBP",
@@ -10017,8 +10005,8 @@
       "change": 0.18596803881095014,
       "fetchStatus": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00"
     }
   ],
   "credit": {
@@ -10039,7 +10027,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
@@ -10050,7 +10038,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
@@ -10061,7 +10049,7 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "title": "Bowman, Opening Remarks",
@@ -10072,25 +10060,25 @@
       "interpretation": "시장 방향을 단정하지 않는 참고 발표입니다.",
       "assessment": "원문 검토 필요",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     }
   ],
   "feeds": [
     {
       "name": "Fed 발표",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     },
     {
       "name": "Fed 연설",
       "url": "https://www.federalreserve.gov/feeds/speeches.xml",
-      "lastAttemptAt": "2026-12-31T23:49:52.634043+00:00",
+      "lastAttemptAt": "2027-01-01T00:46:12.087406+00:00",
       "status": "ready",
       "fromCache": false,
-      "lastSuccessAt": "2026-12-31T23:49:52.634043+00:00"
+      "lastSuccessAt": "2027-01-01T00:46:12.087406+00:00"
     }
   ],
   "errors": [],
