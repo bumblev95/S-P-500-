@@ -1,0 +1,805 @@
+{
+  "byOrigin": {
+    "AAPL": {
+      "126": {
+        "2021-09-03": {
+          "21": {
+            "count": 21,
+            "first": "2021-08-05",
+            "intradayLog": 0.04191265460126266,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.00416951771362191,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2021-09-02",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-06-07",
+            "intradayLog": 0.20175806035602184,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.000992157667357199,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2021-09-02",
+            "usable": true
+          }
+        },
+        "2022-03-11": {
+          "21": {
+            "count": 21,
+            "first": "2022-02-09",
+            "intradayLog": -0.04327012107825495,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.05466321656339597,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2022-03-10",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-12-09",
+            "intradayLog": -0.0539864436057658,
+            "naiveReversalFrequency": 0.25396825396825395,
+            "overnightLog": -0.04410236265375013,
+            "reversalFrequency": 0.25396825396825395,
+            "through": "2022-03-10",
+            "usable": true
+          }
+        },
+        "2022-09-16": {
+          "21": {
+            "count": 21,
+            "first": "2022-08-17",
+            "intradayLog": -0.1160501487962092,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.011103280525595133,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2022-09-15",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-06-16",
+            "intradayLog": 0.13044293501459295,
+            "naiveReversalFrequency": 0.1746031746031746,
+            "overnightLog": -0.01119804282236436,
+            "reversalFrequency": 0.1746031746031746,
+            "through": "2022-09-15",
+            "usable": true
+          }
+        },
+        "2023-03-24": {
+          "21": {
+            "count": 21,
+            "first": "2023-02-23",
+            "intradayLog": 0.04654733613872708,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": 0.018574152875917602,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2023-03-23",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-12-21",
+            "intradayLog": 0.23031561201840006,
+            "naiveReversalFrequency": 0.1746031746031746,
+            "overnightLog": -0.0453985358418949,
+            "reversalFrequency": 0.1746031746031746,
+            "through": "2023-03-23",
+            "usable": true
+          }
+        },
+        "2023-09-29": {
+          "21": {
+            "count": 21,
+            "first": "2023-08-30",
+            "intradayLog": -0.04599720114563181,
+            "naiveReversalFrequency": 0.38095238095238093,
+            "overnightLog": -0.029741483895575387,
+            "reversalFrequency": 0.38095238095238093,
+            "through": "2023-09-28",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2023-06-30",
+            "intradayLog": -0.09987392874832897,
+            "naiveReversalFrequency": 0.25396825396825395,
+            "overnightLog": -0.0037913400519665043,
+            "reversalFrequency": 0.25396825396825395,
+            "through": "2023-09-28",
+            "usable": true
+          }
+        },
+        "2024-04-05": {
+          "21": {
+            "count": 21,
+            "first": "2024-03-06",
+            "intradayLog": -0.013498405711939249,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.005827397655340343,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2024-04-04",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-01-04",
+            "intradayLog": 0.012541619007149134,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.09872687787269285,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2024-04-04",
+            "usable": true
+          }
+        },
+        "2024-10-11": {
+          "21": {
+            "count": 21,
+            "first": "2024-09-12",
+            "intradayLog": 0.036941249708315284,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.008690614868431104,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2024-10-10",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-07-15",
+            "intradayLog": 0.022696829438765366,
+            "naiveReversalFrequency": 0.30158730158730157,
+            "overnightLog": -0.028067824003815342,
+            "reversalFrequency": 0.30158730158730157,
+            "through": "2024-10-10",
+            "usable": true
+          }
+        },
+        "2025-04-25": {
+          "21": {
+            "count": 21,
+            "first": "2025-03-26",
+            "intradayLog": 0.11825887679528628,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": -0.18947294213012336,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2025-04-24",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2025-01-24",
+            "intradayLog": 0.19175596077885412,
+            "naiveReversalFrequency": 0.1746031746031746,
+            "overnightLog": -0.2614689314842931,
+            "reversalFrequency": 0.1746031746031746,
+            "through": "2025-04-24",
+            "usable": true
+          }
+        },
+        "2025-10-31": {
+          "21": {
+            "count": 21,
+            "first": "2025-10-02",
+            "intradayLog": 0.0032835835692423014,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.057283447959193226,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2025-10-30",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2025-08-04",
+            "intradayLog": 0.128124416260061,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.16645646799147054,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2025-10-30",
+            "usable": true
+          }
+        }
+      },
+      "252": {
+        "2017-12-29": {
+          "21": {
+            "count": 21,
+            "first": "2017-11-29",
+            "intradayLog": 0.017196911811137725,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.02876158228573814,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2017-12-28",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2017-09-29",
+            "intradayLog": 0.08488576589370363,
+            "naiveReversalFrequency": 0.25396825396825395,
+            "overnightLog": 0.028567637694692276,
+            "reversalFrequency": 0.25396825396825395,
+            "through": "2017-12-28",
+            "usable": true
+          }
+        },
+        "2019-01-04": {
+          "21": {
+            "count": 21,
+            "first": "2018-12-03",
+            "intradayLog": -0.10409906896723178,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.12377368985034376,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2019-01-03",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2018-10-03",
+            "intradayLog": -0.21431223985351763,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": -0.2599845822853869,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2019-01-03",
+            "usable": true
+          }
+        },
+        "2020-01-10": {
+          "21": {
+            "count": 21,
+            "first": "2019-12-10",
+            "intradayLog": 0.14073742501768868,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.007691483563898311,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2020-01-09",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2019-10-10",
+            "intradayLog": 0.24867546196740253,
+            "naiveReversalFrequency": 0.2222222222222222,
+            "overnightLog": 0.06461822583744153,
+            "reversalFrequency": 0.2222222222222222,
+            "through": "2020-01-09",
+            "usable": true
+          }
+        },
+        "2021-01-15": {
+          "21": {
+            "count": 21,
+            "first": "2020-12-15",
+            "intradayLog": 0.0029587243270216374,
+            "naiveReversalFrequency": 0.38095238095238093,
+            "overnightLog": 0.05393949528505091,
+            "reversalFrequency": 0.38095238095238093,
+            "through": "2021-01-14",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2020-10-15",
+            "intradayLog": -0.022221064152966014,
+            "naiveReversalFrequency": 0.30158730158730157,
+            "overnightLog": 0.08569974493340848,
+            "reversalFrequency": 0.31746031746031744,
+            "through": "2021-01-14",
+            "usable": true
+          }
+        },
+        "2022-01-21": {
+          "21": {
+            "count": 21,
+            "first": "2021-12-21",
+            "intradayLog": -0.02561091393125946,
+            "naiveReversalFrequency": 0.3333333333333333,
+            "overnightLog": -0.005744490556513231,
+            "reversalFrequency": 0.3333333333333333,
+            "through": "2022-01-20",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-10-21",
+            "intradayLog": 0.11330648742424516,
+            "naiveReversalFrequency": 0.30158730158730157,
+            "overnightLog": -0.01456658062517782,
+            "reversalFrequency": 0.30158730158730157,
+            "through": "2022-01-20",
+            "usable": true
+          }
+        },
+        "2023-01-27": {
+          "21": {
+            "count": 21,
+            "first": "2022-12-27",
+            "intradayLog": 0.060794193922819637,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.027000634301153632,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2023-01-26",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-10-26",
+            "intradayLog": -0.06779082602228353,
+            "naiveReversalFrequency": 0.25396825396825395,
+            "overnightLog": 0.012868864868949325,
+            "reversalFrequency": 0.25396825396825395,
+            "through": "2023-01-26",
+            "usable": true
+          }
+        },
+        "2024-02-02": {
+          "21": {
+            "count": 21,
+            "first": "2024-01-03",
+            "intradayLog": 0.03887063495959233,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": -0.0323201864509281,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2024-02-01",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2023-11-01",
+            "intradayLog": 0.1126032870559545,
+            "naiveReversalFrequency": 0.2698412698412698,
+            "overnightLog": -0.021244651924292212,
+            "reversalFrequency": 0.2698412698412698,
+            "through": "2024-02-01",
+            "usable": true
+          }
+        },
+        "2025-02-07": {
+          "21": {
+            "count": 21,
+            "first": "2025-01-07",
+            "intradayLog": 0.017447053925210648,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.06672298649904612,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2025-02-06",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-11-05",
+            "intradayLog": 0.16595288584990678,
+            "naiveReversalFrequency": 0.14285714285714285,
+            "overnightLog": -0.11559353469726773,
+            "reversalFrequency": 0.14285714285714285,
+            "through": "2025-02-06",
+            "usable": true
+          }
+        }
+      }
+    },
+    "SPY": {
+      "126": {
+        "2021-09-03": {
+          "21": {
+            "count": 21,
+            "first": "2021-08-05",
+            "intradayLog": 0.027163650938189083,
+            "naiveReversalFrequency": 0.14285714285714285,
+            "overnightLog": 0.004694020037390907,
+            "reversalFrequency": 0.14285714285714285,
+            "through": "2021-09-02",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-06-07",
+            "intradayLog": 0.06183487290177571,
+            "naiveReversalFrequency": 0.2222222222222222,
+            "overnightLog": 0.011316799697426742,
+            "reversalFrequency": 0.2222222222222222,
+            "through": "2021-09-02",
+            "usable": true
+          }
+        },
+        "2022-03-11": {
+          "21": {
+            "count": 21,
+            "first": "2022-02-09",
+            "intradayLog": -0.024410555189460597,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.033705770592725476,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2022-03-10",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-12-09",
+            "intradayLog": -0.036339407595370396,
+            "naiveReversalFrequency": 0.2698412698412698,
+            "overnightLog": -0.058646276522198,
+            "reversalFrequency": 0.2698412698412698,
+            "through": "2022-03-10",
+            "usable": true
+          }
+        },
+        "2022-09-16": {
+          "21": {
+            "count": 21,
+            "first": "2022-08-17",
+            "intradayLog": -0.058094911539644495,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": -0.03853825942737096,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2022-09-15",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-06-16",
+            "intradayLog": 0.07945737809167318,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": -0.046756509781587095,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2022-09-15",
+            "usable": true
+          }
+        },
+        "2023-03-24": {
+          "21": {
+            "count": 21,
+            "first": "2023-02-23",
+            "intradayLog": -0.007674179591727303,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.002082550238484652,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2023-03-23",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-12-21",
+            "intradayLog": 0.08666802158271715,
+            "naiveReversalFrequency": 0.15873015873015872,
+            "overnightLog": -0.050208030343350786,
+            "reversalFrequency": 0.15873015873015872,
+            "through": "2023-03-23",
+            "usable": true
+          }
+        },
+        "2023-09-29": {
+          "21": {
+            "count": 21,
+            "first": "2023-08-30",
+            "intradayLog": -0.03459535195339928,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.008925206506392834,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2023-09-28",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2023-06-30",
+            "intradayLog": -0.03650711356613304,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.017895673094950056,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2023-09-28",
+            "usable": true
+          }
+        },
+        "2024-04-05": {
+          "21": {
+            "count": 21,
+            "first": "2024-03-06",
+            "intradayLog": -0.015766448956054148,
+            "naiveReversalFrequency": 0.47619047619047616,
+            "overnightLog": 0.03041506285453733,
+            "reversalFrequency": 0.47619047619047616,
+            "through": "2024-04-04",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-01-04",
+            "intradayLog": 0.0433820459155912,
+            "naiveReversalFrequency": 0.25396825396825395,
+            "overnightLog": 0.0499776077958875,
+            "reversalFrequency": 0.25396825396825395,
+            "through": "2024-04-04",
+            "usable": true
+          }
+        },
+        "2024-10-11": {
+          "21": {
+            "count": 21,
+            "first": "2024-09-12",
+            "intradayLog": 0.0070088191410526525,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.03446485201309696,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2024-10-10",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-07-15",
+            "intradayLog": -0.03582820233714554,
+            "naiveReversalFrequency": 0.2698412698412698,
+            "overnightLog": 0.06730519962675408,
+            "reversalFrequency": 0.2698412698412698,
+            "through": "2024-10-10",
+            "usable": true
+          }
+        },
+        "2025-04-25": {
+          "21": {
+            "count": 21,
+            "first": "2025-03-26",
+            "intradayLog": 0.03482711041453088,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": -0.08611497396477698,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2025-04-24",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2025-01-24",
+            "intradayLog": 0.024463353359696814,
+            "naiveReversalFrequency": 0.2222222222222222,
+            "overnightLog": -0.13062683160854752,
+            "reversalFrequency": 0.2222222222222222,
+            "through": "2025-04-24",
+            "usable": true
+          }
+        },
+        "2025-10-31": {
+          "21": {
+            "count": 21,
+            "first": "2025-10-02",
+            "intradayLog": -0.027509107290523593,
+            "naiveReversalFrequency": 0.5238095238095238,
+            "overnightLog": 0.04439037920954915,
+            "reversalFrequency": 0.5238095238095238,
+            "through": "2025-10-30",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2025-08-04",
+            "intradayLog": 0.016899703016568395,
+            "naiveReversalFrequency": 0.3492063492063492,
+            "overnightLog": 0.07522198528168807,
+            "reversalFrequency": 0.3492063492063492,
+            "through": "2025-10-30",
+            "usable": true
+          }
+        }
+      },
+      "252": {
+        "2017-12-29": {
+          "21": {
+            "count": 21,
+            "first": "2017-11-29",
+            "intradayLog": -0.01869102497736083,
+            "naiveReversalFrequency": 0.5714285714285714,
+            "overnightLog": 0.04263201165249503,
+            "reversalFrequency": 0.5714285714285714,
+            "through": "2017-12-28",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2017-09-29",
+            "intradayLog": 0.022734460834356724,
+            "naiveReversalFrequency": 0.36507936507936506,
+            "overnightLog": 0.05000597728186457,
+            "reversalFrequency": 0.36507936507936506,
+            "through": "2017-12-28",
+            "usable": true
+          }
+        },
+        "2019-01-04": {
+          "21": {
+            "count": 21,
+            "first": "2018-12-03",
+            "intradayLog": -0.10799433000860431,
+            "naiveReversalFrequency": 0.3333333333333333,
+            "overnightLog": -0.007286380928240238,
+            "reversalFrequency": 0.38095238095238093,
+            "through": "2019-01-03",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2018-10-03",
+            "intradayLog": -0.17791741402637584,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.006523005968460801,
+            "reversalFrequency": 0.30158730158730157,
+            "through": "2019-01-03",
+            "usable": true
+          }
+        },
+        "2020-01-10": {
+          "21": {
+            "count": 21,
+            "first": "2019-12-10",
+            "intradayLog": 0.0338139680865163,
+            "naiveReversalFrequency": 0.2857142857142857,
+            "overnightLog": 0.010968575674685533,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2020-01-09",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2019-10-10",
+            "intradayLog": 0.06423236868732397,
+            "naiveReversalFrequency": 0.2698412698412698,
+            "overnightLog": 0.05531058834989304,
+            "reversalFrequency": 0.2698412698412698,
+            "through": "2020-01-09",
+            "usable": true
+          }
+        },
+        "2021-01-15": {
+          "21": {
+            "count": 21,
+            "first": "2020-12-15",
+            "intradayLog": 0.018656642189799434,
+            "naiveReversalFrequency": 0.3333333333333333,
+            "overnightLog": 0.022741736894833373,
+            "reversalFrequency": 0.38095238095238093,
+            "through": "2021-01-14",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2020-10-15",
+            "intradayLog": -0.017034607462338067,
+            "naiveReversalFrequency": 0.2698412698412698,
+            "overnightLog": 0.10539722862799995,
+            "reversalFrequency": 0.2857142857142857,
+            "through": "2021-01-14",
+            "usable": true
+          }
+        },
+        "2022-01-21": {
+          "21": {
+            "count": 21,
+            "first": "2021-12-21",
+            "intradayLog": -0.02465602135767224,
+            "naiveReversalFrequency": 0.38095238095238093,
+            "overnightLog": 0.0064015762373192675,
+            "reversalFrequency": 0.38095238095238093,
+            "through": "2022-01-20",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2021-10-21",
+            "intradayLog": -0.041567834830319055,
+            "naiveReversalFrequency": 0.31746031746031744,
+            "overnightLog": 0.03248524962755732,
+            "reversalFrequency": 0.31746031746031744,
+            "through": "2022-01-20",
+            "usable": true
+          }
+        },
+        "2023-01-27": {
+          "21": {
+            "count": 21,
+            "first": "2022-12-27",
+            "intradayLog": 0.04273483234729557,
+            "naiveReversalFrequency": 0.14285714285714285,
+            "overnightLog": 0.012734703308434807,
+            "reversalFrequency": 0.14285714285714285,
+            "through": "2023-01-26",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2022-10-26",
+            "intradayLog": 0.01937460383174039,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": 0.03544105220558671,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2023-01-26",
+            "usable": true
+          }
+        },
+        "2024-02-02": {
+          "21": {
+            "count": 21,
+            "first": "2024-01-03",
+            "intradayLog": 0.02972861161140898,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": 0.0046876543378075895,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2024-02-01",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2023-11-01",
+            "intradayLog": 0.10650533974160545,
+            "naiveReversalFrequency": 0.19047619047619047,
+            "overnightLog": 0.054352468753445245,
+            "reversalFrequency": 0.19047619047619047,
+            "through": "2024-02-01",
+            "usable": true
+          }
+        },
+        "2025-02-07": {
+          "21": {
+            "count": 21,
+            "first": "2025-01-07",
+            "intradayLog": 0.01744566804125049,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.0007960818922633493,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2025-02-06",
+            "usable": true
+          },
+          "63": {
+            "count": 63,
+            "first": "2024-11-05",
+            "intradayLog": 0.013729288696736737,
+            "naiveReversalFrequency": 0.23809523809523808,
+            "overnightLog": 0.05173564761177859,
+            "reversalFrequency": 0.23809523809523808,
+            "through": "2025-02-06",
+            "usable": true
+          }
+        }
+      }
+    }
+  },
+  "codeSha256": "0ca4cf55d8055ecb87d0e1686f1a4fe9b54047b2a7190e880c0580fa2e5dfcfc",
+  "modelsFitted": 0,
+  "predictiveHypothesesTested": 0,
+  "promotion": false,
+  "protocolSha256": "bea57bf2b74064f5aca4b55f9ffd100bf0a2bcc5e588cba08a7ddf8eab350691",
+  "selection": null,
+  "sources": {
+    "AAPL": {
+      "adjustedRows": 5031,
+      "first": "2006-11-27",
+      "last": "2026-11-25",
+      "materialAdjustmentPairs": 58,
+      "materialReversalIndicatorChanges": 9,
+      "materialSignChanges": 17,
+      "maximumIdentityError": 3.920475055707584e-16,
+      "overnightSignChanges": 29,
+      "rawSha256": "5ed187071a71274f53f2825168ee91eeab70f018b2b40b663d255a94a739b600",
+      "reversalIndicatorChanges": 16,
+      "rows": 5031,
+      "sourceEventTypes": [],
+      "storedSha256": "86ec923f8ea8e4a507a1ee028c9a38b0a9c3b84dc5666bece47c0f41d5fb52bb",
+      "usablePairs": 5030
+    },
+    "SPY": {
+      "adjustedRows": 5031,
+      "first": "2006-11-27",
+      "last": "2026-11-25",
+      "materialAdjustmentPairs": 80,
+      "materialReversalIndicatorChanges": 22,
+      "materialSignChanges": 33,
+      "maximumIdentityError": 3.655929725621121e-16,
+      "overnightSignChanges": 53,
+      "rawSha256": "601ae563f1fd9d11edde49af1ac027cf368633a6dc0bc297dce41219bbe2e447",
+      "reversalIndicatorChanges": 29,
+      "rows": 5031,
+      "sourceEventTypes": [],
+      "storedSha256": "954c24235c6c880e882331f0cc401f4dc5c6d10361f19fd530f3ec1090265caf",
+      "usablePairs": 5030
+    }
+  },
+  "version": "overnight-input-v1"
+}

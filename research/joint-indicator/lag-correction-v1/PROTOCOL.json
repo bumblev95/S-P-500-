@@ -1,0 +1,48 @@
+{
+  "version": "lag-correction-v1",
+  "registeredAt": "2026-12-02T01:20:42.855531+00:00",
+  "parentResearchCommit": "aea8a682cbad2bb13c8ba9b5707336885aee3a70",
+  "hypotheses": {
+    "issuer": "Add 0.5 times the same issuer last matured fixed-half error to current fixed-half price ratio.",
+    "market": "Add 0.5 times the equal-issuer mean last matured origin fixed-half error to current fixed-half price ratio."
+  },
+  "source": "research/joint-indicator/relative-v1/predictions.json.gz",
+  "sourceSha256": "27051ff29f5f47ad3c3943e90f9ea9100449c7e0352c3e0d87b2301bf5ea312e",
+  "universeSha256": "239e4ba986a7b3acfb5bbc415caa0251a80e76bf927ccba4e75a1e8d0e47763a",
+  "horizons": [
+    126,
+    252
+  ],
+  "base": "relative_half: unchanged arithmetic 50:50 priceOnly/relative_expert",
+  "coefficient": 0.5,
+  "maxErrorAgeCalendarDays": 30,
+  "history": "historicalOOS, strictly targetDate < origin; choose latest matured origin; same issuer/date once; reject overlapping historical origin windows; zero correction for missing issuer/stale error or nonpositive resulting ratio; retain all fallback rows",
+  "evaluation": "unchanged pairedEvaluation rows, date-equal weighting, all regimes and fallback rows; no fitting, threshold/weight search, or post-result modifications",
+  "controls": [
+    "noChange",
+    "priceOnly",
+    "simpleTrend",
+    "relative_half"
+  ],
+  "direction": "ratio <0.98 down, >1.02 up, else flat; no separate classifier or attached probability",
+  "metrics": [
+    "MAPE",
+    "return MAE percentage points",
+    "p90 errors",
+    "up/down recall",
+    "down precision",
+    "false warning rate",
+    "balanced direction",
+    "abstention/fallback rates",
+    "by-date and regime consistency"
+  ],
+  "gate": "Require >=2% improvement in both date-equal error means versus priceOnly and noChange; no worse tails; direction > always-up and priceOnly; balanced direction > priceOnly and 1/3; up/down recall >=30%; down precision >= prevalence+5pp; no higher false warning rate than priceOnly; >=60% date error wins; prospective replication required; never auto-promote",
+  "limitations": [
+    "Adaptation of a macroeconomic forecast paper, not stock-return replication.",
+    "Inspected current-constituent/revised-price history, not untouched holdout.",
+    "PIT readiness remains unverified; no historical model fitting or actual prospective issue created."
+  ],
+  "reference": "https://arxiv.org/html/2601.09999v2",
+  "serviceChanged": false,
+  "promotion": false
+}

@@ -1,0 +1,68 @@
+{
+  "version": "volatility-scale-v1",
+  "registeredAt": "2026-12-12T01:47:50.164336+00:00",
+  "parentResearchCommit": "4edb7508018d0d4f6e96c0e1483cacdc6bbee6da",
+  "mainCommit": "6eff25af0e20f0490876e8bd82feb46baa3ccf24",
+  "hypotheses": {
+    "A": "Pre-origin cross-sectional volatility scaling of simple return targets separates common scale from issuer strength and improves joint direction/error metrics.",
+    "B": "A fixed 50:50 mean of the scaled expert and price-pattern forecast preserves low error while adding useful down capture."
+  },
+  "candidates": [
+    "scaled_expert",
+    "scaled_half"
+  ],
+  "sources": {
+    "research/joint-indicator/relative-v1/sources/environment.json.gz": "d56579a0668a78248c5291b9eb5c1a9bca5b37ebc111d022e395961aeb428012",
+    "research/joint-indicator/relative-v1/sources/raw-features.json.gz": "b87781b01b847a8e0d0e1a3735bb1718edf8dc6f906ee09d7caedc503a8dc897",
+    "research/joint-indicator/relative-v1/sources/universe.json": "510ca1de004c9fc256a47e7c0e8c39033bf8d323655fa39022ca9e5ab6808eb8",
+    "research/joint-indicator/relative-v1/predictions.json.gz": "27051ff29f5f47ad3c3943e90f9ea9100449c7e0352c3e0d87b2301bf5ea312e"
+  },
+  "horizons": [
+    126,
+    252
+  ],
+  "evaluation": "Exactly pairedEvaluation rows/dates from relative-v1, separate horizons; inspected historical exploration, no prospective issue.",
+  "features": "Same relative-v1 matrix, no new data. Pre-origin own/market/sector/residual feature clocks must be strictly before origin.",
+  "scale": "For each horizon/origin, average positive finite annualized trailing63 own volatility (absolute[3]) over distinct CIKs with usable features in the source origin cohort; minimum 50% usable issuer coverage. Never use future cross-sectional volatility.",
+  "target": "(future/current price ratio - 1) / origin scale. Same absolute_error HGB and date-equal weights. Predict ratio = 1 + test-origin scale * model output, clip to min/max matured raw ratios; record clipped rows.",
+  "regressor": {
+    "max_iter": 70,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 50,
+    "learning_rate": 0.04,
+    "l2_regularization": 20,
+    "early_stopping": false,
+    "random_state": 41
+  },
+  "controls": [
+    "noChange",
+    "priceOnly",
+    "simpleTrend",
+    "relative_expert"
+  ],
+  "rawControl": "Retrain unchanged relative_expert at the same evaluation dates to verify identical source/control forecasts before assessing normalization.",
+  "training": "Only origin<test origin and targetDate<test origin; >=3 matured origin dates; reject same CIK/date duplicates and overlapping horizon windows. Missing feature/scale -> priceOnly, retain every evaluation row.",
+  "combination": "scaled_half = 0.5 priceOnly + 0.5 scaled_expert; no stacking weight, thresholds, sign quota or class balancing fitted.",
+  "gate": {
+    "minimumEvaluationDates": 6,
+    "priceErrorImprovement": 0.02,
+    "minimumDateWinRate": 0.6,
+    "minimumUpRecall": 0.3,
+    "minimumDownRecall": 0.3,
+    "minimumDownPrecisionLift": 0.05,
+    "requireDirectionImprovementCI": true,
+    "prospectiveEvidenceRequired": true
+  },
+  "extraGate": "Reuse existing blend_gates; false warning rate <=priceOnly; MAPE and returnMAE <=simpleTrend and raw relative_expert; prospective=False.",
+  "abstention": 0,
+  "probability": "No probability emitted or borrowed; Brier/logloss not applicable.",
+  "limitations": [
+    "Simplified volatility-normalization ablation inspired by a two-stage quantile NN paper; not a reproduction of the NN or its results.",
+    "Source remains current-constituent/revised-price history; no historical PIT or delisting coverage fixed.",
+    "Annualized trailing63 volatility is only a scaling proxy; 126/252 results cannot be inferred from next-month published results."
+  ],
+  "reference": "https://arxiv.org/html/2408.07497v2",
+  "selection": null,
+  "promotion": false,
+  "serviceChanged": false
+}

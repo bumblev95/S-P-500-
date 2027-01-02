@@ -1,0 +1,20 @@
+{
+  "version": "prospective-target-coverage-v1",
+  "checkedDate": "2026-12-29",
+  "issueCommit": "f3a4f642df2ffa236fad2d435bc3034b8f4f96f8",
+  "issueCommitAt": "2026-11-27T09:41:02Z",
+  "inputCommit": "3b9b59577733503300196abe6b498d285f858ba5",
+  "targetSourceCommit": "5c7ce096bdc8000269a0e9a9e1eb22c8f7bc06f7",
+  "targetFirstAddCommit": "89380c37963dde6e62c43c523a8e30a90f066ea5",
+  "targetFirstAddAt": "2026-12-28T21:20:19Z",
+  "targetExpectedClose": "2026-12-28T21:00:00Z",
+  "targetUnchangedFromFirstAdd": true,
+  "issueSha256": "5f14150aa896ba1faab8f04858d4c365c16306cbc95dedc172f3ef2ec2d86f68",
+  "targetSha256": "53f9a6c8e70e4694e16475a19119ea93cf2794169d12992b1141c0c7caebdf85",
+  "protocolSha256": "c2608373068c24f4a2512c1bb07fe68aefa642b6c574e6218649bb78e10cb674",
+  "frozenCohorts": 2,
+  "requiredCohorts": 5,
+  "selection": null,
+  "promotion": false,
+  "scope": "Target coverage audit only. Do not compute any cohort performance for incomplete targets or final model decision before all five cohorts. No predictive hypotheses tested."
+}

@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-25",
+  "retrievedHistoryFiles": 505,
+  "finalRetrievalFailures": 0,
+  "recoveries": [
+    "Caret-prefixed ^VIX was initially rejected by the acquisition filename guard. Its preserved manifest path INDEX_VIX.json.gz and percent-encoded requested symbol were then handled explicitly.",
+    "BRK.B and BF.B inventory symbols map to the exact saved requested Yahoo identities BRK-B and BF-B. Other share classes remain rejected.",
+    "The first in-memory full-panel audit was interrupted and rewritten to process one symbol at a time before completing.",
+    "Preliminary audits with identifier adapter errors were interrupted. Final artifacts use URL decoding and the saved alias verification."
+  ],
+  "originalRawBytesModified": false,
+  "predictiveCandidatesChanged": false,
+  "predictiveHypothesesTested": 0,
+  "modelsFitted": 0,
+  "finalBoundaryTests": 4,
+  "replayRequirement": "Require identical final results.json and features.json.gz before commit",
+  "nextKnownProspectiveTarget": "2026-12-28",
+  "prospectiveStateCommit": "f3a4f642df2ffa236fad2d435bc3034b8f4f96f8",
+  "newProspectiveScores": 0
+}
