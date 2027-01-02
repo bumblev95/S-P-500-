@@ -1,0 +1,35 @@
+{
+  "capturedAt": "2027-01-02T01:19:45.439871Z",
+  "codeSha256": "56f394a61f964fbdaf2dedca538a45d0f9a36867a077e6b918b5ec67548fac12",
+  "cohortsFrozen": 3,
+  "evidenceSha256": "74c46c88efcc3d45fa808b88f4e4ccc6ffcfd612906af8f5856e264c51e5f81d",
+  "helperSha256": "6530b9c18778ebb0b2b9fe5fd078016d2ac05d488d5381e38d1b4882f43cb017",
+  "historiesReported": 506,
+  "hypothesesTested": 0,
+  "issueChecksPassed": true,
+  "metrics": null,
+  "missingV5": [
+    "FDXF",
+    "HONA",
+    "VYLR"
+  ],
+  "nextTargetNotYetObserved": true,
+  "origin": "2026-12-31",
+  "priorOriginWindowsOverlap": false,
+  "promotion": false,
+  "requiredCohorts": 5,
+  "selection": null,
+  "sourceCommit": "a6a746f4231e0730792a24328ac960d6f41dbf0c",
+  "sourceHashes": {
+    "issue.json": "5c99cf5be62aad34e24541d922bf34bb0e2cdbe9fce83c9a893e500941f624ea",
+    "protocol.json": "c2608373068c24f4a2512c1bb07fe68aefa642b6c574e6218649bb78e10cb674",
+    "publication.json": "58bca5cd282f86a909135fb7fc2e2145168a801a390fc63e1d04a4d74df42518",
+    "trend.csv": "f73223515d948036882221a9db686db04cf80d9c77aa4798ad1d36cfbb0659f3"
+  },
+  "sourceV5BodyIndependentlyVerified": false,
+  "symbols": 500,
+  "targetDate": "2027-02-02",
+  "trendRowsChecked": 500,
+  "v5ManifestRowHashesChecked": 500,
+  "version": "prospective-recovery-2027-01-01"
+}

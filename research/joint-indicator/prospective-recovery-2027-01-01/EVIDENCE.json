@@ -1,0 +1,37 @@
+{
+  "version": "prospective-recovery-2027-01-01",
+  "checkedDate": "2027-01-01",
+  "stateCommit": "20133fc69ced68fd66931334388a8ae7f2256812",
+  "sourceCommit": "a6a746f4231e0730792a24328ac960d6f41dbf0c",
+  "sourceCommitAt": "2027-01-02T01:19:44Z",
+  "freezeCommitAt": "2027-01-02T01:19:46Z",
+  "priorTarget": "2026-12-28",
+  "cohortsFrozen": 3,
+  "required": 5,
+  "workflow": {
+    "runId": 53228276616,
+    "jobId": 164835003538,
+    "conclusion": "success",
+    "publisherPrintedStatus": "issued_and_frozen",
+    "originalVerifierCompletedBeforePush": true
+  },
+  "hashes": {
+    "issue.json": "5c99cf5be62aad34e24541d922bf34bb0e2cdbe9fce83c9a893e500941f624ea",
+    "publication.json": "58bca5cd282f86a909135fb7fc2e2145168a801a390fc63e1d04a4d74df42518",
+    "protocol.json": "c2608373068c24f4a2512c1bb07fe68aefa642b6c574e6218649bb78e10cb674",
+    "trend.csv": "f73223515d948036882221a9db686db04cf80d9c77aa4798ad1d36cfbb0659f3"
+  },
+  "sourceV5File": {
+    "path": "research/issued.json",
+    "gitBlob": "7ad4b2efac0fca41d44ac222b073dc1981fd79ab",
+    "size": 42919567,
+    "sha256": "3f2d774545406507d5573c612609da7a3f695aa199b98557a6029b57e970cdc3",
+    "independentlyRetrieved": false,
+    "error": "Two connector retrievals failed with Transport closed. Independent checks use the preserved publisher row-hash manifest and successful original verification run; full source v5 body replay was not independently performed."
+  },
+  "performanceScored": false,
+  "promotion": false,
+  "references": [
+    "https://www.nyse.com/trade/hours-calendars"
+  ]
+}
